@@ -99,17 +99,44 @@ Furthermore, `AcceptedAnswerId` in the official StackExchange dump ensures **the
 
 ## Evaluation Benchmark & Results
 
-> **Read this first.** An audit (2026-12) found two problems with this benchmark:
-> 1. **Title leakage.** In `standard`, 65 of 100 queries are the exact title of the gold question, and in `code_traceback` 18 of 30 are. Every indexed chunk starts with its question title, so these cases are close to exact-string lookups and overstate retrieval quality.
-> 2. **Eval ≠ app.** These runs used the eval script's own retrieval settings (e.g. candidate pool 50), not the deployed app's (pool 10, query rewriting, reranking on the rewritten query).
->
-> The numbers below are kept for transparency but should be treated as optimistic. Re-measurement through the app's own pipeline on a leak-free benchmark (built from StackExchange duplicate-question links) is in progress.
+### Current results — app pipeline (2026-12-21)
 
-Two layers were measured: component-level retrieval (Layer 1a) and end-to-end atomic-claim contextual recall (Layer 1b, via DeepEval). The two tables come from different runs and settings, so they are not directly comparable. Raw result files: [`evaluation/results/`](evaluation/results/).
+Measured with `evaluation/eval_retriever.py` in its default mode, which calls the same `retrieve_context()` function the app uses: LLM query rewrite, LLM decomposition, candidate pool 10, Jina rerank on the rewritten query, relevance floor. 309 query instances, 0 retrieval failures.
 
-Category sizes are small (18–30 cases, except `standard` with 100). With 20 cases, one query moves a score by 5 percentage points, so small differences are not meaningful.
+Results: [`retriever_eval_app_pool10_20261221_222425.json`](evaluation/results/retriever_eval_app_pool10_20261221_222425.json). The run's LLM calls are cached in [`evaluation/cache/llm_cache.json`](evaluation/cache/llm_cache.json), so re-running it costs no API calls and gives the same rewrites.
 
-### 1. Component retrieval: embedding upgrade (Layer 1a)
+| Category | n | Recall@5 | Recall@10 | MRR | Gold answer in LLM context* |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| `standard` | 100 | 82/100 (82%) | 82/100 (82%) | 0.691 | 77/100 (77%) |
+| `code_traceback` | 30 | 16/30 (53%) | 16/30 (53%) | 0.453 | 15/30 (50%) |
+| `citation_accuracy` | 20 | 12/20 (60%) | 12/20 (60%) | 0.452 | 11/20 (55%) |
+| `paraphrase_group` | 80 | 15/80 (19%) | 16/80 (20%) | 0.119 | 13/80 (16%) |
+| `multi_hop` | 23 | 8/23 (35%) | 10/23 (43%) | 0.272 | 6/23 (26%) |
+| `niche_topic` | 18 | 5/18 (28%) | 7/18 (39%) | 0.149 | 4/18 (22%) |
+| `negation` | 20 | 5/20 (25%) | 5/20 (25%) | 0.192 | 5/20 (25%) |
+| `multi_turn` | 18 | 6/18 (33%) | 8/18 (44%) | 0.200 | 4/18 (22%) |
+| **All** | **309** | **149/309 (48%)** | **156/309 (50%)** | **0.381** | **135/309 (44%)** |
+
+\* The top 3 chunks after the relevance floor, i.e. what the app actually sends to the LLM. The app refused (nothing cleared the floor) on 8 of 309 queries.
+
+**What this shows**
+
+* **Wording is the weak spot.** `paraphrase_group` asks the same questions in different words, and only 19% find the gold answer in the top 5. This is the closest category to how real users ask, and the main thing to improve.
+* **Easy categories are easy for a reason.** `standard`, `code_traceback` and `citation_accuracy` queries were generated from the gold post itself (its title or its answer text), so they overstate real-world quality. Note: queries that exactly equal the gold question title are *not* easier here (50/65 vs 32/35 for the rest of `standard`), because sibling answers to the same question share that title and compete for the slot.
+* **Follow-ups improved** after the 2026-12 rerank fix: `multi_turn` Recall@5 went from 2/18 (September run) to 6/18. `multi_hop` and `niche_topic` did not improve.
+* **Small samples.** Most categories have 18–30 cases; one query moves a score by 3–6 points.
+
+Compared with the September run: Recall@5 91/309 → 149/309, MRR 0.241 → 0.381. This is not a like-for-like comparison: the September run used the eval script's own settings (pool 50, no rewrite) and predates the deduplication and rerank fixes.
+
+Known issue in this run: 10 of the 309 LLM rewrites ended in an invisible NUL character. Fixed afterwards (see Bug fixes — 2026-12); a re-run is pending.
+
+**Next:** a benchmark built from StackExchange duplicate-question links (real users asking the same thing in different words), which removes the "queries written from the gold post" problem.
+
+### Earlier results (2026-09, kept for reference)
+
+These two tables come from the eval script's own retrieval settings, not the app's, and from separate runs, so they are not directly comparable with each other or with the table above. Raw result files: [`evaluation/results/`](evaluation/results/).
+
+#### Component retrieval: embedding upgrade (Layer 1a)
 
 Baseline `bge-small-en-v1.5` (384-dim) vs current `bge-base-en-v1.5` (768-dim) on Qdrant Cloud, 309 query instances.
 
@@ -128,7 +155,7 @@ Baseline `bge-small-en-v1.5` (384-dim) vs current `bge-base-en-v1.5` (768-dim) o
 | `negation` Recall@10 | 5.0% (1/20) | 25.0% (5/20) |
 | `negation` distractor leakage | ~12% | 0% (0/20) |
 
-### 2. End-to-end contextual recall and retrieval (Layer 1b, 229 cases)
+#### End-to-end contextual recall and retrieval (Layer 1b, 229 cases)
 
 **Metric definitions**
 
@@ -138,8 +165,8 @@ Baseline `bge-small-en-v1.5` (384-dim) vs current `bge-base-en-v1.5` (768-dim) o
 
 | Category | n | Strict R@5 | Multi-gold R@5 | MRR | Fact coverage | What it tests |
 |:---|:---:|:---:|:---:|:---:|:---:|:---|
-| `code_traceback` | 30 | 100.0% (30/30) | 100.0% (30/30) | 1.000 | 100.0% | Code snippets, imports, error fixes (title leakage: 18/30) |
-| `standard` | 100 | 66.0% (66/100) | 72.0% (72/100) | 0.528 | 88.6% | Core theory and definitions (title leakage: 65/100) |
+| `code_traceback` | 30 | 100.0% (30/30) | 100.0% (30/30) | 1.000 | 100.0% | Code snippets, imports, error fixes |
+| `standard` | 100 | 66.0% (66/100) | 72.0% (72/100) | 0.528 | 88.6% | Core theory and definitions |
 | `citation_accuracy` | 20 | 65.0% (13/20) | 70.0% (14/20) | 0.493 | 71.4% | Source papers, authors, years |
 | `multi_hop` | 23 | 34.8% (8/23) | 39.1% (9/23) | 0.341 | 40.9% | Multi-concept comparisons (query decomposition) |
 | `niche_topic` | 18 | 38.9% (7/18) | 38.9% (7/18) | 0.201 | 33.3% | Long-tail topics (semantic query variants) |
@@ -172,7 +199,7 @@ Manual testing showed three concrete advantages of metadata filtering (the origi
 
 ### 1. StackExchange Answers Are Deictic (and Destroyed Initial Recall)
 The initial baseline started at **Recall@10 = 0.183**. Tracing revealed that Cross Validated answers frequently begin with deictic references: *"That is correct. The repeated measures ANOVA is an omnibus test..."* or *"Such multicollinearity is matter of fact..."*. 
-Embedded in isolation, these chunks lacked topical signal. By prepending the question title (`question_title + overlap tail + chunk`) during ingestion, Recall@10 went from 0.183 to 0.538. (This same title prefix is what makes title-as-query benchmark cases leak; see the evaluation note above.)
+Embedded in isolation, these chunks lacked topical signal. By prepending the question title (`question_title + overlap tail + chunk`) during ingestion, Recall@10 went from 0.183 to 0.538.
 
 ### 2. Single-Gold Labelling Understates True Retrieval Quality
 In curated evaluation queries, Recall@10 was 0.146 compared to 0.966 for programmatic queries. A manual audit of 32 curated failures found that in 22 of them (69%), the retriever returned valid, highly voted answers that simply had a different `answer_id` than the single hand-labelled gold target.
@@ -344,6 +371,8 @@ the timeout it was supposed to enforce.
 | `vector_store.py` defined `_format_results` twice; the second copy silently disabled answer-level deduplication, so the 10-candidate pool could hold several chunks of the same answer | Removed the duplicate; covered by `tests/test_vector_store_dedup.py` |
 | The reranker scored follow-up questions against the raw text ("how do I prevent it?"), which has no topic for a cross-encoder to judge | Rerank against the rewritten standalone query; retrieval moved into `backend/core/pipeline.py`; covered by `tests/test_pipeline_rerank_query.py` |
 | Fallback lists named Groq models that no longer exist, wasting time inside the rewrite deadline | Model IDs checked against Groq's model list and updated |
+| The eval used its own retrieval settings, not the app's, so its numbers did not describe the deployed app | `eval_retriever.py` now calls the app's `retrieve_context()` by default; LLM calls cached on disk |
+| 10 of 309 LLM rewrites ended in a NUL byte, changing what dense, sparse and rerank scoring saw | `guardrails.clean_rewrite()` strips control characters; covered by tests |
 
 ### Corrections
 

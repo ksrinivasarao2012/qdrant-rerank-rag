@@ -390,6 +390,7 @@ def evaluate():
                   f"{', refreshing' if args.refresh_cache else ''})")
     rewrite_unchanged = 0
     app_refusals = 0
+    rerank_sources = defaultdict(int)
 
     # Per-query-instance results, tagged with category for breakdown.
     rows = []
@@ -435,7 +436,14 @@ def evaluate():
                 rewrite_unchanged += 1
             if not result.chunks:
                 app_refusals += 1
+            # Which reranker actually scored this query. Jina silently falls
+            # back to the local cross-encoder on errors, so the run config
+            # alone doesn't say which one produced the numbers.
+            rerank_source = (result.ranked[0].get("rerank_source", "none")
+                             if result.ranked else "none")
+            rerank_sources[rerank_source] += 1
             extra = {
+                "rerank_source": rerank_source,
                 "rewritten_query": rewritten_query,
                 "rerank_query": result.rerank_query,
                 "sub_queries": result.sub_queries,
@@ -564,6 +572,7 @@ def evaluate():
             "answer_model": getattr(base_llm, "model_name", None),
             "rewrite_unchanged": rewrite_unchanged,
             "app_refusals": app_refusals,
+            "rerank_sources": dict(rerank_sources),
             "llm_cache": None if cache is None else {
                 "file": cache.path.name, "hits": cache.hits, "misses": cache.misses},
         })
@@ -597,6 +606,10 @@ def print_summary(rows, top_ks, tag):
         refused = sum(1 for r in app_rows if r["app_refused"])
         print(f"  gold in the app's LLM context (top 3 after floor): {gold_ctx}/{n} = {gold_ctx/n:.3f}")
         print(f"  app refused (nothing cleared the floor):           {refused}/{n} = {refused/n:.3f}")
+        src = defaultdict(int)
+        for r in app_rows:
+            src[r.get("rerank_source", "unknown")] += 1
+        print(f"  reranker used per query: {dict(src)}")
 
     print("\n=== BY CATEGORY ===")
     by_cat = defaultdict(list)

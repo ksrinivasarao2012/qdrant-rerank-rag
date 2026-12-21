@@ -109,3 +109,23 @@ def test_low_scores_are_dropped_by_relevance_floor(fakes):
     vdb, _ = fakes
     result = run(vdb, FakeReranker(score=0.0))
     assert result.chunks == []
+
+
+# ------------------------------------------------------------------ rewrite cleaning
+
+def test_clean_rewrite_strips_nul_and_control_chars():
+    from backend.core.guardrails import clean_rewrite
+    assert clean_rewrite("random forest trees overfitting\x00") == "random forest trees overfitting"
+    assert clean_rewrite("a\tb\n\nc\u200b d") == "a b c d"
+    assert clean_rewrite("") == ""
+
+
+def test_safe_rewrite_returns_cleaned_text():
+    from backend.core import guardrails
+
+    class LLM:
+        def rewrite_query(self, q, h=None):
+            return "Random Forest number of trees overfitting\x00"
+
+    out = guardrails.safe_rewrite_query(LLM(), "does adding trees cause overfitting?")
+    assert out == "Random Forest number of trees overfitting"

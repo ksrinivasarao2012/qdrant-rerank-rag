@@ -25,6 +25,7 @@ there is nothing to hallucinate with.
 import os
 import re
 import math
+import unicodedata
 import logging
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -332,6 +333,20 @@ def check_output(
 REWRITE_TIMEOUT_SECONDS = float(os.getenv("REWRITE_TIMEOUT_SECONDS", "4.0"))
 
 
+def clean_rewrite(text: str) -> str:
+    """Removes invisible control/format characters from an LLM rewrite and
+    collapses whitespace.
+
+    Found in the 2026-12-21 eval: 10 of 309 rewrites ended in a NUL byte
+    ("...effect on overfitting\x00"). Invisible in logs, but it changes the
+    tokens sent to dense, sparse and rerank scoring.
+    """
+    if not text:
+        return ""
+    chars = [" " if unicodedata.category(ch).startswith("C") else ch for ch in text]
+    return " ".join("".join(chars).split())
+
+
 def is_valid_rewrite(original: str, rewritten: str) -> bool:
     """True if a rewritten query is safe to search with instead of the original.
 
@@ -386,6 +401,8 @@ def safe_rewrite_query(llm_service, query: str, chat_history=None) -> str:
         pool.shutdown(wait=False)
         logger.warning("Guardrail: query rewrite raised %s -- using raw query.", e)
         return query
+
+    rewritten = clean_rewrite(rewritten)
 
     if not is_valid_rewrite(query, rewritten):
         logger.warning(
