@@ -1,8 +1,20 @@
 """
-Component-level retriever evaluation (see plan.md Part E, layer 1).
+Retrieval evaluation.
 
-Tests the retriever in isolation: query -> [optional rewrite] -> retrieval
--> [optional rerank] -> ranked list of answer_ids. Reference-based,
+DEFAULT MODE (app pipeline): every query goes through
+backend.core.pipeline.retrieve_context() -- the exact function app.py calls,
+with the app's settings (rewrite on, decomposition with the LLM, candidate
+pool 10, rerank on the rewritten query). The numbers describe the deployed
+app. LLM calls (rewrite, decompose) are cached on disk in
+evaluation/cache/llm_cache.json, so re-runs are free and identical.
+
+  python evaluation/eval_retriever.py                 # app pipeline
+  python evaluation/eval_retriever.py --refresh-cache # ignore cached LLM calls
+  python evaluation/eval_retriever.py --legacy ...    # old ablation path below
+
+LEGACY MODE (--legacy): the old component-level path, kept for ablations:
+query -> [optional rewrite] -> retrieval -> [optional rerank] -> ranked list
+of answer_ids. Its settings differ from the app. Reference-based,
 programmatic -- computes recall@k, precision@k, and MRR against the
 gold_answer_ids already sitting in evaluation/golden_dataset.json.
 
@@ -14,8 +26,7 @@ Requires the corpus to already be embedded and uploaded to Qdrant
 (embed_corpus.py -> upload_embeddings.py). Will not produce meaningful
 results against an empty/partial collection.
 
-Ablation flags (no re-embedding needed for any of these -- see judge_model.py
-/ README for why embedding-model/chunking ablations are out of scope):
+Ablation flags, --legacy only (no re-embedding needed for any of these):
   --method dense|sparse|hybrid   which retrieval method to test (default hybrid)
   --no-rerank                    skip the cross-encoder rerank step
   --rewrite                      rewrite the query with Gemini before retrieval
@@ -49,12 +60,19 @@ os.environ["NUMEXPR_NUM_THREADS"] = "1"
 import torch
 torch.set_num_threads(1)
 
+# The app gives the LLM rewrite 4s before falling back to the raw query. The
+# eval measures retrieval QUALITY, so it allows longer by default: otherwise
+# scores depend on how busy Groq happened to be. Recorded in the run's meta;
+# set REWRITE_TIMEOUT_SECONDS yourself to reproduce the app's deadline.
+os.environ.setdefault("REWRITE_TIMEOUT_SECONDS", "30")
+
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from backend.core.vector_store import VectorDBManager
 from backend.core.reranker import ReRanker
 from backend.core.llm_service import build_search_query, decompose_query
+from backend.core import pipeline
 
 GOLDEN_JSON_PATH = PROJECT_ROOT / "evaluation" / "golden_dataset.json"
 POSTS_JSONL_PATH = PROJECT_ROOT / "data" / "processed" / "posts.jsonl"
@@ -106,12 +124,33 @@ def parse_args():
                          help="Filter evaluation cases to a specific category (e.g. multi_turn).")
     parser.add_argument("--decompose", action="store_true",
                          help="Enable multi-query decomposition for comparative/multi-hop queries.")
-    return parser.parse_args()
+    parser.add_argument("--legacy", action="store_true",
+                        help="Use the old ablation path instead of the app's pipeline. "
+                             "Required for --method/--no-rerank/--rewrite/--decompose/--reranker-model.")
+    parser.add_argument("--refresh-cache", action="store_true",
+                        help="App mode: ignore cached LLM rewrites/decompositions and re-fetch them.")
+    parser.add_argument("--no-cache", action="store_true",
+                        help="App mode: don't read or write the LLM cache at all.")
+    args = parser.parse_args()
+
+    if not args.legacy:
+        ablation = []
+        if args.method != "hybrid": ablation.append("--method")
+        if args.no_rerank: ablation.append("--no-rerank")
+        if args.rewrite: ablation.append("--rewrite")
+        if args.decompose: ablation.append("--decompose")
+        if args.reranker_model != DEFAULT_RERANKER_MODEL: ablation.append("--reranker-model")
+        if ablation:
+            parser.error(f"{', '.join(ablation)}: only works with --legacy. App mode always "
+                         f"runs the app's own pipeline settings.")
+    return args
 
 
 def config_tag(args, top_ks, pool) -> str:
     """Short identifier for this run's config, used in filenames/summary
     headers so ablation runs are distinguishable at a glance."""
+    if not args.legacy:
+        return f"app_pool{pool}"
     parts = [args.method]
     parts.append("norerank" if args.no_rerank else "rerank")
     parts.append("rewrite" if args.rewrite else "raw")
@@ -216,6 +255,45 @@ def ranked_answer_ids(db_manager, reranker, method: str, query: str, pool: int, 
     return ranked_ids, ranked_qids
 
 
+def answer_ids_from_chunks(chunks):
+    """De-duplicated, rank-ordered (answer_ids, question_ids) as strings."""
+    ranked_ids, ranked_qids, seen = [], [], set()
+    for chunk in chunks:
+        meta = chunk["metadata"]
+        aid = str(meta.get("answer_id"))
+        if aid and aid not in seen:
+            seen.add(aid)
+            ranked_ids.append(aid)
+            ranked_qids.append(str(meta.get("question_id")))
+    return ranked_ids, ranked_qids
+
+
+def app_pipeline_ranking(db_manager, reranker, llm_service, decompose_fn,
+                         query: str, chat_history, pool: int):
+    """Runs the app's retrieval exactly as app.py does (retrieve_context),
+    but asks for the full reranked list so Recall@10 can be scored."""
+    result = pipeline.retrieve_context(
+        query, chat_history, None,
+        vector_db=db_manager, reranker=reranker, llm_service=llm_service,
+        candidate_k=pool, rank_depth=pool, decompose_fn=decompose_fn,
+    )
+    ranked, ranked_qids = answer_ids_from_chunks(result.ranked)
+    app_ids, _ = answer_ids_from_chunks(result.chunks)
+    return result, ranked, ranked_qids, app_ids
+
+
+def git_commit() -> str:
+    try:
+        import subprocess
+        out = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=PROJECT_ROOT,
+                             capture_output=True, text=True, timeout=10)
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", "backend", "app.py"],
+                               cwd=PROJECT_ROOT, capture_output=True, text=True, timeout=10)
+        return out.stdout.strip() + ("-dirty" if dirty.stdout.strip() else "")
+    except Exception:
+        return "unknown"
+
+
 def reciprocal_rank(ranked_ids, gold_ids: set) -> float:
     for rank, aid in enumerate(ranked_ids, start=1):
         if aid in gold_ids:
@@ -226,7 +304,15 @@ def reciprocal_rank(ranked_ids, gold_ids: set) -> float:
 def evaluate():
     args = parse_args()
     top_ks = [int(k.strip()) for k in args.ks.split(",") if k.strip()]
-    pool = args.pool or max(top_ks) * 5
+    if args.legacy:
+        pool = args.pool or max(top_ks) * 5
+    else:
+        pool = args.pool or pipeline.CANDIDATE_K
+        if pool != pipeline.CANDIDATE_K:
+            print(f"NOTE: --pool {pool} differs from the app's candidate pool "
+                  f"({pipeline.CANDIDATE_K}); results won't match the deployed app.")
+    if max(top_ks) > pool:
+        print(f"NOTE: k={max(top_ks)} > pool={pool}; recall@{max(top_ks)} can't exceed what the pool holds.")
     tag = config_tag(args, top_ks, pool)
 
     golden_path = Path(args.golden) if args.golden else GOLDEN_JSON_PATH
@@ -240,9 +326,13 @@ def evaluate():
     if args.category:
         evaluable = [c for c in evaluable if c.get("category") == args.category]
     skipped = len(cases) - len(evaluable)
-    print(f"Config: method={args.method} rerank={not args.no_rerank} "
-          f"rewrite={args.rewrite} pool={pool} ks={top_ks}"
-          + (f" reranker_model={args.reranker_model}" if not args.no_rerank else ""))
+    if args.legacy:
+        print(f"Config [LEGACY]: method={args.method} rerank={not args.no_rerank} "
+              f"rewrite={args.rewrite} pool={pool} ks={top_ks}"
+              + (f" reranker_model={args.reranker_model}" if not args.no_rerank else ""))
+    else:
+        print(f"Config [APP PIPELINE]: retrieve_context() pool={pool} ks={top_ks} "
+              f"rewrite_timeout={os.environ['REWRITE_TIMEOUT_SECONDS']}s")
     print(f"Golden set: {golden_path.name}")
     print(f"Loaded {len(cases)} cases ({len(evaluable)} evaluable, "
           f"{skipped} skipped -- no gold_answer_ids, e.g. adversarial/out_of_scope).")
@@ -281,6 +371,26 @@ def evaluate():
         from backend.core.llm_service import LLMService
         llm_service = LLMService()
 
+    cache = None
+    app_llm, app_decompose = None, None
+    if not args.legacy:
+        from backend.core.llm_service import LLMService
+        from evaluation.llm_cache import LLMCache, CachedRewriteLLM, cached_decompose
+        if reranker is None:
+            reranker = ReRanker()
+        base_llm = LLMService()
+        if args.no_cache:
+            app_llm, app_decompose = base_llm, None
+            print("LLM cache: OFF")
+        else:
+            cache = LLMCache(refresh=args.refresh_cache)
+            app_llm = CachedRewriteLLM(base_llm, cache)
+            app_decompose = cached_decompose(cache)
+            print(f"LLM cache: {cache.path.name} ({len(cache.data)} entries"
+                  f"{', refreshing' if args.refresh_cache else ''})")
+    rewrite_unchanged = 0
+    app_refusals = 0
+
     # Per-query-instance results, tagged with category for breakdown.
     rows = []
 
@@ -314,7 +424,30 @@ def evaluate():
         gold_qids = {gold_qid_lookup[a] for a in gold_ids if a in gold_qid_lookup}
         search_query = query_text
         rewritten_query = None
-        if llm_service is not None:
+        extra = {}
+        if not args.legacy:
+            result, ranked, ranked_qids, app_ids = app_pipeline_ranking(
+                db_manager, reranker, app_llm, app_decompose,
+                query_text, case.get("chat_history"), pool)
+            search_query = result.search_query
+            rewritten_query = result.rewritten_query
+            if rewritten_query.strip() == query_text.strip():
+                rewrite_unchanged += 1
+            if not result.chunks:
+                app_refusals += 1
+            extra = {
+                "rewritten_query": rewritten_query,
+                "rerank_query": result.rerank_query,
+                "sub_queries": result.sub_queries,
+                # What the app would actually hand the LLM (top 3 after the
+                # relevance floor). Empty = the app refuses.
+                "app_context_ids": app_ids,
+                "app_refused": not result.chunks,
+                "gold_in_app_context": bool(gold_ids & set(app_ids)),
+            }
+            if cache is not None and len(rows) % 20 == 0:
+                cache.save()   # don't lose paid-for LLM calls if the run dies
+        elif llm_service is not None:
             try:
                 # chat_history matters: multi_turn queries are follow-ups whose
                 # topic lives entirely in the pronoun ("prevent it", "test for
@@ -325,13 +458,13 @@ def evaluate():
             except Exception as e:
                 print(f"  [{case['query_id']}] rewrite failed ({e}); using raw query")
         
-        # Apply standalone search query construction (concat fallback if rewriter did nothing)
-        search_query = build_search_query(query_text, case.get("chat_history"), rewritten_query)
-
-        ranked, ranked_qids = ranked_answer_ids(
-            db_manager, reranker, args.method, search_query, pool, not args.no_rerank,
-            use_decompose=args.decompose, original_query=query_text
-        )
+        if args.legacy:
+            # Apply standalone search query construction (concat fallback if rewriter did nothing)
+            search_query = build_search_query(query_text, case.get("chat_history"), rewritten_query)
+            ranked, ranked_qids = ranked_answer_ids(
+                db_manager, reranker, args.method, search_query, pool, not args.no_rerank,
+                use_decompose=args.decompose, original_query=query_text
+            )
 
         # An empty result against a 100k+ point index means the search did not
         # run, not that nothing matched.
@@ -369,6 +502,7 @@ def evaluate():
             # were they reasonable?) does not require re-running the whole eval.
             "ranked_top10": ranked[:10],
             "ranked_top10_qids": ranked_qids[:10],
+            **extra,
         }
         for k in top_ks:
             top_k_ids = set(ranked[:k])
@@ -390,8 +524,13 @@ def evaluate():
               f"returned nothing and were scored as misses. Treat every number below "
               f"as a LOWER BOUND, and see retrieval_failures in the .meta.json.")
 
+    if cache is not None:
+        cache.save()
+
     meta = {
         "run_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
+        "mode": "legacy" if args.legacy else "app_pipeline",
+        "git_commit": git_commit(),
         "retrieval_failures": retrieval_failures,
         "clean_run": retrieval_failures == 0,
         "collection": db_manager.collection_name,
@@ -412,6 +551,22 @@ def evaluate():
         "sparse_generator": type(sparse_generator_for_meta()).__name__,
         "local_index": bool(args.local),
     }
+    if not args.legacy:
+        meta.update({
+            "rerank": True,
+            "rewrite": True,
+            "decompose": True,
+            "reranker_model": DEFAULT_RERANKER_MODEL,
+            "jina_reranker": bool(os.getenv("JINA_API_KEY")),
+            "top_k_to_llm": pipeline.TOP_K,
+            "rewrite_timeout_s": float(os.environ["REWRITE_TIMEOUT_SECONDS"]),
+            "rewrite_prompt_variant": getattr(base_llm, "rewrite_variant", None),
+            "answer_model": getattr(base_llm, "model_name", None),
+            "rewrite_unchanged": rewrite_unchanged,
+            "app_refusals": app_refusals,
+            "llm_cache": None if cache is None else {
+                "file": cache.path.name, "hits": cache.hits, "misses": cache.misses},
+        })
     print_summary(rows, top_ks, tag)
     save_results(rows, tag, meta)
     return 0
@@ -435,6 +590,13 @@ def print_summary(rows, top_ks, tag):
               f"qrecall@{k}={overall[f'qrecall@{k}']:.3f}  "
               f"precision@{k}={overall[f'precision@{k}']:.3f}")
     print("  (qrecall = gold answer's THREAD retrieved, vs recall = that exact answer)")
+    app_rows = [r for r in rows if "app_refused" in r]
+    if app_rows:
+        n = len(app_rows)
+        gold_ctx = sum(1 for r in app_rows if r["gold_in_app_context"])
+        refused = sum(1 for r in app_rows if r["app_refused"])
+        print(f"  gold in the app's LLM context (top 3 after floor): {gold_ctx}/{n} = {gold_ctx/n:.3f}")
+        print(f"  app refused (nothing cleared the floor):           {refused}/{n} = {refused/n:.3f}")
 
     print("\n=== BY CATEGORY ===")
     by_cat = defaultdict(list)

@@ -16,3 +16,8 @@ dependencies = [
     "sentence-transformers>=2.2.0",
     "uvicorn>=0.22.0",
 ]
+
+[dependency-groups]
+dev = [
+    "tqdm>=4.70.2",
+]

@@ -1,0 +1,1091 @@
+{
+ "30f17b92baa9646f3257aa9c": "normality testing methods Kolmogorov-Smirnov test Anderson-Darling test Jarque-Bera test Lilliefors test",
+ "f2f074da55c51f96285c7d29": [
+  "normality testing methods Kolmogorov-Smirnov test Anderson-Darling test Jarque-Bera test Lilliefors test"
+ ],
+ "adf1fbc06529fa685e1a4cd5": "missing data handling imputation techniques mean imputation median imputation mode imputation regression imputation k-nearest neighbors im",
+ "d8870982e7c08eab2375cfff": [
+  "missing data handling imputation techniques mean imputation median imputation mode imputation regression imputation k-nearest neighbors im"
+ ],
+ "e3bb9f7239aec91fb041721b": "compare group means nonparametric methods Mann-Whitney U test Wilcoxon rank-sum test Kruskal-Wallis test permutation test bootstrap test median test",
+ "fe72bcf9b201842809f23237": [
+  "compare group means nonparametric methods Mann-Whitney U test Wilcoxon rank-sum test Kruskal-Wallis test permutation test bootstrap test median test",
+  "nonparametric methods for comparing group means",
+  "comparison of Mann-Whitney U, Wilcoxon rank-sum, Kruskal-Wallis, permutation, bootstrap, and median tests"
+ ],
+ "f2dfce3cbc15eecc13a69127": "nonlinear dimensionality reduction techniques such as t‑SNE, Isomap, LLE, UMAP, kernel PCA as alternatives to PCA",
+ "9624f8cd2b4e3c909ca91c9a": [
+  "nonlinear dimensionality reduction techniques such as t‑SNE, Isomap, LLE, UMAP, kernel PCA as alternatives to PCA"
+ ],
+ "dd452e8940066e8c75c8cb48": "feature selection methods alternatives to stepwise regression: LASSO, elastic net, ridge regression, recursive feature elimination, mutual information, tree‑based feature importance, principal component analysis, variance threshold, filter methods, wrapper methods, embedded methods.",
+ "5e2f4f1d937148246a9993da": [
+  "feature selection methods alternatives to stepwise regression: LASSO, elastic net, ridge regression, recursive feature elimination, mutual information, tree‑based feature importance, principal component analysis, variance threshold, filter methods, wrapper methods, embedded methods."
+ ],
+ "c4da46397a443cfdaa714ea3": "time series forecasting methods excluding ARIMA exponential smoothing state space models machine learning",
+ "5a2b66ab4f6d659fb9b5941a": [
+  "time series forecasting methods excluding ARIMA exponential smoothing state space models machine learning"
+ ],
+ "a49350bc112c9f49e73c3873": "clustering algorithms without predefined number of clusters hierarchical clustering DBSCAN OPTICS mean shift affinity propagation spectral clustering automatic model selection",
+ "42b246a81ea22017b17f47b8": [
+  "clustering algorithms without predefined number of clusters hierarchical clustering DBSCAN OPTICS mean shift affinity propagation spectral clustering automatic model selection"
+ ],
+ "a159a843c0d9de43a07a8bee": "goodness of fit tests chi-square Anderson-Darling Cramér‑von Mises Lilliefors Shapiro‑Wilk Jarque‑Bera",
+ "8789ed3ed001d6189051efba": [
+  "goodness of fit tests chi-square Anderson-Darling Cramér‑von Mises Lilliefors Shapiro‑Wilk Jarque‑Bera"
+ ],
+ "1a0ab7c9e22e0cfd781a63a0": "parameter uncertainty estimation methods analytical standard errors Fisher information delta method profile likelihood Bayesian credible intervals jackknife sandwich estimator robust standard errors",
+ "d5a6714f2117fcfb025b769b": [
+  "parameter uncertainty estimation methods analytical standard errors Fisher information delta method profile likelihood Bayesian credible intervals jackknife sandwich estimator robust standard errors"
+ ],
+ "c5d25cca233903a7271bb6f4": "nonparametric correlation coefficients Spearman rank correlation Kendall tau Hoeffding's D distance correlation Blomqvist's beta",
+ "211fb4b7e6ea0cd5e2d0a7f4": [
+  "nonparametric correlation coefficients Spearman rank correlation Kendall tau Hoeffding's D distance correlation Blomqvist's beta"
+ ],
+ "3ecf390e99fa6c43640aa7a3": "Information theory metrics for correlation excluding mutual information: total correlation, integrated information, transfer entropy, pointwise mutual information, conditional mutual information",
+ "5bd787d4eff49563ab3bc6cc": [
+  "Information theory metrics for correlation excluding mutual information: total correlation, integrated information, transfer entropy, pointwise mutual information, conditional mutual information"
+ ],
+ "831d0c97d46ce11cf9e67169": "Explain ensemble methods such as bagging and boosting.",
+ "29c65dee59a5baf1cfd28e02": [
+  "Explain ensemble methods such as bagging and boosting."
+ ],
+ "011517aaf922c6be2b45aed5": "outlier detection methods alternative algorithms such as one‑class SVM, local outlier factor, DBSCAN, robust covariance, Mahalanobis",
+ "17bd380fba6c4230cea8f05e": [
+  "outlier detection methods alternative algorithms such as one‑class SVM, local outlier factor, DBSCAN, robust covariance, Mahalanobis"
+ ],
+ "0a15e7c570ec0ec18f5c7df2": "non-linear dimensionality reduction methods Isomap LLE Laplacian Eigenmaps UMAP Diffusion Maps Spectral Embedding Kernel PCA autoencoder",
+ "2d3b809f470ae9c73b1750c7": [
+  "non-linear dimensionality reduction methods Isomap LLE Laplacian Eigenmaps UMAP Diffusion Maps Spectral Embedding Kernel PCA autoencoder"
+ ],
+ "445ec50e6dd8b7831489e772": "best methods for checking convergence in Markov chain Monte Carlo (MCMC)",
+ "0eb66901278efcebe288bcf3": [
+  "best methods for checking convergence in Markov chain Monte Carlo (MCMC)"
+ ],
+ "015fec3bb669d8c02e3e7b80": "Fitting hierarchical models with fixed slopes only",
+ "d313f941e851f8628169eff2": [
+  "Fitting hierarchical models with fixed slopes only"
+ ],
+ "8f1d707d421b0ee561de6d6c": "deep learning sequence modeling GRU Transformer temporal convolutional networks attention mechanisms recurrent neural networks CNN for sequencesdeep learning sequence modeling GR",
+ "a302f28a9502a0f036ef3c91": [
+  "deep learning sequence modeling GRU Transformer temporal convolutional networks attention mechanisms recurrent neural networks CNN for sequencesdeep learning sequence modeling GR"
+ ],
+ "93270a901152081138ea4c91": "kernel density estimation kernel definition and common kernel choices",
+ "013618cb6e175c95e6f4ebb4": [
+  "kernel density estimation kernel definition and common kernel choices"
+ ],
+ "1a090fc005f232a222c931da": "feature engineering categorical variable mapping alternatives to one-hot encoding label encoding target encoding binary encoding hash encoding frequency encoding ordinal encoding embedding count encoding leave-one-out encoding",
+ "7a656341bcb31ff86ab95140": [
+  "feature engineering categorical variable mapping alternatives to one-hot encoding label encoding target encoding binary encoding hash encoding frequency encoding ordinal encoding embedding count encoding leave-one-out encoding"
+ ],
+ "39159dd64cc0a81a0ed90b1a": "Build a recommender system using association rules and market basket analysis techniques.",
+ "8784647dfc79999e55c83bc4": [
+  "Build a recommender system using association rules and market basket analysis techniques."
+ ],
+ "7ba95bf57c88cade83311c13": "difference between Lasso and Ridge regression",
+ "8c5621361158bc1b4927ec8f": [
+  "difference between Lasso and Ridge regression",
+  "Lasso regression regularization properties",
+  "Ridge regression regularization properties"
+ ],
+ "687fba4e70c76d2fec2c6569": "Comparison of Lasso regression and Ridge regression: differences, use cases, and performance",
+ "8efdce2e703418cfc65f48c9": [
+  "Comparison of Lasso regression and Ridge regression: differences, use cases, and performance"
+ ],
+ "b3cfadd3abc11fe4889ad35e": "difference between L1 regularization and L2 regularization comparison\u0000",
+ "b854ccf6f56e0b56dbdb8562": [
+  "difference between L1 regularization and L2 regularization comparison\u0000",
+  "L1 regularization in machine learning and statistics",
+  "L2 regularization in machine learning and statistics"
+ ],
+ "b2c74dd791e67226fc827405": "Compare ridge regression penalty and lasso regression penalty.",
+ "805e76ea1aba3e1cb368def3": [
+  "Compare ridge regression penalty and lasso regression penalty.",
+  "ridge regression penalty comparison",
+  "lasso regression penalty comparison"
+ ],
+ "9399b1eed8f7f9d43cfa548d": "p-value meaning interpretation statistical significance definition",
+ "d811df03fcdde6394f38db68": [
+  "p-value meaning interpretation statistical significance definition"
+ ],
+ "0273eaaf1816c18a0854c552": "simple explanation of p-value interpretation",
+ "b4f518412150be738bc04fc6": [
+  "simple explanation of p-value interpretation"
+ ],
+ "7f407f77bf992b203b5a0e8f": "Why is a small p-value considered significant in hypothesis testing?",
+ "0830d557421e6ee6ab4f7ced": [
+  "Why is a small p-value considered significant in hypothesis testing?"
+ ],
+ "8fbf0fb8df758e52402d8972": [
+  "definition of statistical p-value"
+ ],
+ "7c3cc80775d97d50059cdbdd": "bias-variance tradeoff in machine learning",
+ "48c8fa529fefe14da139d3da": [
+  "bias-variance tradeoff in machine learning"
+ ],
+ "c44962ada47e58c751279efa": [
+  "bias variance tradeoff explained"
+ ],
+ "d1b4177b47a6fcf5b2eac1b0": "How does model complexity affect bias and variance in machine learning?",
+ "bd7015937ee279412a29907b": [
+  "How does model complexity affect bias and variance in machine learning?"
+ ],
+ "9716908db03ca8cb74cbed20": "bias versus variance tradeoff in machine learning",
+ "7d7b382e9a75ecbc7e2e2c7a": [
+  "bias versus variance tradeoff in machine learning",
+  "bias in machine learning",
+  "variance in machine learning"
+ ],
+ "403d3ffd9013434bd351de99": "Benefits of using cross-validation for model evaluation and selection",
+ "3c3199d9e2d9f8037c922193": [
+  "Benefits of using cross-validation for model evaluation and selection"
+ ],
+ "e5af1b06610a3a2126134520": "cross validation definition and its purpose in machine learning",
+ "8dcbce6228eacb310d85b4f2": [
+  "cross validation definition and its purpose in machine learning"
+ ],
+ "6969a416c878d7fdf944318d": "importance of k-fold cross-validation in machine learning",
+ "2312f7f2fb5cf376ab627d88": [
+  "importance of k-fold cross-validation in machine learning"
+ ],
+ "eaa4d04f8192b5396379e4b0": "cross-validation versus single train-test split comparison",
+ "c23534201e2fc63abceaf570": [
+  "cross-validation versus single train-test split comparison",
+  "cross-validation methodology in machine learning",
+  "single train-test split evaluation comparison"
+ ],
+ "d4156ee306402aa6c8548029": "Central Limit Theorem explanation",
+ "70df0ec8a1f899831423ffe9": [
+  "Central Limit Theorem explanation"
+ ],
+ "aac8a3926e7620043a360344": "Central Limit Theorem simple explanation",
+ "514b04192c030e4a404d0860": [
+  "Central Limit Theorem simple explanation"
+ ],
+ "1ee7677a4d03325eb3d0ca27": "why do sample means follow a normal distribution",
+ "74b1890f0740b6b16c602bfd": [
+  "why do sample means follow a normal distribution"
+ ],
+ "a4ef11da57e720c610b15e0b": "intuitive explanation of the central limit theorem",
+ "5a99995b8d3eb20e6df5eb75": [
+  "intuitive explanation of the central limit theorem"
+ ],
+ "836197303369f8a0808ecd62": "methods to detect multicollinearity in linear regression models",
+ "cfb6204d6108b8749106d3e8": [
+  "methods to detect multicollinearity in linear regression models"
+ ],
+ "e11a287cd589a2bf8a495657": "methods for detecting multicollinearity in regression models",
+ "17dbf0e24dc37313977cdc5f": [
+  "methods for detecting multicollinearity in regression models"
+ ],
+ "a41c2f4413ae4faa360748c4": "Using VIF (variance inflation factor) to detect multicollinearity in regression models",
+ "e0f84690cd03fa69b3f62566": [
+  "Using VIF (variance inflation factor) to detect multicollinearity in regression models"
+ ],
+ "9dc90d408ecefb48a0968998": "steps to diagnose multicollinearity in linear regression models",
+ "af7659c9ce960161e362323a": [
+  "steps to diagnose multicollinearity in linear regression models"
+ ],
+ "095406ec771938e9301ad38f": "effect of learning rate on gradient descent",
+ "5229e6e49801a526b4c7fe81": [
+  "effect of learning rate on gradient descent"
+ ],
+ "ed73b45b26d7302509935d8b": [
+  "gradient descent convergence learning rate size"
+ ],
+ "001906ed381d149843552753": "gradient descent learning rate too high or too low",
+ "9cac141b5ca53167068599e1": [
+  "gradient descent learning rate too high or too low"
+ ],
+ "8d2023bafaa36e88bd351921": "impact of step size tuning on stochastic gradient descent performance",
+ "42cfa56db3b5addaca9f5dd8": [
+  "impact of step size tuning on stochastic gradient descent performance"
+ ],
+ "bbeb08996473ec7923fa37b8": "random forest overfitting\u0000",
+ "e89649184ceca4a8d36f338e": [
+  "random forest overfitting\u0000"
+ ],
+ "077f275e761ff3d95a3d62b6": "random forest overfitting training dataset",
+ "675c585ed814c68dddbb47ae": [
+  "random forest overfitting training dataset"
+ ],
+ "2d7c58a29f07fb80f18c0742": "techniques to prevent overfitting in random forest models",
+ "ceb0c00197ceeca2df726820": [
+  "techniques to prevent overfitting in random forest models"
+ ],
+ "e7d15f04cc724d57f6ca5fc4": [
+  "random forest overfitting tuning parameters"
+ ],
+ "6933a46aa227fcb765b2f916": "logistic regression assumptions",
+ "aa2bc4cc071538a2f914b483": [
+  "logistic regression assumptions"
+ ],
+ "7673ef856fd22d10c1631ca2": "assumptions for fitting a logistic regression model",
+ "bd6ba1957f9b038e5c231e11": [
+  "assumptions for fitting a logistic regression model"
+ ],
+ "24c56796b1640bb113ec8bf0": "assumptions required for binary logistic regression",
+ "0390bd6699d01af73a8cdb4b": [
+  "assumptions required for binary logistic regression"
+ ],
+ "fd5fe5925e8e55900b2bf13d": "methods to test the linearity of the logit assumption in logistic regression",
+ "b2e7aed8d9d2d4fe82bd7a0e": [
+  "methods to test the linearity of the logit assumption in logistic regression"
+ ],
+ "2a8f1bf1632fe237d42702d9": "When to use ANOVA versus t-test?",
+ "388ee58ff8869accfe029703": [
+  "When to use ANOVA versus t-test?",
+  "When to use ANOVA for comparing multiple group means",
+  "When to use a t‑test for comparing two group means"
+ ],
+ "6e3c47c48f01da76676fb47b": "difference between ANOVA and t-test for comparing groups",
+ "ec54f78de542d50e15a08744": [
+  "difference between ANOVA and t-test for comparing groups",
+  "ANOVA group comparison methodology",
+  "t‑test group comparison methodology"
+ ],
+ "51bdc63b935859058de4971f": "multiple t-tests vs ANOVA for comparing means across multiple groups",
+ "5b831df2a358bb9a98609be3": [
+  "multiple t-tests vs ANOVA for comparing means across multiple groups",
+  "multiple t-tests for comparing means across multiple groups",
+  "ANOVA for comparing means across multiple groups"
+ ],
+ "0da1faacc6f682591d8167f4": "When should ANOVA be used instead of an independent samples t-test?",
+ "0cd4fed211b1f24ba1d3ae3b": [
+  "When should ANOVA be used instead of an independent samples t-test?"
+ ],
+ "1e75354dad9f974e459bd76d": "should features be scaled or standardized before performing principal component analysis (PCA)should features be scaled or standardized before performing principal component analysis (PCA)",
+ "94687c4f559381d8916bcdf6": [
+  "should features be scaled or standardized before performing principal component analysis (PCA)should features be scaled or standardized before performing principal component analysis (PCA)"
+ ],
+ "211e581a5987b79d9f822f4f": "Why should features be scaled before performing principal component analysis?",
+ "07bdefbe253851afe65d5f05": [
+  "Why should features be scaled before performing principal component analysis?"
+ ],
+ "67f695436651b35aba587f8b": "How to standardize variables before performing PCA analysis",
+ "e7fd14a44afeb55cec033ef8": [
+  "How to standardize variables before performing PCA analysis"
+ ],
+ "66cf9f201241f9d8cbb1b82a": "effects of not scaling features before PCA",
+ "6bbed87ac849fc1d4e15ba4b": [
+  "effects of not scaling features before PCA"
+ ],
+ "a363f453c66e1f8b14e833c9": "difference between stationary test and unit root test",
+ "9fb7b1831ce251fced81faeb": [
+  "difference between stationary test and unit root test",
+  "stationary test in time series analysis",
+  "unit root test in time series analysis"
+ ],
+ "b7679e803ee90b7ea760e175": "Why must time series be stationary before forecasting?",
+ "5da3dfc86d7f9a0b4b5ded59": [
+  "Why must time series be stationary before forecasting?"
+ ],
+ "1c3495abbd374f3b7575066d": [
+  "definition and significance of stationarity in models"
+ ],
+ "4ccd4b1cb40552744e4dca0e": "how to verify stationarity in time series",
+ "62ea5ba82b039fb9d2061606": [
+  "how to verify stationarity in time series"
+ ],
+ "3f98c44c285be4f1769bbeae": "methods to verify MCMC convergence",
+ "347fa5e164dfee27ff4d587a": [
+  "methods to verify MCMC convergence"
+ ],
+ "f19bf5201e3b52f4c2961025": "Methods to assess convergence of Markov chains in Bayesian inference",
+ "97a5706c6471c2a42f0b2861": [
+  "Methods to assess convergence of Markov chains in Bayesian inference"
+ ],
+ "b79e76f9ce9efefb0efd5cec": "Gibbs sampler convergence diagnostics methods",
+ "6d904c90d229473156a05556": [
+  "Gibbs sampler convergence diagnostics methods"
+ ],
+ "25ac646c13f2e54ef16de487": "R-hat convergence diagnostic for MCMC chains",
+ "de4bc57a4bd405d39f415883": [
+  "R-hat convergence diagnostic for MCMC chains"
+ ],
+ "2eccf4819025c8fa1bc267b6": "kernel trick in support vector machine",
+ "19dbfe82a3fa5b8da1a4ffe9": [
+  "kernel trick in support vector machine"
+ ],
+ "ebc7f94c2e3251dca5eb2233": "How do kernels work in support vector machines?",
+ "ddaa1574b0034fcda8d3fce2": [
+  "How do kernels work in support vector machines?"
+ ],
+ "efff71240f1bee294da5f00c": "intuitive explanation of SVM kernel mapping",
+ "d3c9a6e92f6e1c99b9ec3341": [
+  "intuitive explanation of SVM kernel mapping"
+ ],
+ "02031cb8c1cd40999ca3489e": "benefits of using kernel functions in classification algorithms",
+ "f77cdbe17cb49d663a3c84a0": [
+  "benefits of using kernel functions in classification algorithms"
+ ],
+ "fe4699d9141ab7494fbd702e": "Reasons for using bootstrapping in statistics and data analysis",
+ "ead7fb63ee669ad41d9596c0": [
+  "Reasons for using bootstrapping in statistics and data analysis"
+ ],
+ "9a6cb7e94775c35e0815163a": "benefits of bootstrap resampling method",
+ "4b39a4717b82c43ef965e481": [
+  "benefits of bootstrap resampling method"
+ ],
+ "3cfd1390d67384df7df24f1d": "bootstrapping standard error estimation process",
+ "d4357e02bbcddf76f12aad90": [
+  "bootstrapping standard error estimation process"
+ ],
+ "a14158870776f7917c417f38": "When is bootstrap preferred over traditional statistical methods?",
+ "957f247131e20b3f5583057f": [
+  "When is bootstrap preferred over traditional statistical methods?"
+ ],
+ "031c013021c309671d0ddecd": "Interpretation of ROC AUC in machine learning",
+ "5011952ce5966b8c896a48a1": [
+  "Interpretation of ROC AUC in machine learning"
+ ],
+ "04f08938a9d8402878fe76e6": "What does the ROC AUC value represent?",
+ "9508e68cca4b3dee99f167b5": [
+  "What does the ROC AUC value represent?"
+ ],
+ "780968ffa9a1a23eb6bc4f72": "Interpretation of an AUC score of 0.8 in binary classification performance",
+ "a9948838fcc7fb6c10eef99a": [
+  "Interpretation of an AUC score of 0.8 in binary classification performance"
+ ],
+ "872b3c4fb33ecc410dba8ab1": "How to interpret receiver operating characteristic (ROC) curves in model evaluation",
+ "9d149a2f6b981bc61e86ace9": [
+  "How to interpret receiver operating characteristic (ROC) curves in model evaluation"
+ ],
+ "6fe3c073337392ca0a4692d1": "definition of propensity score matching",
+ "ad528ecf40419b3c4d8a687b": [
+  "definition of propensity score matching"
+ ],
+ "3dc261a3704feac181c1c8c8": "propensity score matching control for confounding",
+ "588c072b973a84653d5f3dad": [
+  "propensity score matching control for confounding"
+ ],
+ "6ca862426e967c2d0dccfeeb": "simple explanation of propensity score analysis",
+ "482f29501fb799252235f76b": [
+  "simple explanation of propensity score analysis"
+ ],
+ "f1976a0cfb5cb603b32919de": [
+  "matching methods in causal inference"
+ ],
+ "276590f18f75f0d71abf60d5": "missing data imputation techniques and methods",
+ "411843e83bac8c22895efec8": [
+  "missing data imputation techniques and methods"
+ ],
+ "dbb7679634214a2aaa4c2cbc": "missing data imputation methods for survey variables",
+ "6447fb078a783cadf310c671": [
+  "missing data imputation methods for survey variables"
+ ],
+ "c124df2a1b0c4095560ea80c": "multiple imputation versus mean replacement",
+ "339173e5ad9ea0f407db62cc": "best practices for data imputation in Python and R",
+ "a5ed6ef58ae496d462f9a1fb": [
+  "best practices for data imputation in Python and R"
+ ],
+ "8a883a29415a4290fff8056b": "gradient descent getting stuck in local minima convergence issues",
+ "388b9eca95407488e4771e83": [
+  "gradient descent getting stuck in local minima convergence issues"
+ ],
+ "861c05d8499631570d91863d": "methods to escape local minima in neural network training optimization techniques such as stochastic gradient descent, momentum, learning rate schedules, Adam optimizer, simulated annealing, batch normalization, and other advanced optimizers",
+ "96f5c20139e7c06f66075878": [
+  "methods to escape local minima in neural network training optimization techniques such as stochastic gradient descent, momentum, learning rate schedules, Adam optimizer, simulated annealing, batch normalization, and other advanced optimizers"
+ ],
+ "74adecac9f814bc98bb606fa": "stochastic gradient descent avoidance of local minima, convergence to global optimum, SGD global minimum behaviorstochastic gradient descent avoidance of local minima, convergence to global optimum, SGD global minimum behavior",
+ "feb1f4aad734bfb08f195798": [
+  "stochastic gradient descent avoidance of local minima, convergence to global optimum, SGD global minimum behaviorstochastic gradient descent avoidance of local minima, convergence to global optimum, SGD global minimum behavior"
+ ],
+ "313211893a892ab4e15f1c60": "saddle points local minima optimization issues gradient descent escaping saddle points non‑convex optimization algorithms\u0000",
+ "cc6bd10e7a60c201e25fe420": [
+  "saddle points local minima optimization issues gradient descent escaping saddle points non‑convex optimization algorithms\u0000"
+ ],
+ "2faef88960a9294fec4a7eff": "collaborative filtering algorithm how it works explanation\u0000",
+ "f803bb7975dc9375b3dbcdbf": [
+  "collaborative filtering algorithm how it works explanation\u0000"
+ ],
+ "da2c4018b18c3306fff53eb9": "user-based collaborative filtering versus item-based collaborative filtering",
+ "0e2779c8af9f32e9f4c7235b": [
+  "collaborative filtering recommendation algorithms"
+ ],
+ "15306a9b3e497340c0689930": "matrix factorization techniques for recommender systems explanation tutorial\u0000",
+ "852025ae0b2ed033471963f8": [
+  "matrix factorization techniques for recommender systems explanation tutorial\u0000"
+ ],
+ "2c7cf1a3fb14a5419390a3bc": "cross-validation techniques for detecting and preventing overfitting in machine learning models",
+ "855646dd4fc23935f609954f": [
+  "cross-validation techniques for detecting and preventing overfitting in machine learning models"
+ ],
+ "44d0a38f13a931beceff920f": "regularization methods that handle multicollinearity better",
+ "a4cc9dd484e1c465979e6e8a": [
+  "regularization methods that handle multicollinearity better"
+ ],
+ "8528fccc9a937dbeca88cfa1": "difference between confidence interval and prediction interval",
+ "b3a025edfe0a9ba77af82f14": "AIC vs BIC which penalizes variables more strictly Akaike Information Criterion Bayesian Information Criterion variable penalty comparison",
+ "e7b9c1709fc3515581348800": "Poisson distribution assumption about mean and variance relationship",
+ "8eeef38326008016371e450b": [
+  "Poisson distribution assumption about mean and variance relationship"
+ ],
+ "baab4efbfef12270f58f1f10": "Random Forest increasing number of trees effect on overfitting\u0000",
+ "259b89cc50ffbaab019ee0d6": [
+  "Random Forest increasing number of trees effect on overfitting\u0000"
+ ],
+ "6091e0edb93d30a9ad3ea701": "maximum likelihood estimator unbiasedness bias",
+ "39831430ccd00accdc22af12": [
+  "maximum likelihood estimator unbiasedness bias"
+ ],
+ "a8f2242210ee943dab32fda4": "methods to test stationarity in time series, including Augmented Dickey-Fuller test, KPSS test, Phillips‑Perron test, and other unit root and stationarity tests.",
+ "224ede0dca3fb8e136f7a18a": [
+  "methods to test stationarity in time series, including Augmented Dickey-Fuller test, KPSS test, Phillips‑Perron test, and other unit root and stationarity tests."
+ ],
+ "c2c373cf72677d2772695377": "scale features before principal component analysis",
+ "29275a835000eea0c01bee43": [
+  "scale features before principal component analysis"
+ ],
+ "52e0300738d57a1de168ef5a": "author recommendation for handling U‑statistic calculation and author's definition of a non‑parametric test",
+ "01f8bcf429802d5e1d7a1cd0": [
+  "author recommendation for handling U‑statistic calculation and author's definition of a non‑parametric test"
+ ],
+ "ac80989a85f8d73caac9ed4d": "advantages of ReLU activation function compared to sigmoid in deep neural networks",
+ "0bcf7524ba57ec33ce0b1f6e": [
+  "advantages of ReLU activation function compared to sigmoid in deep neural networks"
+ ],
+ "544348cc1fc2bcfc5369b923": "bootstrap confidence interval construction methods using bootstrap samples, including percentile and bias‑corrected accelerated (BCa) approaches",
+ "cdb49cec6a275eaa96d32262": [
+  "bootstrap confidence interval construction methods using bootstrap samples, including percentile and bias‑corrected accelerated (BCa) approaches"
+ ],
+ "780cc4d1281bbb5917104811": "weak instrument problem effects in instrumental variables estimation, consequences of weak instruments, bias and inconsistency in IV estimates, weak instrument diagnostics and remedies",
+ "1537466b14caf7514975cfad": [
+  "weak instrument problem effects in instrumental variables estimation, consequences of weak instruments, bias and inconsistency in IV estimates, weak instrument diagnostics and remedies"
+ ],
+ "2c9b52ea58c4f964f10800b2": "learning rate decay schedule effect on optimization convergence, learning rate annealing, optimizer convergence, training stability",
+ "dfa9b88cc06d1477729c930a": [
+  "learning rate decay schedule effect on optimization convergence, learning rate annealing, optimizer convergence, training stability"
+ ],
+ "509b0f50badd36b83bf1b27d": "why mean imputation is generally not recommended disadvantages drawbacks for missing data handling",
+ "7cd6b59a1bb57727d7d0d60f": [
+  "why mean imputation is generally not recommended disadvantages drawbacks for missing data handling"
+ ],
+ "42ff1ec4ffaddef7038c2828": "UMAP vs t‑SNE comparison of global structure preservation in dimensionality reduction.",
+ "06cb542eef16c43806c28330": "effect of class imbalance on ROC curve compared to precision‑recall curve performance",
+ "a99b87c646083f3f2a90491b": [
+  "effect of class imbalance on ROC curve compared to precision‑recall curve performance"
+ ],
+ "c5e22b42106c4d11dc9bafc4": "when to use random intercept versus random slope in mixed effects models",
+ "c4fa930df1050a2dbdf49489": "When to prefer F1 score over accuracy for evaluating classification models?",
+ "41c668316ef3f9d32d7ed498": [
+  "When to prefer F1 score over accuracy for evaluating classification models?"
+ ],
+ "f24a9bae9af1a8aedebf27a5": "right censoring impact on Kaplan-Meier estimator calculation and survival curve accuracy",
+ "38bdede248b4215850f6e125": [
+  "right censoring impact on Kaplan-Meier estimator calculation and survival curve accuracy"
+ ],
+ "967737a3b6bce997fa2271e4": "effect of running multiple simultaneous A/B tests on false positive rate, multiple comparisons problem, familywise error rate, type I error, false discovery rateeffect of running multiple simultaneous A/B tests on false positive rate, multiple comparisons problem, familywise error rate, type I error, false discovery rate",
+ "4501609fd8283ae8cf2764e0": [
+  "effect of running multiple simultaneous A/B tests on false positive rate, multiple comparisons problem, familywise error rate, type I error, false discovery rateeffect of running multiple simultaneous A/B tests on false positive rate, multiple comparisons problem, familywise error rate, type I error, false discovery rate"
+ ],
+ "5b81be08a7cd62fa18c0fcef": "gradient boosting versus bagging methods comparison random forest differences",
+ "0ca5e81d7bd7c0add11420b9": "AIC BIC mathematical penalty comparison and guidelines for choosing between them",
+ "c22c84079f6320165f7ded5d": [
+  "AIC BIC mathematical penalty comparison and guidelines for choosing between them"
+ ],
+ "f9192c9dc5a95eb358fa3dbb": "bagging vs boosting differences in combining weak learners",
+ "79e03d3cc08bedd2c728114e": "relationship between Type I error, Type II error, and statistical power",
+ "d2ed922c96c0d5ed0b92a0bb": "precision recall trade-off and how F1 score summarizes the trade-off",
+ "8e107954592f06c153200b1b": [
+  "precision recall trade-off and how F1 score summarizes the trade-off"
+ ],
+ "c977c7d4d866831728530043": "Lasso versus Ridge regression penalty comparison behavior with highly correlated features, L1 regularization vs L2 regularization, multicollinearity effects.",
+ "aec496f7bd2ef6a06b60daa5": "difference between PCA and factor analysis in handling observed variance",
+ "102e87744f18504c28414043": "SGD versus Adam optimizer convergence behavior and learning rate comparison",
+ "d79b11b5bd3d354545897f02": "difference between confidence intervals and credible intervals",
+ "82387e7055630aacbb652f84": "Random Forest parallel training variance reduction comparison with Gradient Boosted Trees",
+ "3e3119a8f0bd9261d392f595": [
+  "Random Forest parallel training variance reduction comparison with Gradient Boosted Trees"
+ ],
+ "facd86041240b577b1f86bff": "Wald test versus Likelihood Ratio test comparison for parameter significance in statistical models",
+ "5cf4c9d81439a9e9eb31055f": "relationship between Kullback-Leibler divergence and cross entropy",
+ "f5717b56623915f630072096": "bagging prediction accuracy comparison random forests model performance\u0000",
+ "7caf990de4a4f2d084cd45dd": [
+  "bagging prediction accuracy comparison random forests model performance\u0000"
+ ],
+ "f55612b9563734f0196fe10e": "DBSCAN versus K-means comparison of handling non-convex cluster shapes",
+ "8e332833fec960f631485fe5": "t-SNE vs UMAP differences in preserving global structure",
+ "87bb79544fc7ede74272c00c": "Gelman‑Rubin diagnostic (R̂) comparison with MCMC autocorrelation time (effective sample size) methods and interpretation.",
+ "ec779d1e479e38a8968bfc4d": [
+  "Gelman‑Rubin diagnostic (R̂) comparison with MCMC autocorrelation time (effective sample size) methods and interpretation."
+ ],
+ "d0ac27b18f8d3a4a17939b26": "random intercept vs random slope models hierarchical regression comparison",
+ "0b95ea3a4f3d4f48dabca604": "RNN versus Transformer long-range dependencies comparison\u0000",
+ "60c60a1a24170ad001c52d03": "relationship between kernel trick and support vector classifiers",
+ "c0ad51a7a6c08ff6d931745a": "target encoding vs one-hot encoding comparison for high‑cardinality categorical featurestarget encoding vs one-hot encoding comparison for high‑cardinality categorical features",
+ "ebd48cc529b19ccd12431837": "Benjamini-Hochberg procedure mechanism for controlling false discovery rateBenjamini-Hochberg procedure mechanism for controlling false discovery rate",
+ "52627f2b07275af877780044": [
+  "Benjamini-Hochberg procedure mechanism for controlling false discovery rateBenjamini-Hochberg procedure mechanism for controlling false discovery rate"
+ ],
+ "f2ac1bf548b999119f3dbf8a": "intuition behind copulas for modeling joint distributions",
+ "6200ed8c532c8e05f2b7d778": [
+  "intuition behind copulas for modeling joint distributions"
+ ],
+ "d84e477d7f9b8cce152de554": "Hosmer-Lemeshow test logistic regression calibration assessment",
+ "e907da242a2dd635aa902d51": [
+  "Hosmer-Lemeshow test logistic regression calibration assessment"
+ ],
+ "f73564ec89ef8d040775712f": "Jackknife estimation of parameter bias and comparison with bootstrap methods",
+ "89bdbc40a653b77ead406c3b": [
+  "Jackknife estimation of parameter bias and comparison with bootstrap methods"
+ ],
+ "3d4f60c7a9e424189dbb3d75": "core assumptions required for causal identification using instrumental variables",
+ "84f6503dba9ea915fac4fcd9": [
+  "core assumptions required for causal identification using instrumental variables"
+ ],
+ "094d61ca672f995e84d454d9": "Mahalanobis distance mathematical definition concept and applications",
+ "e9a0ac991bb0292fbe4f3b4e": [
+  "Mahalanobis distance mathematical definition concept and applications"
+ ],
+ "a8d498065cb5d958e05b894f": "Nelder-Mead simplex algorithm optimization of non-differentiable functions explanationNelder-Mead simplex algorithm optimization of non-differentiable functions explanation",
+ "2b93748d8436a187ac3820de": [
+  "Nelder-Mead simplex algorithm optimization of non-differentiable functions explanationNelder-Mead simplex algorithm optimization of non-differentiable functions explanation"
+ ],
+ "796b2bf846fbd7bc8dc1da66": "Expectation Maximization algorithm parameter estimation with missing data\u0000",
+ "1c8ef02d2c4a93602fe3ccc9": [
+  "Expectation Maximization algorithm parameter estimation with missing data\u0000"
+ ],
+ "0d09bbbadcb7474bef222bd5": "Gibbs sampling concept explanation and differences compared to Metropolis-Hastings",
+ "2715647a8a48180cf176cdb1": [
+  "Gibbs sampling concept explanation and differences compared to Metropolis-Hastings"
+ ],
+ "f717c15108e24f97f1b33c04": "Hausman specification test purpose and application in panel data analysis",
+ "96211a4004bbfbdd27941ef2": [
+  "Hausman specification test purpose and application in panel data analysis"
+ ],
+ "da6407fedcace967242ec26d": "Tweedie distributions and link functions in generalized linear models",
+ "f22a1addee5d56311468e9b8": [
+  "Tweedie distributions and link functions in generalized linear models"
+ ],
+ "db5b7aa514e94818bdcc1c6d": "Heckman correction method for adjusting sample selection bias explanation",
+ "42e4487020e7e5bc3358dd94": [
+  "Heckman correction method for adjusting sample selection bias explanation"
+ ],
+ "3a1c5eaf6e5ebc0fb898a567": "local linear regression nonparametric smoothing concept definition and explanation",
+ "7f1c41db22dc1691893143d3": [
+  "local linear regression nonparametric smoothing concept definition and explanation"
+ ],
+ "d89c3bbaa8c73c48c97943a8": "Ljung-Box test evaluation of residual autocorrelation",
+ "ebacc2db36d2d8de65ec952e": [
+  "Ljung-Box test evaluation of residual autocorrelation"
+ ],
+ "6b7ae044dc41bbf56faf464e": "Moran's I statistic meaning and measurement in spatial autocorrelation analysis",
+ "81b679eafaa5f6cc38feb571": [
+  "Moran's I statistic meaning and measurement in spatial autocorrelation analysis"
+ ],
+ "aee81fe2e082defec80a06a5": "Bayes factor model comparison in Bayesian statistics\u0000",
+ "749f86a3df582aa9c303f403": [
+  "Bayes factor model comparison in Bayesian statistics\u0000"
+ ],
+ "c0a1c8770690109ee7b7a508": "difference between path analysis and structural equation modeling",
+ "5690bf78cf65dd547d5cdf27": "sample size calculation using power analysis methods and formulas",
+ "52ef3ffc2fa0cd88ddb93f9f": [
+  "sample size calculation using power analysis methods and formulas"
+ ],
+ "ac76803b5338057f20bc6e9a": "intuitive interpretation of canonical parameterization of the beta distribution",
+ "a9046c2810c42cd73d48da35": [
+  "intuitive interpretation of canonical parameterization of the beta distribution"
+ ],
+ "54bf6373c43fbbd7660a41f9": "SAS PROC LOGISTIC goodness of fit tests large datasets problematic literature recommendations",
+ "fc001fab9f975287e0fbb667": [
+  "SAS PROC LOGISTIC goodness of fit tests large datasets problematic literature recommendations"
+ ],
+ "8840b162b14c55ac893496cf": "difference between contingency table chi-squared test and McNemar's test and appropriate applications",
+ "54741b82c1d234ca2af80126": "Kolmogorov distribution supremum of Brownian bridge",
+ "a88c0ba51df095e8ce109a9a": [
+  "Kolmogorov distribution supremum of Brownian bridge"
+ ],
+ "489f0308bc4321567e2295b6": "t-test appropriate for comparing differences between two sub-samples independent samples t-test paired t-test two-sample t-test statistical significance",
+ "96591c051242a217a6f100b4": [
+  "t-test appropriate for comparing differences between two sub-samples independent samples t-test paired t-test two-sample t-test statistical significance"
+ ],
+ "de8ca8ded67899ae7c4bd401": "multivariate regression techniques for modeling multiple dependent variables (yi)",
+ "bbf2f73479163dcd92a754e1": [
+  "multivariate regression techniques for modeling multiple dependent variables (yi)"
+ ],
+ "a668841aa846b45036dedf80": "estimate moment generating function from sample data",
+ "7110c3d6eb32554b99e5c1c2": [
+  "estimate moment generating function from sample data"
+ ],
+ "965df89a1415be050c615e61": [
+  "Poisson regression predictions"
+ ],
+ "9b75c76ef6296459cb51b240": "Limitations and drawbacks of Pearson correlation coefficient as a statistical metric",
+ "91130b167e9060e61433363f": [
+  "Limitations and drawbacks of Pearson correlation coefficient as a statistical metric"
+ ],
+ "f9efaeefef9205fe91143b33": "statistical reasons for defining BMI as weight divided by height squared",
+ "bde7df8a95e5ffc2c967d43d": [
+  "statistical reasons for defining BMI as weight divided by height squared"
+ ],
+ "2e0fa4b16bbf1a131b1bc6ce": "Gaps in histogram of sampling distribution",
+ "e229a1bcab99ece5c96cd289": [
+  "Gaps in histogram of sampling distribution"
+ ],
+ "496b8b1c860472158e924230": "mathematical notation representation dummy one-hot indicator variables",
+ "f96f33869b7c90550e8175ed": [
+  "mathematical notation representation dummy one-hot indicator variables"
+ ],
+ "e48364c117aff33aa17c8771": "Causality omitted variable bias",
+ "11c99aa9f734e3026c181275": [
+  "Causality omitted variable bias"
+ ],
+ "be2b8f042f084dc91d16dde3": "properties and laws of conditional expectation",
+ "05a1c8709a8c6a2739e4613b": [
+  "properties and laws of conditional expectation"
+ ],
+ "e813d4e28b0151e6331e8af6": "How to inspect and test the assumption of homoscedasticity in regression analysis",
+ "e1ea484dd57299a38cb56bec": [
+  "How to inspect and test the assumption of homoscedasticity in regression analysis"
+ ],
+ "7692fb1ce582e90eb63c7ffc": "Neural networks activation functions active input range",
+ "423605df83be284f14f68d5b": [
+  "Neural networks activation functions active input range"
+ ],
+ "9eb65ecca29885af2325eb40": "Why can the results of predict_proba be slightly different from predict for SVC in scikit-learn and where is the implementation detailed",
+ "a7a6d92758313bc4ffc4e5ad": "power analysis non-parametric tests",
+ "8f3a9a877684f699d0665c0d": [
+  "power analysis non-parametric tests"
+ ],
+ "0ed3c4b3ea6feaf1e78f5986": "Comparing two means from the same person at a single time point",
+ "2fd98e26c7c5ab8d154c6fa9": [
+  "Comparing two means from the same person at a single time point"
+ ],
+ "8f364d9c9a574547e4814b25": "Investigating potential autocorrelation between binary response variables in panel data",
+ "341a7386bac5c2d95c40779c": [
+  "Investigating potential autocorrelation between binary response variables in panel data"
+ ],
+ "6747326808cae4bb17238c74": "two precise conditions guarantee consistency of Method-of-Moments estimator",
+ "58dca68a423ecd3fc846bca7": [
+  "two precise conditions guarantee consistency of Method-of-Moments estimator"
+ ],
+ "36e4dc667c53da7c80d672fd": "Comparing proportions between two groups statistical test",
+ "c5aa033ee498b37142cda321": [
+  "Comparing proportions between two groups statistical test"
+ ],
+ "4da96563aef076c268b866e5": "Why is it impossible to create an ExtraTreesClassifier-like ensemble classifier with a decision boundary function similar to a Support Vector Machine",
+ "800760bdce0c19297021b07b": [
+  "Why is it impossible to create an ExtraTreesClassifier-like ensemble classifier with a decision boundary function similar to a Support Vector Machine"
+ ],
+ "d2379160828be87f850dacb5": "common mistakes and errors in statistical power analysis",
+ "9e2b543969006579c421e70c": [
+  "common mistakes and errors in statistical power analysis"
+ ],
+ "9c5fd2362356d86efe201181": "How to test if two populations have the same demographics statistical test",
+ "f350e091378f48ac35a5d4c1": [
+  "How to test if two populations have the same demographics statistical test"
+ ],
+ "0925494d2bc791c34f21ad9d": "Creating contingency tables and calculating effect size using Chi-squared test and Cramer's V",
+ "c4c16d8bf77dafd6778c0bf4": [
+  "Creating contingency tables and calculating effect size using Chi-squared test and Cramer's V"
+ ],
+ "8737df1dc4ef4a09614e5fb9": "Tobit model in R",
+ "d01896868ada4346b56c8d81": [
+  "Tobit model in R"
+ ],
+ "3a24feac2028526ebc735994": "likelihood function for 8 heads in 10 coin tosses",
+ "fb78e9806fdd31fe25e2cf29": [
+  "likelihood function for 8 heads in 10 coin tosses"
+ ],
+ "01c052cddfea14f166b536bb": "treating heteroscedasticity in regression using weighted least squares",
+ "2bfcd05c188768d5a61b2933": [
+  "treating heteroscedasticity in regression using weighted least squares"
+ ],
+ "f3be57d1719b0a4df8aa8b42": "Poisson regression strong pattern in residuals",
+ "eea3183528db8aba28ee7078": [
+  "Poisson regression strong pattern in residuals"
+ ],
+ "4db78c7f4a1c9b2e13bbab0a": "recommended approach for handling multiple testing corrections and autocorrelation simultaneously or in separate steps",
+ "56f9c4f955d5d4093ca2c8cd": [
+  "recommended approach for handling multiple testing corrections and autocorrelation simultaneously or in separate steps"
+ ],
+ "cdb46e614f914f81442e4902": "Common alternatives to cross-validation for estimating the error of a linear model and when sample splitting is appropriate",
+ "269ce749168c91182032dac1": [
+  "Common alternatives to cross-validation for estimating the error of a linear model and when sample splitting is appropriate"
+ ],
+ "7f551415df7c953d22c343bd": "Converting continuous variable to categorical in survival analysis to identify optimal cutpoint for most significant difference",
+ "4aa657b97b801b6f57a2642d": "Number of samples vs number of features",
+ "806f50a2372a27cf4c52eb41": [
+  "Number of samples vs number of features",
+  "sample size considerations in statistics",
+  "feature dimensionality effects in machine learning"
+ ],
+ "9112653284101bef54b324fb": "Are gridlines and grey backgrounds considered chartjunk and should they be used only on an exception basis",
+ "e882663aa514bb262b72bb56": [
+  "Are gridlines and grey backgrounds considered chartjunk and should they be used only on an exception basis"
+ ],
+ "d47663386a073100fe3d92e4": "linear regression horizontal noise in predictor variable effect on slope coefficient estimate",
+ "12e795c079b0db9711fe3b38": [
+  "linear regression horizontal noise in predictor variable effect on slope coefficient estimate"
+ ],
+ "7cb79344c3a95ff29b570624": "optimal number of features sample size relationship classification rules",
+ "8733670c88f7d544a7622dc8": [
+  "optimal number of features sample size relationship classification rules"
+ ],
+ "763ac81d482fe9bf7880a815": "Poisson GLM weighted least squares approximation mean variance relationship",
+ "dbdfbf4ee4fb29f0c87c65e4": [
+  "Poisson GLM weighted least squares approximation mean variance relationship"
+ ],
+ "ea6810a4e18a9f4fb597ed98": [
+  "Allowing interaction of smooth by categorical predictor to vary across levels of random effect"
+ ],
+ "5dbb838fc30ce04d57058ec6": "R code mixture components parameter definition Metropolis algorithm vs Metropolis-Hastings",
+ "f55a786affefebbf3b65f0f3": "Why is model comparison using k-fold cross-validation only valid when the exact same data split is used for each model and how does re-sampling affect the results",
+ "330783a53cc0d15816412f4a": [
+  "Why is model comparison using k-fold cross-validation only valid when the exact same data split is used for each model and how does re-sampling affect the results"
+ ],
+ "2bf9aa45fa029eb35118655f": "pgmpy BayesianModel.py bug descendants of node return empty fix",
+ "e1b68eeef4a7d398ff38b932": [
+  "pgmpy BayesianModel.py bug descendants of node return empty fix"
+ ],
+ "ad56e542a52c55306f247706": "Methods for specifying priors from data empirical Bayes data-driven priors",
+ "8ffa530fe9827520e6757cd8": [
+  "Methods for specifying priors from data empirical Bayes data-driven priors"
+ ],
+ "d9297511feed06e8b6d3e7b5": "Cost-sensitive SVM implementation in scikit-learn",
+ "12a3f8a4dc7cb2dde3e2620d": [
+  "Cost-sensitive SVM implementation in scikit-learn"
+ ],
+ "7a24efe5e064ce0bcc7ed10d": "asymmetric loss function for forecasting penalizing underprediction more than overprediction",
+ "d40e134e3d8227ee73956718": [
+  "asymmetric loss function for forecasting penalizing underprediction more than overprediction"
+ ],
+ "ccec48e3e61f5a6fce897303": "Questionable beta regression results",
+ "1e28470ed372ff4f91618d67": [
+  "Questionable beta regression results"
+ ],
+ "da70fcbfedf7f8a00051d0e7": [
+  "Extent of multiple testing correction"
+ ],
+ "bc21299ba1d49de6a9393803": "Why write 1.2 x 10^1 instead of 12 in scientific notation",
+ "5138be367a66de4b5ac36d1c": [
+  "Why write 1.2 x 10^1 instead of 12 in scientific notation"
+ ],
+ "3aa3807c966dc3a2867c604e": "Why is merging categories of a predictor like rank in logistic regression based on similar response rates problematic and how does collinearity complicate separating their effects",
+ "5e714fa07fbc5841ab247888": [
+  "Why is merging categories of a predictor like rank in logistic regression based on similar response rates problematic and how does collinearity complicate separating their effects"
+ ],
+ "8b62cafb689149d703debea3": "Jensen-Shannon divergence bivariate normal distributions",
+ "9eea925ced2c6daaff2a984a": [
+  "Jensen-Shannon divergence bivariate normal distributions"
+ ],
+ "0359a698dadb1acf48439f5e": "Locally weighted regression LOWESS data partitioning modeling method relation to moving average",
+ "ccce9135dfa8e7518796f3de": [
+  "Locally weighted regression LOWESS data partitioning modeling method relation to moving average"
+ ],
+ "ad7d38e0d48758c35de7d83a": "Extension of Dvoretzky-Kiefer-Wolfowitz inequality to two empirical distributions and relation to Kolmogorov-Smirnov test",
+ "691911474e8ee7b47e8d30fa": [
+  "Extension of Dvoretzky-Kiefer-Wolfowitz inequality to two empirical distributions and relation to Kolmogorov-Smirnov test"
+ ],
+ "679130e3f2433d73fc80d611": "regression analysis for ranked data ordinal regression",
+ "3e9757d4aaefd88ae6905dcc": [
+  "regression analysis for ranked data ordinal regression"
+ ],
+ "88f44c93131b37bfb09fc1e1": "Why is covariance matrix not positive-definite when number of observations is less than number of dimensions",
+ "bad1fef7795de2819258e32f": [
+  "Why is covariance matrix not positive-definite when number of observations is less than number of dimensions"
+ ],
+ "4dd519c27e128908851e5924": "Why is ROC AUC heavily criticized for model comparison and what alternative coherent measure is recommended",
+ "b2a675096031070f714aea5e": [
+  "Why is ROC AUC heavily criticized for model comparison and what alternative coherent measure is recommended"
+ ],
+ "8f7db63c38a64e9625a38616": "quadratic-based estimation symmetric residuals properties",
+ "793d5e3a8004b3a1d846d569": [
+  "quadratic-based estimation symmetric residuals properties"
+ ],
+ "1738ea733bf3b02122e0272f": "lmer function automatic nested grouping variable creation equivalent to manually combining five categorical variables",
+ "eb50f3995634821261c4a939": [
+  "lmer function automatic nested grouping variable creation equivalent to manually combining five categorical variables"
+ ],
+ "10e9575b5d1ae3e0757c3889": "Jensen's inequality expectation of log ratio of densities weak information inequality maximum likelihood estimation",
+ "d47f37920e15a5e50074cf29": [
+  "Jensen's inequality expectation of log ratio of densities weak information inequality maximum likelihood estimation"
+ ],
+ "28c3a1df60b2bc002f35cc71": "resettest in lmtest unexpected behavior on perfect fit",
+ "f313f994f6ceb44e2829a8ce": [
+  "resettest in lmtest unexpected behavior on perfect fit"
+ ],
+ "a97dd4159b879644e9fa7388": "recommended programming language for prototyping machine learning problems",
+ "59c04a5e32b562ac0a5c221e": [
+  "recommended programming language for prototyping machine learning problems"
+ ],
+ "2d4eaaed1da2d0bb5be54022": [
+  "Interpretation of correlation coefficient between two binary variables"
+ ],
+ "1722071ace475aa78f368485": "Probability that a new observation belongs to the same population as a given sample",
+ "369e68aa8e65e5494305fa00": [
+  "Probability that a new observation belongs to the same population as a given sample"
+ ],
+ "a6c4cbc180a910537ffab160": "Machine learning methods for Bernoulli trials",
+ "dd367364cabc30aa28b2562b": [
+  "Machine learning methods for Bernoulli trials"
+ ],
+ "6ed20793bb4b1018297bf20a": "Why do typical sequences have probabilities approximately 2^{-nH(p)}",
+ "f145e9d918b2fb5ab09fb514": [
+  "Why do typical sequences have probabilities approximately 2^{-nH(p)}"
+ ],
+ "76f4f5f860308198646737fd": [
+  "Need for assumption of continuity of the distribution"
+ ],
+ "6bbeef5ad1b2a6c071691598": "fitglme StartMethod parameter initial point Normal distribution alternative function",
+ "578d677bc23d92bf310a6993": [
+  "fitglme StartMethod parameter initial point Normal distribution alternative function"
+ ],
+ "f01cad682751ed058d585e66": "Two-part model for ordinal data",
+ "209dee03186ef2d0ac9e48c7": [
+  "Two-part model for ordinal data"
+ ],
+ "2e59c844c82834123eaba81c": "How to analyze and model time data that is not time series",
+ "a5979afa075a3ad2a8edbe78": [
+  "How to analyze and model time data that is not time series"
+ ],
+ "67b6c19187e1313f9fc0ac12": "background class meaning in image-based machine learning and texture classification",
+ "d04aa9b864bb15bdfb694831": [
+  "background class meaning in image-based machine learning and texture classification"
+ ],
+ "6a44f60a677825e5a901f83d": "Simulating the effect of confounders on other confounders to test an estimator",
+ "d0cc68ffc216b18c4dfd6b6d": [
+  "Simulating the effect of confounders on other confounders to test an estimator"
+ ],
+ "ab72e700fb2e6fd88b33e036": "author recommended action handling U-statistic calculation exact definition non-parametric",
+ "ff915eec96c592becae7100b": [
+  "author recommended action handling U-statistic calculation exact definition non-parametric"
+ ],
+ "08e5d08fc3dda5b70b79a2fc": "speed up correlation calculation in R single core",
+ "3dae309276b1df18835e8079": [
+  "speed up correlation calculation in R single core"
+ ],
+ "1587266ca144bab1ca51377a": "Kendall's tau as a function of theta Frank copula formulas tables",
+ "9e253ab38d598615b28c4945": [
+  "Kendall's tau as a function of theta Frank copula formulas tables"
+ ],
+ "43dd2d32d9e9c6deeaa43e42": "time series neural network forecasting beyond current data",
+ "b6ac7092bd722b4a9650cd67": [
+  "time series neural network forecasting beyond current data"
+ ],
+ "9f1ace52e5fc8f4d4862ff8e": "Does using both training and test sets for hyperparameter tuning lead to overfitting",
+ "95946b7822aac319a868bbaa": [
+  "Does using both training and test sets for hyperparameter tuning lead to overfitting"
+ ],
+ "63b753b3d8b59d7d31aea46e": "difference between 2x2 factorial design experiment and 2-way ANOVA",
+ "3d435db549f8a875e8a4ba99": "Poisson probability formula for observing more than 200 events with daily mean intensity lambda 3 over time period T 60 days",
+ "c4385696147a691ab242bbb4": [
+  "Poisson probability formula for observing more than 200 events with daily mean intensity lambda 3 over time period T 60 days"
+ ],
+ "3c69eaeee62c4462abc498b7": "Evaluate model performance using bootstrap resampling",
+ "5ca72d304fa7c40398167c44": [
+  "Evaluate model performance using bootstrap resampling"
+ ],
+ "f6aadc373c213c894539f707": "Is it statistically valid to select features based on p-values",
+ "ef5f6ecfa0474901be5a2962": [
+  "Is it statistically valid to select features based on p-values"
+ ],
+ "fd4abf512b48033d085a6176": "Jaccard Similarity data mining homework problem",
+ "f7a3cf8d1f26d4da76f8e5e2": [
+  "Jaccard Similarity data mining homework problem"
+ ],
+ "fb13794d9eceb560b4daf163": "How to perform model selection and training",
+ "2d1a55fe11b9a2c5e7974bbb": [
+  "How to perform model selection and training"
+ ],
+ "d3560953a83e64b6f17efe89": "Why does a machine learning model overfit despite selecting the best hyperparameters in each tuning step",
+ "9043af8d11cf4593ddbb7870": [
+  "Why does a machine learning model overfit despite selecting the best hyperparameters in each tuning step"
+ ],
+ "1eac992465c0952a044d3aff": "orthogonal polynomials cross validation subsetting before or after construction",
+ "d6e02e08da182bf05f3843a0": [
+  "orthogonal polynomials cross validation subsetting before or after construction"
+ ],
+ "f0fa31021bea1ee7c18b551a": "Poisson regression vs linear regression appropriateness",
+ "10cb8064fc99cb284bf970e2": "logistic regression handling y=1 logit infinity",
+ "96310c5415ef97debe942bf2": [
+  "logistic regression handling y=1 logit infinity"
+ ],
+ "bb9f43739e75ce17da1fde87": "maximum likelihood estimation perspective in regression analysis comparison with mean squared error minimization derivation",
+ "835ceff99aea0c7109ad0f3d": [
+  "maximum likelihood estimation perspective in regression analysis comparison with mean squared error minimization derivation"
+ ],
+ "d162e3a9e1d7ba35e83ec39b": "two exact conditions guarantee consistency of Method of Moments MOM estimator",
+ "edc7262b689bfa1efab23ffd": [
+  "two exact conditions guarantee consistency of Method of Moments MOM estimator"
+ ],
+ "a1105847fa8ec04c058d5ca7": "Geometric bounds of autocorrelation function for short memory ARMA processes compared to long memory processes",
+ "d4e7366031b846600fdc97c0": [
+  "Geometric bounds of autocorrelation function for short memory ARMA processes compared to long memory processes"
+ ],
+ "72be1310aea86bfed77bc7d7": "argument against proposition falsification only and probability of drug effectiveness given positive test",
+ "8be126c0cebfa79b4d52f564": [
+  "argument against proposition falsification only and probability of drug effectiveness given positive test"
+ ],
+ "5e86d080c367c9e6530abed8": "How to calculate Rousseeuw and Croux Qn scale estimator for large samples",
+ "3e006fe75ffa84ef149555c2": [
+  "How to calculate Rousseeuw and Croux Qn scale estimator for large samples"
+ ],
+ "de9aae3a279e3f53bc5fdb5b": "Model fitting with Cauchy distributed errors",
+ "41fa79fbaa37973de154c048": [
+  "Model fitting with Cauchy distributed errors"
+ ],
+ "759d06f98a60c900b9545e14": "gradient boosting extrapolation performance outside training data domain",
+ "94abdd2627a8fc7ecba16d40": [
+  "gradient boosting extrapolation performance outside training data domain"
+ ],
+ "2564a4b02d62a8d4f7657b86": "Why is it incorrect to interpret p-values as the probability that findings are due to chance",
+ "cd0c592f0e77f7f9ec7f4805": [
+  "Why is it incorrect to interpret p-values as the probability that findings are due to chance"
+ ],
+ "929717208fa742c59ee50c42": "standardized mean change gain formulas change score standardization versus raw score standardization",
+ "1b6f955832983ac90131ad59": "molecular movement distribution puzzle",
+ "b126ae03bf13789fa0e70711": [
+  "molecular movement distribution puzzle"
+ ],
+ "6932900b739be30db1495b47": [
+  "Estimate statistical significance of a feature in a time series"
+ ],
+ "7499d326f39646a0d34de15d": "Why is it risky to average mechanics electricity and biology scores to find a relationship between proportion spent and average score",
+ "d73f3f0a6fa417057ce9181e": "GARCH model STATA significant coefficients but persistent volatility clustering interpretation",
+ "69cf99dedffa9604d0ab85ad": [
+  "GARCH model STATA significant coefficients but persistent volatility clustering interpretation"
+ ],
+ "e7be9f8e160ed7a928bc41eb": [
+  "Conditional expectation of Poisson process given number of events"
+ ],
+ "8069816771685bea861a36a4": "intuition for cumulative hazard function survival analysis",
+ "9eb2c4a73bcf192b4879c151": [
+  "intuition for cumulative hazard function survival analysis"
+ ],
+ "149b0ff143491ec2face464e": "Derivation of Bellman's Equation in Reinforcement Learning",
+ "9e2181c5fc28677173e271dd": [
+  "Derivation of Bellman's Equation in Reinforcement Learning"
+ ],
+ "f6b129b5f3101d9ae03f4da4": "limitations of Fruchterman‑Reingold layout algorithm for arbitrary relative placement of disconnected subgraphs in a graphlimitations of Fruchterman‑Reingold layout algorithm for arbitrary relative placement of disconnected subgraphs in a graph",
+ "b501dad340e9073d42ddaa8f": [
+  "limitations of Fruchterman‑Reingold layout algorithm for arbitrary relative placement of disconnected subgraphs in a graphlimitations of Fruchterman‑Reingold layout algorithm for arbitrary relative placement of disconnected subgraphs in a graph"
+ ],
+ "a012cfee192f5484f08d850d": [
+  "Zero-centering the testing set after PCA on the training set"
+ ],
+ "0e23bc61ceca86135aa78c35": [
+  "Survival Analysis tools in Python"
+ ],
+ "7bef0d33b5e478478c855294": [
+  "Explain why model comparison via k‑fold cross‑validation is only valid when identical data splits are used for each model, and how re‑sampling (juggling draws) affects the comparison, as described in the answer."
+ ],
+ "bcc4bfc4b5efd5d272a1e1c2": [
+  "How is the standard error calculated for the `lambda.1se` output in the cv.glmnet function?"
+ ],
+ "4a15203202469ea80a1768a1": [
+  "What is the equivalent condition for a random vector to have a multivariate normal distribution based on linear combinations of its components?"
+ ],
+ "a5dac123cfca0957410d4861": [
+  "How does statsmodels' fit option use_t affect the distribution used in Wald tests for GLM and discrete models?"
+ ],
+ "3af0fa1da7be2f409437c43d": [
+  "Comparing the variance of paired observations"
+ ],
+ "89ba4202720d126e30e65ecd": [
+  "How does Lasso penalty affect covariates based on correlation magnitude, and what role does the covariance matrix play in simple linear models?"
+ ],
+ "197515d2ad0f429b6cd80086": [
+  "Simulate a mixture distribution in R"
+ ],
+ "45e41e9e23fc0cea0a5f9137": [
+  "Simulating KL Divergence between Cauchy RV and the MLE estimate of the RV - Multimodality seems wrong"
+ ],
+ "b3b6ce02222265d82a703709": [
+  "For Welch's t‑test, why does the author say the p‑value is reliable around 0.05 but not when it is far smaller than 0.05? Summarize the reasoning from the answer."
+ ],
+ "10468a6749a87200ac288981": [
+  "Why linear regression and then approximation to the closest integer value is a bad idea if your dependent variable is ordinal?"
+ ],
+ "cffa1b04bc3679a55348c711": [
+  "How can the Kullback-Leibler (KL) divergence be used to measure closeness between distributions, and what is its main limitation as a distance metric?"
+ ],
+ "884c2a90871bfb60bfb57384": [
+  "From beta distribution to Dirichlet: Estimation of the concentrantion parameters"
+ ],
+ "96c8f8ca29816dfd7809a7d3": [
+  "Why is it mathematically incorrect to interpret a p-value as the posterior probability of the null hypothesis in a Bayesian formula?"
+ ],
+ "12b5a48877744395f6c4a8b0": [
+  "What are the primary differences between z-scores and t-scores, and are they both considered standard scores?"
+ ],
+ "6e458fb832d0c6d265a1aa1e": [
+  "Transition from pure mathematics to statistics via operational research"
+ ],
+ "675c2936843ee3e80cc6fe1c": [
+  "Orthogonalized regression reference?"
+ ],
+ "fa572692891c13fe5c8cd911": [
+  "Can you perform an ANOVA on r-values (correlation values)?"
+ ],
+ "b68916fb1148da32038459c6": [
+  "In PCA, do the principal components beyond the first optimize any expression?"
+ ],
+ "3d6e56c4fd6428e252e88eac": [
+  "What resources, books, and software tools like IMLStudio are recommended when comparing SAS/IML to R?"
+ ],
+ "ee24877a9b5e3508fe8b264b": [
+  "When analyzing stochastic algorithms, how can random number generator seeds affect the sources of variability between repeated runs?"
+ ],
+ "70056ae7865538d7595eaf30": [
+  "Understanding linear projection in \"The Elements of Statistical Learning\""
+ ],
+ "133b768dc8c6dd04df7ca553": "Why does keeping all masked tokens masked guarantee independence in BERT's masked language modeling, and how does random sampling of input X bias the resulting representation?",
+ "bd7466ac9b3aa554cbab3815": [
+  "Why does keeping all masked tokens masked guarantee independence in BERT's masked language modeling, and how does random sampling of input X bias the resulting representation?"
+ ],
+ "a7b453d70c48955a71e8db34": [
+  "How can multi-state survival analysis and inhomogeneous Markov models be used to model client state transitions?"
+ ],
+ "e2a69efb0d57d9047417a2bd": [
+  "Where does the answer point the user to find a list of tests for recurrent neural networks and slides on Schmidhuber's presentation?"
+ ],
+ "77d5afa05c96d58c6ec3776e": [
+  "Linear discriminant analysis posterior not giving expected values in R"
+ ],
+ "216833bcc651d4c597efa885": [
+  "Very small p-value after performing ANOVA TEST (small sample size)"
+ ],
+ "9c77f5cf94567ad0d9d5655a": [
+  "In scikit-learn, should classifiers be reinstated after every fold?"
+ ],
+ "ea5d441235368f82f7fdfa73": [
+  "What free cloud service product allows users to upload csv/excel files and visualize data without logging in?"
+ ],
+ "f93b3d4b3da9cfcedc44bcfb": [
+  "What does googling Two-Way Multidimensional Scaling reveal about whether it is an alternative name for MDS, and what does Three-Way MDS generalize?"
+ ],
+ "0ee2be3e0e082c156784698a": [
+  "Impose a condition on neural network"
+ ],
+ "373262353b44b51c31aac119": [
+  "Sampling 100000 times from normal distribution in R : strange distribution of samples' standard deviation"
+ ],
+ "f4c95b1026e2cf154b315f41": [
+  "What options and external resources (such as Andrew Ng's course or scikit-learn) does the answer mention for implementing L2 logistic regression, SVMs, and Random Forests?"
+ ],
+ "c770d5f0ee557922653b430b": [
+  "How to model nested fixed-factor with GLMM"
+ ],
+ "2becaf0a93b8624157908c37": [
+  "Practically speaking, how do people handle ANOVA when the data doesn't quite meet assumptions?"
+ ],
+ "eaceded01514eada5c3f16df": [
+  "Use of expression \"statistically significantly positive\""
+ ],
+ "2c5ae81e6e5641de3c5073fb": [
+  "Learning classifier system frameworks"
+ ],
+ "353d78a0a24d81402c85978b": [
+  "Permutation test for mob() tree in partykit"
+ ],
+ "5c04a87c260aba60a98e5a5c": [
+  "Image Clustering with K-means - Postprocessing"
+ ],
+ "3a280b34e29fd0cd235203f7": [
+  "Test repeated (within-subjects) observations of multinomial categorical data?"
+ ],
+ "ff724930c43c9867bd15c318": [
+  "Why does rescaling items to 0-1 cause issues with psych::polychoric(), and what is an alternative function like POLYCHORDIC_R in EFA.dimensions?"
+ ]
+}
