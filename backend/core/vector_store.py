@@ -411,20 +411,6 @@ class VectorDBManager:
         return [doc_lookup[did] for did in fused_sorted_ids[:n_results]]
 
 
-    def _format_results(self, results) -> List[Dict[str, Any]]:
-        """Helper to format Qdrant hits into standard RAG dictionary chunks."""
-        clean_results = []
-        for hit in results.points:
-            payload = hit.payload or {}
-            text = payload.get("text", "")
-            meta = {k: v for k, v in payload.items() if k != "text"}
-            clean_results.append({
-                "id": str(hit.id),
-                "text": text,
-                "metadata": meta
-            })
-        return clean_results
-
     def get_all_chunks(self) -> List[Dict[str, Any]]:
         """Retrieves all stored chunks from Qdrant."""
         try:

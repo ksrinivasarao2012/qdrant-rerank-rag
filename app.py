@@ -16,7 +16,8 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), 'backend
 sys.path.append(os.path.abspath(os.path.dirname(__file__)))
 
 from backend.core.vector_store import VectorDBManager
-from backend.core.llm_service import LLMService, build_search_query, decompose_query
+from backend.core.llm_service import LLMService
+from backend.core.pipeline import retrieve_context
 from backend.core.reranker import ReRanker
 from backend.core import guardrails
 from backend.core.rate_limiter import SlidingWindowRateLimiter, RateLimitExceeded
@@ -220,17 +221,6 @@ def save_turn(history, session_id, conv_id):
     return conv_id, gr.update(choices=_conversation_choices(session_id), value=conv_id)
 
 
-def needs_query_rewrite(query: str, chat_history: list) -> bool:
-    """
-    Determines if a query requires LLM-based rewriting and typo normalization.
-    Returns True if:
-    1. Chat history exists (to resolve conversational referents and pronouns).
-    2. Query contains negation terms (to prevent distractor term contamination).
-    3. Standalone queries to perform fast typo and grammar normalization.
-    """
-    return True
-
-
 @spaces.GPU
 def chat_stream(history, selected_doc, request: gr.Request = None):
     """Processes the last message in history through RAG and streams the answer."""
@@ -291,41 +281,13 @@ def chat_stream(history, selected_doc, request: gr.Request = None):
         yield list(history)
         return
 
-    # Step 1: Rewrite Query ONLY if history exists and query contains referential pronouns or is ultra-short
-    if needs_query_rewrite(user_message, chat_history_dicts):
-        # guardrails.safe_rewrite_query puts a deadline on the up-to-7-provider
-        # cascade (bug #9) and rejects a nonsensical result before it reaches
-        # retrieval (bug #10) -- both otherwise silent failure modes.
-        rewritten_query = guardrails.safe_rewrite_query(llm_service, user_message, chat_history_dicts)
-    else:
-        # Standalone questions skip external LLM rewriter calls to eliminate latency
-        rewritten_query = user_message
-
-    # Step 2: Build the SEARCH query. Falls back to concatenating the last two
-    # conversation turns when the rewriter did nothing -- a follow-up like
-    # "how do I prevent it?" is unsearchable on its own. See build_search_query.
-    search_query = build_search_query(user_message, chat_history_dicts, rewritten_query)
-    decomposed_queries = decompose_query(search_query, llm_service=llm_service)
-
-    # Candidate pool tuned to 10 for low-latency interactive chat
-    CANDIDATE_K = 10
-    filter_source = None if selected_doc in ["🔍 All Topics", None] else selected_doc
-
-    # Stage 1: Native Hybrid Search via Qdrant RRF Fusion (with multi-query decomposition)
-    if len(decomposed_queries) > 1:
-        fused_candidates = vector_db.search_multi_query(queries=decomposed_queries, n_results=CANDIDATE_K, source_file=filter_source)
-    else:
-        fused_candidates = vector_db.search_hybrid(query=search_query, n_results=CANDIDATE_K, source_file=filter_source)
-
-    # Stage 2: Cross-Encoder Re-Ranking. Scored against what the user actually
-    # typed, not the history-padded search string -- the padding is there to
-    # find candidates, and it would otherwise skew relevance toward the old turn.
-    reranked_results = reranker.rerank(query=user_message, chunks=fused_candidates, top_k=3)
-
-    # Guardrail 2: relevance floor. This is the enforcement layer -- the system
-    # prompt ASKS the model to refuse when context is insufficient, this MAKES
-    # it, by never calling the model at all. Nothing to hallucinate with.
-    reranked_results = guardrails.filter_by_score(reranked_results)
+    # Rewrite -> hybrid search -> rerank -> relevance floor.
+    # Shared with the evaluation scripts; see backend/core/pipeline.py.
+    retrieval = retrieve_context(
+        user_message, chat_history_dicts, selected_doc,
+        vector_db=vector_db, reranker=reranker, llm_service=llm_service,
+    )
+    reranked_results = retrieval.chunks
 
     # Guardrail 3: nothing cleared the floor. Decide whether that is small talk
     # (reply normally) or a genuinely unanswerable question (refuse). This runs
