@@ -160,8 +160,9 @@ class LocalGGUFJudge(DeepEvalBaseLLM):
 
 class GroqJudge(DeepEvalBaseLLM):
     def __init__(self, model_name: str = None):
-        # Default to the highly accurate qwen/qwen3.6-27b on Groq
-        self.model_name = model_name or os.getenv("GROQ_JUDGE_MODEL", "qwen/qwen3.6-27b")
+        # qwen/qwen3.6-27b (used for the 2026-09 results) is no longer listed
+        # by Groq; qwen3.8-27b is its successor (preview tier).
+        self.model_name = model_name or os.getenv("GROQ_JUDGE_MODEL", "qwen/qwen3.8-27b")
         self.client = None
         super().__init__(self.model_name)
 

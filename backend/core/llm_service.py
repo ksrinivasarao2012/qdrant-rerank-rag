@@ -289,10 +289,11 @@ class LLMService:
         groq_api_key = os.getenv("GROQ_API_KEY")
         if groq_api_key:
             groq_models_to_try = [
+                # IDs checked against console.groq.com/docs/models (2026-12).
+                # qwen/qwen3.6-27b was removed: no longer listed by Groq.
                 os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
                 "openai/gpt-oss-120b",
-                "qwen/qwen3.6-27b",
-                "qwen/qwen3.8-27b"
+                "qwen/qwen3.8-27b",  # preview tier -- can be withdrawn
             ]
             # Deduplicate preserving order
             seen_models = set()
@@ -489,7 +490,11 @@ class LLMService:
                 return
 
             logger.warning(f"Primary model stream error: {e}. Attempting fallback Groq models...")
-            fallback_models = ["openai/gpt-oss-20b", "openai/gpt-oss-120b", "deepseek-r1-distill-llama-70b", "meta-llama/llama-4-scout-17b-16e-instruct", "gemma2-9b-it"]
+            # IDs checked against console.groq.com/docs/models (2026-12).
+            # Removed: deepseek-r1-distill-llama-70b, llama-4-scout, gemma2-9b-it
+            # (no longer listed by Groq) and gpt-oss-20b (it is the primary
+            # model that just failed -- retrying it first wasted a call).
+            fallback_models = ["openai/gpt-oss-120b", "qwen/qwen3.8-27b", "llama-3.3-70b-versatile"]
             succeeded = False
             for fb_model in fallback_models:
                 try:
