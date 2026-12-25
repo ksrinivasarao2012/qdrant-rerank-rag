@@ -256,6 +256,21 @@ class VectorDBManager:
             must_not=must_not_conditions if must_not_conditions else None
         )
 
+    # One retry for transient network errors (e.g. "Server disconnected
+    # without sending a response", seen in the 2026-12-25 eval). Without it a
+    # single dropped connection makes search return [] and the app refuses a
+    # question it could answer. One retry only: a real outage still fails fast.
+    QUERY_RETRY_DELAY_S = 0.5
+
+    def _query_points(self, **kwargs):
+        try:
+            return self.client.query_points(**kwargs)
+        except Exception as e:
+            logger.warning(f"Qdrant query failed ({type(e).__name__}: {e}); "
+                           f"retrying once in {self.QUERY_RETRY_DELAY_S}s...")
+            time.sleep(self.QUERY_RETRY_DELAY_S)
+            return self.client.query_points(**kwargs)
+
     def search(self, query: str, n_results: int = 3, source_file: str = None, qdrant_filter: Any = None) -> List[Dict[str, Any]]:
         """
         Performs semantic (dense) search in Qdrant.
@@ -263,7 +278,7 @@ class VectorDBManager:
         logger.info(f"Performing dense search query: '{query}' (limit={n_results})")
         try:
             query_vector = self.embedding.embed_query(query)
-            results = self.client.query_points(
+            results = self._query_points(
                 collection_name=self.collection,
                 query=query_vector,
                 using="dense",
@@ -283,7 +298,7 @@ class VectorDBManager:
         logger.info(f"Performing sparse search query: '{query}' (limit={n_results})")
         try:
             sparse_query = sparse_generator.to_qdrant_sparse(query)
-            results = self.client.query_points(
+            results = self._query_points(
                 collection_name=self.collection,
                 query=sparse_query,
                 using="sparse",
@@ -311,7 +326,7 @@ class VectorDBManager:
                 sparse_query = f_sparse.result()
             
             # Request prefetching of dense and sparse vectors, then fuse them using RRF
-            results = self.client.query_points(
+            results = self._query_points(
                 collection_name=self.collection,
                 prefetch=[
                     models.Prefetch(

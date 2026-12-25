@@ -420,6 +420,7 @@ the timeout it was supposed to enforce.
 | The LLM rewrite ran on every query and could make precise questions vaguer | Rewrite only for follow-ups and exclusion queries (`REWRITE_MODE=always` restores the old behaviour); covered by tests |
 | 10 candidates were too few: right answers at search positions 11–20 never reached the reranker | Candidate pool raised to 20 |
 | Jina reranking ran whenever `JINA_API_KEY` existed, and silently fell back to the local model when the account ran out of credit, so the reranker in use depended on billing | Local cross-encoder is now the default; Jina only with `RERANKER_BACKEND=jina` |
+| A single dropped Qdrant connection made search return nothing, so the app refused a question it could answer (seen once in the 2026-12-25 eval) | Each Qdrant query is retried once after 0.5s; covered by tests |
 
 ### Corrections
 
