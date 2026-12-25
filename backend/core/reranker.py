@@ -1,4 +1,5 @@
 import logging
+import os
 import requests
 from typing import List, Dict, Any
 
@@ -35,17 +36,30 @@ class ReRanker:
                 self._encoder = "FAILED"
         return self._encoder
     
+    @staticmethod
+    def backend() -> str:
+        """'local' (default) or 'jina'. Read per call.
+
+        Local is the default since 2026-12-25: the Jina account ran out of
+        credit, and the local cross-encoder matched or beat it on the
+        `standard` eval. Before this, Jina ran whenever JINA_API_KEY existed,
+        so the reranker in use depended on billing state, not configuration.
+        """
+        value = os.getenv("RERANKER_BACKEND", "local").strip().lower()
+        return value if value in ("local", "jina") else "local"
+
     def rerank(self, query: str, chunks: List[Dict[str, Any]], top_k: int = 3) -> List[Dict[str, Any]]:
         """
-        Takes a list of retrieved chunks and re-scores them.
-        Uses Jina AI API if available, otherwise falls back to local Cross-Encoder.
+        Re-scores retrieved chunks with the local cross-encoder, or with the
+        Jina API when RERANKER_BACKEND=jina (falls back to local on errors).
         """
         if not chunks:
             return []
 
         from backend.core.config import SETTINGS
 
-        if SETTINGS.JINA_API_KEY and not getattr(self, "_jina_disabled", False):
+        if (self.backend() == "jina" and SETTINGS.JINA_API_KEY
+                and not getattr(self, "_jina_disabled", False)):
             logger.info("Using Jina Rerank API with HTTP Session reuse...")
             try:
                 headers = {

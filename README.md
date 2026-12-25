@@ -49,10 +49,11 @@ Furthermore, `AcceptedAnswerId` in the official StackExchange dump ensures **the
                                    │
                                    ▼
           ┌──────────────────────────────────────────────────┐
-          │     Universal Normalizer & Query Rewriter        │
-          │   - Typo & Spelling Normalization (<100ms)       │
+          │        Conditional Query Rewriter (LLM)          │
+          │   Only for follow-ups and exclusion queries;     │
+          │   other queries are searched as typed            │
           │   - Multi-Turn Conversational Pronoun Resolution │
-          │   - Negation-Aware Domain Alternative Injection  │
+          │   - Negation-Aware Rewriting ("without X")       │
           │   - Multi-Concept Sub-Query Decomposition        │
           └────────────────────────┬─────────────────────────┘
                                    │
@@ -64,12 +65,12 @@ Furthermore, `AcceptedAnswerId` in the official StackExchange dump ensures **the
 │  Execution:      Dense & Sparse pipelines run concurrently in parallel    │
 │  Fusion:         Reciprocal Rank Fusion (RRF) executed natively in Qdrant │
 └──────────────────────────────────┬────────────────────────────────────────┘
-                                   │ Candidate Pool (10 chunks)
+                                   │ Candidate Pool (20 chunks)
                                    ▼
           ┌──────────────────────────────────────────────────┐
           │              Neural Cross-Encoder                │
-          │   Primary:  Jina Reranker API (if key is set)    │
-          │   Fallback: cross-encoder/ms-marco-MiniLM-L-6-v2 │
+          │   Default: cross-encoder/ms-marco-MiniLM-L-6-v2  │
+          │   Optional: Jina API (RERANKER_BACKEND=jina)     │
           │   Scores against the REWRITTEN standalone query  │
           └────────────────────────┬─────────────────────────┘
                                    │ Top 3 Re-Ranked Passages
@@ -99,7 +100,50 @@ Furthermore, `AcceptedAnswerId` in the official StackExchange dump ensures **the
 
 ## Evaluation Benchmark & Results
 
-### Current results — app pipeline (2026-12-21)
+### Latest: full benchmark with current settings (2026-12-25)
+
+Current app settings: conditional query rewrite, candidate pool 20, local cross-encoder reranker. Same 309 queries as the 2026-12-21 run.
+
+| Category | n | Recall@5 | Recall@10 | MRR | Gold answer in LLM context |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| `standard` | 100 | 82 → **94** | 82 → **94** | 0.691 → 0.785 | 77 → 89 |
+| `code_traceback` | 30 | 16 → **21** | 16 → **21** | 0.453 → 0.578 | 15 → 21 |
+| `citation_accuracy` | 20 | 12 → **16** | 12 → **16** | 0.452 → 0.583 | 11 → 16 |
+| `paraphrase_group` | 80 | 15 → 17 | 16 → **22** | 0.119 → 0.119 | 13 → 12 |
+| `multi_hop` | 23 | 8 → 7 | 10 → 11 | 0.272 → 0.255 | 6 → 5 |
+| `niche_topic` | 18 | 5 → 7 | 7 → 8 | 0.149 → 0.216 | 4 → 5 |
+| `negation` | 20 | 5 → 7 | 5 → **9** | 0.192 → 0.229 | 5 → 5 |
+| `multi_turn` | 18 | 6 → 6 | 8 → 9 | 0.200 → 0.196 | 4 → 5 |
+| **All** | **309** | **149 → 175 (48% → 57%)** | **156 → 190 (50% → 61%)** | **0.381 → 0.436** | **135 → 158** |
+
+Each cell is 2026-12-21 → 2026-12-25 (hits out of n).
+
+* No category dropped at Recall@10. Individual queries churn: 44 went from miss to hit and 10 from hit to miss, so changes of ±1 in small categories are noise.
+* One query (`std_042`) failed on a dropped Qdrant connection and is scored as a miss, so these numbers are a lower bound.
+* **Paraphrased questions remain the main weakness** (22/80 at Recall@10).
+* **Latency rose.** Median retrieval time in the eval: 4.2s per query, 6.4s for decomposed multi-concept queries. The eval pins PyTorch to one thread, so the app should be faster, but app latency has not been measured yet.
+
+Result file: [`retriever_eval_app_pool20_20261225_154130.json`](evaluation/results/retriever_eval_app_pool20_20261225_154130.json).
+
+### How `standard` went from 82 to 95 (2026-12-25)
+
+Failures were traced stage by stage (query → search → rerank) and fixed in pipeline order, one change at a time:
+
+| Run | Change | Recall@3 | Recall@10 | MRR | Gold answer in LLM context | Eval time / query* |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|
+| 2026-12-21 | baseline (always rewrite, pool 10, Jina rerank) | 79/100 | 82/100 | 0.691 | 77/100 | ~1.9s |
+| 2026-12-25 | **conditional rewrite** | 83/100 | 87/100 | 0.731 | 83/100 | ~1.9s |
+| 2026-12-25 | **+ candidate pool 10 → 20** | **90/100** | **95/100** | **0.794** | **90/100** | ~3.2s |
+
+\* Eval pins PyTorch to one thread, so these times overstate the app's latency; they are only comparable with each other. Median 2.3s / p95 8.4s per query at pool 20.
+
+* **Conditional rewrite:** the LLM rewrite used to run on every query and sometimes reworded a precise question into a vaguer one ("ML for Bernoulli trials" → "Machine learning methods for Bernoulli trials"). It now runs only for follow-ups (chat history) and exclusion queries ("without X", "other than Y"); everything else is searched as typed. Fixed 7 of the 10 rewrite-caused misses and saves one LLM call per standalone query. Trade-off: typos in standalone queries are no longer normalised.
+* **Pool 20:** 7 of the remaining misses never reached the reranker because the right answer sat at search positions 11–20.
+* **Thread-level view** (reported separately): an answer from the gold *question* reached the LLM in 98/100 cases.
+
+Caveats: `standard` queries were generated from the gold post, so they are the easiest category. Both 2026-12-25 runs used the local cross-encoder (the Jina account ran out of credit); the 2026-12-21 baseline used Jina, so the Recall@3, MRR and LLM-context gains mix the fix with the reranker change. Recall@10 at pool 10 is unaffected by the reranker. The full-benchmark run above re-measured every category with these settings (`standard`: 94/100 there, because one query hit a network error). Result files: `evaluation/results/retriever_eval_app_pool*_20261225_*.json`.
+
+### Full benchmark — app pipeline (2026-12-21, before the two fixes above)
 
 Measured with `evaluation/eval_retriever.py` in its default mode, which calls the same `retrieve_context()` function the app uses: LLM query rewrite, LLM decomposition, candidate pool 10, Jina rerank on the rewritten query, relevance floor. 309 query instances, 0 retrieval failures.
 
@@ -170,7 +214,7 @@ Baseline `bge-small-en-v1.5` (384-dim) vs current `bge-base-en-v1.5` (768-dim) o
 | `citation_accuracy` | 20 | 65.0% (13/20) | 70.0% (14/20) | 0.493 | 71.4% | Source papers, authors, years |
 | `multi_hop` | 23 | 34.8% (8/23) | 39.1% (9/23) | 0.341 | 40.9% | Multi-concept comparisons (query decomposition) |
 | `niche_topic` | 18 | 38.9% (7/18) | 38.9% (7/18) | 0.201 | 33.3% | Long-tail topics (semantic query variants) |
-| `negation` | 20 | 15.0% (3/20) | 20.0% (4/20) | 0.150 | 20.0% | "without X" queries (`must_not` filtering; 0/20 distractor leakage) |
+| `negation` | 20 | 15.0% (3/20) | 20.0% (4/20) | 0.150 | 20.0% | "without X" queries (handled by the rewrite prompt; 0/20 distractor leakage) |
 | `multi_turn` | 18 | 16.7% (3/18) | 16.7% (3/18) | 0.102 | 16.7% | Follow-ups (measured before the 2026-12 rerank fix) |
 | **All 7 categories** | **229** | **56.8% (130/229)** | **60.7% (139/229)** | **0.476** | **67.8%** | Case-weighted totals |
 | **Core (first 3 rows)** | **150** | **72.7% (109/150)** | **77.3% (116/150)** | **0.618** | **88.6%** | `standard` + `code_traceback` + `citation_accuracy` |
@@ -373,11 +417,19 @@ the timeout it was supposed to enforce.
 | Fallback lists named Groq models that no longer exist, wasting time inside the rewrite deadline | Model IDs checked against Groq's model list and updated |
 | The eval used its own retrieval settings, not the app's, so its numbers did not describe the deployed app | `eval_retriever.py` now calls the app's `retrieve_context()` by default; LLM calls cached on disk |
 | 10 of 309 LLM rewrites ended in a NUL byte, changing what dense, sparse and rerank scoring saw | `guardrails.clean_rewrite()` strips control characters; covered by tests |
+| The LLM rewrite ran on every query and could make precise questions vaguer | Rewrite only for follow-ups and exclusion queries (`REWRITE_MODE=always` restores the old behaviour); covered by tests |
+| 10 candidates were too few: right answers at search positions 11–20 never reached the reranker | Candidate pool raised to 20 |
+| Jina reranking ran whenever `JINA_API_KEY` existed, and silently fell back to the local model when the account ran out of credit, so the reranker in use depended on billing | Local cross-encoder is now the default; Jina only with `RERANKER_BACKEND=jina` |
 
 ### Corrections
 
 Earlier versions of this README described the sparse side as BM25 and the
 `niche_topic` candidate pool as K=100. Both were wrong: the sparse side is
 TF-IDF (no term-frequency saturation, no length normalization), and the app's
-candidate pool is 10. Both are corrected in place above. Benchmark numbers were
-not affected by these wording errors.
+candidate pool was 10 (20 since 2026-12-25). Both are corrected in place above.
+Benchmark numbers were not affected by these wording errors.
+
+The README also described negation handling as "Qdrant `must_not` payload
+filtering". The helper that extracts excluded terms exists
+(`extract_negation_words`), but nothing in the app calls it; exclusions are
+handled only by the negation-aware rewrite prompt.

@@ -1,0 +1,6291 @@
+[
+  {
+    "query_id": "std_001",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why is it generally not a good idea to merge categories of a predictor like rank in logistic regression based purely on similar response rates, and how does collinearity complicate separating their effects?",
+    "search_query": "Why is it generally not a good idea to merge categories of a predictor like rank in logistic regression based purely on similar response rates, and how does collinearity complicate separating their effects?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "74299",
+      "289456",
+      "509008",
+      "235740",
+      "31452",
+      "50477",
+      "602242",
+      "356083",
+      "442845",
+      "219079"
+    ],
+    "ranked_top10_qids": [
+      "74263",
+      "289161",
+      "401664",
+      "235610",
+      "31440",
+      "50452",
+      "602161",
+      "242540",
+      "253744",
+      "219071"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why is it generally not a good idea to merge categories of a predictor like rank in logistic regression based purely on similar response rates, and how does collinearity complicate separating their effects?",
+    "rerank_query": "Why is it generally not a good idea to merge categories of a predictor like rank in logistic regression based purely on similar response rates, and how does collinearity complicate separating their effects?",
+    "sub_queries": [
+      "Why is it generally not a good idea to merge categories of a predictor like rank in logistic regression based purely on similar response rates, and how does collinearity complicate separating their effects?"
+    ],
+    "app_context_ids": [
+      "74299",
+      "289456",
+      "509008"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 26534.7
+  },
+  {
+    "query_id": "std_002",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Jensen-Shannon divergence for bivariate normal distributions",
+    "search_query": "Jensen-Shannon divergence for bivariate normal distributions",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "639970",
+      "103110",
+      "8648",
+      "304101",
+      "465017",
+      "85397",
+      "94618",
+      "208189",
+      "621718",
+      "593970"
+    ],
+    "ranked_top10_qids": [
+      "8634",
+      "8634",
+      "8634",
+      "303735",
+      "303735",
+      "83885",
+      "29578",
+      "208118",
+      "69164",
+      "593928"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Jensen-Shannon divergence for bivariate normal distributions",
+    "rerank_query": "Jensen-Shannon divergence for bivariate normal distributions",
+    "sub_queries": [
+      "Jensen-Shannon divergence for bivariate normal distributions"
+    ],
+    "app_context_ids": [
+      "639970",
+      "103110",
+      "8648"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 4277.6
+  },
+  {
+    "query_id": "std_003",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Statistical test to compare paired scores",
+    "search_query": "Statistical test to compare paired scores",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "146917",
+      "146991",
+      "475393",
+      "373361",
+      "587766",
+      "68014",
+      "308981",
+      "450434",
+      "457720",
+      "570061"
+    ],
+    "ranked_top10_qids": [
+      "146899",
+      "146899",
+      "475350",
+      "373339",
+      "587760",
+      "67725",
+      "308782",
+      "450403",
+      "371058",
+      "570047"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Statistical test to compare paired scores",
+    "rerank_query": "Statistical test to compare paired scores",
+    "sub_queries": [
+      "Statistical test to compare paired scores",
+      "paired sample t-test for correlated data",
+      "Wilcoxon signed-rank test for paired observations"
+    ],
+    "app_context_ids": [
+      "146917",
+      "146991",
+      "475393"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3833.8
+  },
+  {
+    "query_id": "std_004",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How does a locally weighted regression model (LOWESS) partition and model data, and what is its relation to a moving average?",
+    "search_query": "How does a locally weighted regression model (LOWESS) partition and model data, and what is its relation to a moving average?",
+    "mrr": 0.16666666666666666,
+    "hit_at": {
+      "3": false,
+      "5": false,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": false,
+      "5": false,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.0,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "205197",
+      "347967",
+      "472370",
+      "408774",
+      "363757",
+      "373429",
+      "157696",
+      "612647",
+      "448100",
+      "434467"
+    ],
+    "ranked_top10_qids": [
+      "205178",
+      "347907",
+      "161069",
+      "408345",
+      "363739",
+      "371608",
+      "157670",
+      "612643",
+      "448002",
+      "434456"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How does a locally weighted regression model (LOWESS) partition and model data, and what is its relation to a moving average?",
+    "rerank_query": "How does a locally weighted regression model (LOWESS) partition and model data, and what is its relation to a moving average?",
+    "sub_queries": [
+      "How does a locally weighted regression model (LOWESS) partition and model data, and what is its relation to a moving average?"
+    ],
+    "app_context_ids": [
+      "205197",
+      "347967",
+      "472370"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": false,
+    "retrieval_ms": 2064.1
+  },
+  {
+    "query_id": "std_005",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Can the Dvoretzky\u2013Kiefer\u2013Wolfowitz (DKW) inequality be extended to two empirical distributions, and what is the relation to the Kolmogorov-Smirnov test?",
+    "search_query": "Can the Dvoretzky\u2013Kiefer\u2013Wolfowitz (DKW) inequality be extended to two empirical distributions, and what is the relation to the Kolmogorov-Smirnov test?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "340910",
+      "175530",
+      "342353",
+      "330485",
+      "440813",
+      "153694",
+      "471751",
+      "450573",
+      "74954",
+      "136398"
+    ],
+    "ranked_top10_qids": [
+      "274301",
+      "175502",
+      "137014",
+      "330430",
+      "440805",
+      "153684",
+      "471732",
+      "450572",
+      "362",
+      "133432"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Can the Dvoretzky\u2013Kiefer\u2013Wolfowitz (DKW) inequality be extended to two empirical distributions, and what is the relation to the Kolmogorov-Smirnov test?",
+    "rerank_query": "Can the Dvoretzky\u2013Kiefer\u2013Wolfowitz (DKW) inequality be extended to two empirical distributions, and what is the relation to the Kolmogorov-Smirnov test?",
+    "sub_queries": [
+      "Can the Dvoretzky\u2013Kiefer\u2013Wolfowitz (DKW) inequality be extended to two empirical distributions, and what is the relation to the Kolmogorov-Smirnov test?"
+    ],
+    "app_context_ids": [
+      "340910",
+      "175530",
+      "342353"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1722.9
+  },
+  {
+    "query_id": "std_006",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Which regression analysis should I use for ranked data?",
+    "search_query": "Which regression analysis should I use for ranked data?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "324120",
+      "70459",
+      "421823",
+      "73224",
+      "141669",
+      "132899",
+      "431512",
+      "46657",
+      "573626",
+      "429179"
+    ],
+    "ranked_top10_qids": [
+      "323938",
+      "70417",
+      "421481",
+      "70417",
+      "141646",
+      "132830",
+      "431491",
+      "46652",
+      "573392",
+      "66088"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Which regression analysis should I use for ranked data?",
+    "rerank_query": "Which regression analysis should I use for ranked data?",
+    "sub_queries": [
+      "Which regression analysis should I use for ranked data?"
+    ],
+    "app_context_ids": [
+      "324120",
+      "70459",
+      "421823"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2045.3
+  },
+  {
+    "query_id": "std_007",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why is covariance matrix not positive-definite when number of observations is less than number of dimensions?",
+    "search_query": "Why is covariance matrix not positive-definite when number of observations is less than number of dimensions?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "301714",
+      "440713",
+      "30466",
+      "56833",
+      "470517",
+      "71937",
+      "52995",
+      "487516",
+      "551408",
+      "146726"
+    ],
+    "ranked_top10_qids": [
+      "198488",
+      "56832",
+      "30465",
+      "56832",
+      "56832",
+      "71934",
+      "52976",
+      "487510",
+      "551407",
+      "146687"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why is covariance matrix not positive-definite when number of observations is less than number of dimensions?",
+    "rerank_query": "Why is covariance matrix not positive-definite when number of observations is less than number of dimensions?",
+    "sub_queries": [
+      "Why is covariance matrix not positive-definite when number of observations is less than number of dimensions?"
+    ],
+    "app_context_ids": [
+      "301714",
+      "440713",
+      "30466"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1531.0
+  },
+  {
+    "query_id": "std_008",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why is ROCAUC heavily criticized for model comparison, and what alternative coherent measure is recommended instead?",
+    "search_query": "Why is ROCAUC heavily criticized for model comparison, and what alternative coherent measure is recommended instead?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "531193",
+      "207157",
+      "574405",
+      "767",
+      "619294",
+      "494919",
+      "551114",
+      "188231",
+      "414620",
+      "618467"
+    ],
+    "ranked_top10_qids": [
+      "531170",
+      "207153",
+      "574262",
+      "577",
+      "619166",
+      "494133",
+      "551108",
+      "188228",
+      "577",
+      "618451"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why is ROCAUC heavily criticized for model comparison, and what alternative coherent measure is recommended instead?",
+    "rerank_query": "Why is ROCAUC heavily criticized for model comparison, and what alternative coherent measure is recommended instead?",
+    "sub_queries": [
+      "Why is ROCAUC heavily criticized for model comparison, and what alternative coherent measure is recommended instead?"
+    ],
+    "app_context_ids": [
+      "531193"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1646.8
+  },
+  {
+    "query_id": "std_009",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Will quadratic-based estimation (not necessarily MSE) always generate a symmetric residuals after training it?",
+    "search_query": "Will quadratic-based estimation (not necessarily MSE) always generate a symmetric residuals after training it?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "545074",
+      "545090",
+      "244462",
+      "237633",
+      "487607",
+      "313314",
+      "641806",
+      "226900",
+      "620024",
+      "589272"
+    ],
+    "ranked_top10_qids": [
+      "545073",
+      "545089",
+      "244357",
+      "237503",
+      "487593",
+      "313311",
+      "641739",
+      "226894",
+      "488061",
+      "225261"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Will quadratic-based estimation (not necessarily MSE) always generate a symmetric residuals after training it?",
+    "rerank_query": "Will quadratic-based estimation (not necessarily MSE) always generate a symmetric residuals after training it?",
+    "sub_queries": [
+      "Will quadratic-based estimation (not necessarily MSE) always generate a symmetric residuals after training it?"
+    ],
+    "app_context_ids": [
+      "545074",
+      "545090"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2045.0
+  },
+  {
+    "query_id": "std_010",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Explain why manually creating a nested grouping variable by combining five categorical variables is equivalent to what the lmer function does automatically, and summarize the reasoning given in the answer.",
+    "search_query": "Explain why manually creating a nested grouping variable by combining five categorical variables is equivalent to what the lmer function does automatically, and summarize the reasoning given in the answer.",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "396390",
+      "486900",
+      "402067",
+      "385972",
+      "593713",
+      "388601",
+      "352804",
+      "187684",
+      "594021",
+      "12711"
+    ],
+    "ranked_top10_qids": [
+      "396370",
+      "486832",
+      "402054",
+      "385970",
+      "593588",
+      "386064",
+      "352801",
+      "187671",
+      "593588",
+      "12709"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Explain why manually creating a nested grouping variable by combining five categorical variables is equivalent to what the lmer function does automatically, and summarize the reasoning given in the answer.",
+    "rerank_query": "Explain why manually creating a nested grouping variable by combining five categorical variables is equivalent to what the lmer function does automatically, and summarize the reasoning given in the answer.",
+    "sub_queries": [
+      "Explain why manually creating a nested grouping variable by combining five categorical variables is equivalent to what the lmer function does automatically, and summarize the reasoning given in the answer."
+    ],
+    "app_context_ids": [
+      "396390",
+      "486900",
+      "402067"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1420.3
+  },
+  {
+    "query_id": "std_011",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How can Jensen's inequality and the expectation of log ratio of densities be used to establish the weak information inequality for MLE?",
+    "search_query": "How can Jensen's inequality and the expectation of log ratio of densities be used to establish the weak information inequality for MLE?",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "260003",
+      "438222",
+      "502322",
+      "562009",
+      "431200",
+      "489918",
+      "418701",
+      "66815",
+      "188090",
+      "505169"
+    ],
+    "ranked_top10_qids": [
+      "260001",
+      "437946",
+      "500949",
+      "562002",
+      "431059",
+      "489912",
+      "418686",
+      "65933",
+      "188082",
+      "505166"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How can Jensen's inequality and the expectation of log ratio of densities be used to establish the weak information inequality for MLE?",
+    "rerank_query": "How can Jensen's inequality and the expectation of log ratio of densities be used to establish the weak information inequality for MLE?",
+    "sub_queries": [
+      "How can Jensen's inequality and the expectation of log ratio of densities be used to establish the weak information inequality for MLE?"
+    ],
+    "app_context_ids": [
+      "260003",
+      "438222",
+      "502322"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1882.0
+  },
+  {
+    "query_id": "std_012",
+    "sub_label": null,
+    "category": "standard",
+    "query": "resettest in lmtest: unexpected behavior on perfect fit",
+    "search_query": "resettest in lmtest: unexpected behavior on perfect fit",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "96577",
+      "639714",
+      "606330",
+      "502170",
+      "530972",
+      "553388",
+      "475009",
+      "29093",
+      "95352",
+      "82046"
+    ],
+    "ranked_top10_qids": [
+      "96510",
+      "639449",
+      "606328",
+      "63222",
+      "530962",
+      "553384",
+      "474992",
+      "29044",
+      "93815",
+      "76356"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "resettest in lmtest: unexpected behavior on perfect fit",
+    "rerank_query": "resettest in lmtest: unexpected behavior on perfect fit",
+    "sub_queries": [
+      "resettest in lmtest: unexpected behavior on perfect fit"
+    ],
+    "app_context_ids": [
+      "96577",
+      "639714"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1707.3
+  },
+  {
+    "query_id": "std_013",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What programming language do you recommend to prototype a machine learning problem?",
+    "search_query": "What programming language do you recommend to prototype a machine learning problem?",
+    "mrr": 0.3333333333333333,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "19920",
+      "258250",
+      "19896",
+      "19987",
+      "19893",
+      "166634",
+      "28679",
+      "316488",
+      "28525",
+      "83829"
+    ],
+    "ranked_top10_qids": [
+      "19889",
+      "19889",
+      "19889",
+      "19889",
+      "19889",
+      "164674",
+      "28512",
+      "8817",
+      "28512",
+      "83828"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What programming language do you recommend to prototype a machine learning problem?",
+    "rerank_query": "What programming language do you recommend to prototype a machine learning problem?",
+    "sub_queries": [
+      "What programming language do you recommend to prototype a machine learning problem?"
+    ],
+    "app_context_ids": [
+      "19920",
+      "258250",
+      "19896"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1499.2
+  },
+  {
+    "query_id": "std_014",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Interpretation of correlation coefficient between two binary variables",
+    "search_query": "Interpretation of correlation coefficient between two binary variables",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "578919",
+      "578933",
+      "299794",
+      "511569",
+      "207491",
+      "367635",
+      "546690",
+      "176443",
+      "91880",
+      "129587"
+    ],
+    "ranked_top10_qids": [
+      "578906",
+      "578906",
+      "256556",
+      "510993",
+      "207462",
+      "367633",
+      "392517",
+      "45419",
+      "51456",
+      "129585"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Interpretation of correlation coefficient between two binary variables",
+    "rerank_query": "Interpretation of correlation coefficient between two binary variables",
+    "sub_queries": [
+      "Interpretation of correlation coefficient between two binary variables"
+    ],
+    "app_context_ids": [
+      "578919",
+      "578933",
+      "299794"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1828.4
+  },
+  {
+    "query_id": "std_015",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Probability that one observation comes from the same population as a given sample",
+    "search_query": "Probability that one observation comes from the same population as a given sample",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "232294",
+      "363057",
+      "363090",
+      "363049",
+      "570380",
+      "416315",
+      "169424",
+      "488233",
+      "208007",
+      "324338"
+    ],
+    "ranked_top10_qids": [
+      "232290",
+      "363046",
+      "363046",
+      "363046",
+      "570104",
+      "416270",
+      "169238",
+      "487874",
+      "193103",
+      "324329"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Probability that one observation comes from the same population as a given sample",
+    "rerank_query": "Probability that one observation comes from the same population as a given sample",
+    "sub_queries": [
+      "Probability that one observation comes from the same population as a given sample"
+    ],
+    "app_context_ids": [
+      "232294",
+      "363057",
+      "363090"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1618.9
+  },
+  {
+    "query_id": "std_016",
+    "sub_label": null,
+    "category": "standard",
+    "query": "ML for Bernoulli trials",
+    "search_query": "ML for Bernoulli trials",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "482074",
+      "240652",
+      "508895",
+      "606761",
+      "221268",
+      "576979",
+      "381584",
+      "598642",
+      "572865",
+      "307168"
+    ],
+    "ranked_top10_qids": [
+      "482067",
+      "240636",
+      "508887",
+      "606750",
+      "221266",
+      "576954",
+      "377490",
+      "598244",
+      "572776",
+      "307161"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "ML for Bernoulli trials",
+    "rerank_query": "ML for Bernoulli trials",
+    "sub_queries": [
+      "ML for Bernoulli trials"
+    ],
+    "app_context_ids": [
+      "482074",
+      "240652",
+      "508895"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1367.8
+  },
+  {
+    "query_id": "std_017",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why do typical sequences have probabilities $\\sim2^{-nH(p)}$?",
+    "search_query": "Why do typical sequences have probabilities $\\sim2^{-nH(p)}$?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "447964",
+      "447895",
+      "328684",
+      "274595",
+      "562006",
+      "79840",
+      "176940",
+      "295495",
+      "461755",
+      "77567"
+    ],
+    "ranked_top10_qids": [
+      "447881",
+      "447881",
+      "234233",
+      "234233",
+      "561978",
+      "79837",
+      "176925",
+      "295464",
+      "461730",
+      "77557"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why do typical sequences have probabilities $\\sim2^{-nH(p)}$?",
+    "rerank_query": "Why do typical sequences have probabilities $\\sim2^{-nH(p)}$?",
+    "sub_queries": [
+      "Why do typical sequences have probabilities $\\sim2^{-nH(p)}$?"
+    ],
+    "app_context_ids": [
+      "447964",
+      "447895",
+      "328684"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1577.7
+  },
+  {
+    "query_id": "std_018",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Need for assumption of continuity of the distribution",
+    "search_query": "Need for assumption of continuity of the distribution",
+    "mrr": 0.0,
+    "hit_at": {
+      "3": false,
+      "5": false,
+      "10": false
+    },
+    "hit_q_at": {
+      "3": false,
+      "5": false,
+      "10": false
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "ranked_top10": [
+      "604200",
+      "454560",
+      "591867",
+      "449658",
+      "488671",
+      "303647",
+      "316687",
+      "510588",
+      "310313",
+      "491584"
+    ],
+    "ranked_top10_qids": [
+      "604196",
+      "454551",
+      "591353",
+      "449656",
+      "488216",
+      "303637",
+      "315502",
+      "510584",
+      "310003",
+      "491483"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Need for assumption of continuity of the distribution",
+    "rerank_query": "Need for assumption of continuity of the distribution",
+    "sub_queries": [
+      "Need for assumption of continuity of the distribution"
+    ],
+    "app_context_ids": [
+      "604200",
+      "454560",
+      "591867"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": false,
+    "retrieval_ms": 1061.2
+  },
+  {
+    "query_id": "std_019",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How does the answer suggest changing the initial point in fitglme using the StartMethod parameter, and what alternative function does it recommend for a Normal distribution?",
+    "search_query": "How does the answer suggest changing the initial point in fitglme using the StartMethod parameter, and what alternative function does it recommend for a Normal distribution?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "136917",
+      "129118",
+      "617005",
+      "43136",
+      "318979",
+      "468604",
+      "62996",
+      "61632",
+      "134559",
+      "392729"
+    ],
+    "ranked_top10_qids": [
+      "136180",
+      "62995",
+      "616979",
+      "41187",
+      "318971",
+      "467969",
+      "62995",
+      "61626",
+      "70753",
+      "279869"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How does the answer suggest changing the initial point in fitglme using the StartMethod parameter, and what alternative function does it recommend for a Normal distribution?",
+    "rerank_query": "How does the answer suggest changing the initial point in fitglme using the StartMethod parameter, and what alternative function does it recommend for a Normal distribution?",
+    "sub_queries": [
+      "How does the answer suggest changing the initial point in fitglme using the StartMethod parameter, and what alternative function does it recommend for a Normal distribution?"
+    ],
+    "app_context_ids": [
+      "136917",
+      "129118"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1797.9
+  },
+  {
+    "query_id": "std_020",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Two-part model ordinal data",
+    "search_query": "Two-part model ordinal data",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "320961",
+      "544564",
+      "413572",
+      "312443",
+      "117386",
+      "73118",
+      "361214",
+      "240930",
+      "367932",
+      "3546"
+    ],
+    "ranked_top10_qids": [
+      "320207",
+      "320207",
+      "413562",
+      "312437",
+      "33413",
+      "73065",
+      "361050",
+      "240923",
+      "367929",
+      "3539"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Two-part model ordinal data",
+    "rerank_query": "Two-part model ordinal data",
+    "sub_queries": [
+      "Two-part model ordinal data"
+    ],
+    "app_context_ids": [
+      "320961",
+      "544564",
+      "413572"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1068.3
+  },
+  {
+    "query_id": "std_021",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How to approach time data that aren't time series?",
+    "search_query": "How to approach time data that aren't time series?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "533196",
+      "534184",
+      "325285",
+      "454461",
+      "445736",
+      "250973",
+      "418222",
+      "457275",
+      "225852",
+      "437787"
+    ],
+    "ranked_top10_qids": [
+      "533160",
+      "533425",
+      "320810",
+      "454447",
+      "445732",
+      "250967",
+      "418206",
+      "264881",
+      "225822",
+      "437778"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How to approach time data that aren't time series?",
+    "rerank_query": "How to approach time data that aren't time series?",
+    "sub_queries": [
+      "How to approach time data that aren't time series?"
+    ],
+    "app_context_ids": [
+      "533196",
+      "534184",
+      "325285"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1494.4
+  },
+  {
+    "query_id": "std_022",
+    "sub_label": null,
+    "category": "standard",
+    "query": "In image-based machine learning and texture classification in the wild, what is the meaning of a background class?",
+    "search_query": "In image-based machine learning and texture classification in the wild, what is the meaning of a background class?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "226057",
+      "378675",
+      "576482",
+      "613190",
+      "465422",
+      "25747",
+      "397910",
+      "478028",
+      "240704",
+      "558552"
+    ],
+    "ranked_top10_qids": [
+      "225701",
+      "378672",
+      "576479",
+      "397896",
+      "464730",
+      "25737",
+      "397896",
+      "477857",
+      "240690",
+      "552383"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "In image-based machine learning and texture classification in the wild, what is the meaning of a background class?",
+    "rerank_query": "In image-based machine learning and texture classification in the wild, what is the meaning of a background class?",
+    "sub_queries": [
+      "In image-based machine learning and texture classification in the wild, what is the meaning of a background class?"
+    ],
+    "app_context_ids": [
+      "226057",
+      "378675"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1763.4
+  },
+  {
+    "query_id": "std_023",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Should You Simulate the Effect of Confounders on Other Confounders to Test an Estimator?",
+    "search_query": "Should You Simulate the Effect of Confounders on Other Confounders to Test an Estimator?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "635690",
+      "635651",
+      "635525",
+      "450777",
+      "445851",
+      "341765",
+      "417724",
+      "104750",
+      "544958",
+      "400350"
+    ],
+    "ranked_top10_qids": [
+      "635194",
+      "635194",
+      "635194",
+      "450740",
+      "445643",
+      "341761",
+      "417282",
+      "104713",
+      "544926",
+      "400120"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Should You Simulate the Effect of Confounders on Other Confounders to Test an Estimator?",
+    "rerank_query": "Should You Simulate the Effect of Confounders on Other Confounders to Test an Estimator?",
+    "sub_queries": [
+      "Should You Simulate the Effect of Confounders on Other Confounders to Test an Estimator?"
+    ],
+    "app_context_ids": [
+      "635690",
+      "635651",
+      "635525"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1368.9
+  },
+  {
+    "query_id": "std_024",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What specific action does the author recommend for handling a U\u2011statistic calculation, and what exact definition of \u2018non\u2011parametric\u2019 does the answer provide?",
+    "search_query": "What specific action does the author recommend for handling a U\u2011statistic calculation, and what exact definition of \u2018non\u2011parametric\u2019 does the answer provide?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "67205",
+      "545445",
+      "56672",
+      "90087",
+      "104138",
+      "478648",
+      "137643",
+      "67210",
+      "604931",
+      "232092"
+    ],
+    "ranked_top10_qids": [
+      "67204",
+      "545435",
+      "51309",
+      "90084",
+      "67204",
+      "477200",
+      "137636",
+      "67204",
+      "604884",
+      "232085"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What specific action does the author recommend for handling a U\u2011statistic calculation, and what exact definition of \u2018non\u2011parametric\u2019 does the answer provide?",
+    "rerank_query": "What specific action does the author recommend for handling a U\u2011statistic calculation, and what exact definition of \u2018non\u2011parametric\u2019 does the answer provide?",
+    "sub_queries": [
+      "What specific action does the author recommend for handling a U\u2011statistic calculation, and what exact definition of \u2018non\u2011parametric\u2019 does the answer provide?"
+    ],
+    "app_context_ids": [
+      "67205"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1987.3
+  },
+  {
+    "query_id": "std_025",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How can one speed up this correlation calculation in R without multicore?",
+    "search_query": "speed up correlation calculation in R single core",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "1265",
+      "1263",
+      "1260",
+      "219957",
+      "628861",
+      "147215",
+      "830",
+      "459435",
+      "50755",
+      "164275"
+    ],
+    "ranked_top10_qids": [
+      "1256",
+      "1256",
+      "1256",
+      "219833",
+      "628856",
+      "147181",
+      "825",
+      "459392",
+      "50737",
+      "161145"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": true,
+    "rewritten_query": "speed up correlation calculation in R single core",
+    "rerank_query": "speed up correlation calculation in R single core",
+    "sub_queries": [
+      "speed up correlation calculation in R single core"
+    ],
+    "app_context_ids": [
+      "1265",
+      "1263",
+      "1260"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1465.5
+  },
+  {
+    "query_id": "std_026",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Where can one find formulas and tables representing Kendall's tau as a function of theta for copula families like the Frank copula?",
+    "search_query": "Where can one find formulas and tables representing Kendall's tau as a function of theta for copula families like the Frank copula?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "433721",
+      "433723",
+      "130934",
+      "353840",
+      "453511",
+      "135914",
+      "419447",
+      "472112",
+      "44152",
+      "25607"
+    ],
+    "ranked_top10_qids": [
+      "433720",
+      "433720",
+      "130907",
+      "353834",
+      "427292",
+      "133460",
+      "419133",
+      "472074",
+      "44027",
+      "25359"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Where can one find formulas and tables representing Kendall's tau as a function of theta for copula families like the Frank copula?",
+    "rerank_query": "Where can one find formulas and tables representing Kendall's tau as a function of theta for copula families like the Frank copula?",
+    "sub_queries": [
+      "Where can one find formulas and tables representing Kendall's tau as a function of theta for copula families like the Frank copula?"
+    ],
+    "app_context_ids": [
+      "433721",
+      "433723",
+      "130934"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2254.9
+  },
+  {
+    "query_id": "std_027",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Continue the predictions beyond the current data using time series neural network",
+    "search_query": "Continue the predictions beyond the current data using time series neural network",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "162965",
+      "162956",
+      "10196",
+      "313934",
+      "341893",
+      "189930",
+      "351608",
+      "346719",
+      "18743",
+      "109530"
+    ],
+    "ranked_top10_qids": [
+      "162951",
+      "162951",
+      "10162",
+      "313927",
+      "341888",
+      "189524",
+      "351605",
+      "346714",
+      "18739",
+      "108417"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Continue the predictions beyond the current data using time series neural network",
+    "rerank_query": "Continue the predictions beyond the current data using time series neural network",
+    "sub_queries": [
+      "Continue the predictions beyond the current data using time series neural network"
+    ],
+    "app_context_ids": [
+      "162965",
+      "162956",
+      "10196"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3544.5
+  },
+  {
+    "query_id": "std_028",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Is using both training and test sets for hyperparameter tuning overfitting?",
+    "search_query": "Is using both training and test sets for hyperparameter tuning overfitting?",
+    "mrr": 0.25,
+    "hit_at": {
+      "3": false,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "366879",
+      "367146",
+      "512170",
+      "366884",
+      "366872",
+      "366883",
+      "495075",
+      "612564",
+      "12450",
+      "65755"
+    ],
+    "ranked_top10_qids": [
+      "366862",
+      "366862",
+      "366862",
+      "366862",
+      "366862",
+      "366862",
+      "494900",
+      "611779",
+      "12378",
+      "65748"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Is using both training and test sets for hyperparameter tuning overfitting?",
+    "rerank_query": "Is using both training and test sets for hyperparameter tuning overfitting?",
+    "sub_queries": [
+      "Is using both training and test sets for hyperparameter tuning overfitting?"
+    ],
+    "app_context_ids": [
+      "366879",
+      "367146",
+      "512170"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1466.6
+  },
+  {
+    "query_id": "std_029",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What is the difference between 2x2 factorial design experiment and a 2-way ANOVA?",
+    "search_query": "What is the difference between 2x2 factorial design experiment and a 2-way ANOVA?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "19396",
+      "191866",
+      "268533",
+      "425340",
+      "15063",
+      "375749",
+      "206382",
+      "370523",
+      "615545",
+      "222420"
+    ],
+    "ranked_top10_qids": [
+      "19391",
+      "191846",
+      "268529",
+      "191846",
+      "15062",
+      "375739",
+      "206324",
+      "370470",
+      "610940",
+      "222321"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What is the difference between 2x2 factorial design experiment and a 2-way ANOVA?",
+    "rerank_query": "What is the difference between 2x2 factorial design experiment and a 2-way ANOVA?",
+    "sub_queries": [
+      "What is the difference between 2x2 factorial design experiment and a 2-way ANOVA?",
+      "x2 factorial design experiment definition and examples",
+      "way ANOVA methodology and assumptions"
+    ],
+    "app_context_ids": [
+      "19396",
+      "191866",
+      "268533"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2989.9
+  },
+  {
+    "query_id": "std_030",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What is the formula to calculate the Poisson probability of observing more than 200 events when the daily mean intensity lambda is 3 and the time period T is 60 days?",
+    "search_query": "What is the formula to calculate the Poisson probability of observing more than 200 events when the daily mean intensity lambda is 3 and the time period T is 60 days?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "244648",
+      "469621",
+      "67609",
+      "363408",
+      "477675",
+      "371764",
+      "243862",
+      "307463",
+      "16300",
+      "333165"
+    ],
+    "ranked_top10_qids": [
+      "243800",
+      "469613",
+      "67600",
+      "363181",
+      "477059",
+      "78995",
+      "243800",
+      "307440",
+      "16229",
+      "333107"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What is the formula to calculate the Poisson probability of observing more than 200 events when the daily mean intensity lambda is 3 and the time period T is 60 days?",
+    "rerank_query": "What is the formula to calculate the Poisson probability of observing more than 200 events when the daily mean intensity lambda is 3 and the time period T is 60 days?",
+    "sub_queries": [
+      "What is the formula to calculate the Poisson probability of observing more than 200 events when the daily mean intensity lambda is 3 and the time period T is 60 days?"
+    ],
+    "app_context_ids": [
+      "244648",
+      "469621",
+      "67609"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1981.8
+  },
+  {
+    "query_id": "std_031",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Evaluate the performance of a model with bootstrap",
+    "search_query": "Evaluate the performance of a model with bootstrap",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "373431",
+      "373190",
+      "14550",
+      "466855",
+      "538442",
+      "610946",
+      "294994",
+      "442933",
+      "126016",
+      "473763"
+    ],
+    "ranked_top10_qids": [
+      "373171",
+      "373171",
+      "14516",
+      "466851",
+      "464636",
+      "610945",
+      "294985",
+      "442894",
+      "125995",
+      "473750"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Evaluate the performance of a model with bootstrap",
+    "rerank_query": "Evaluate the performance of a model with bootstrap",
+    "sub_queries": [
+      "Evaluate the performance of a model with bootstrap"
+    ],
+    "app_context_ids": [
+      "373431",
+      "373190",
+      "14550"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1739.7
+  },
+  {
+    "query_id": "std_032",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Is it wrong to choose features based on p-value?",
+    "search_query": "Is it wrong to choose features based on p-value?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "291239",
+      "291229",
+      "451576",
+      "47599",
+      "432201",
+      "213684",
+      "79158",
+      "501671",
+      "562006",
+      "614453"
+    ],
+    "ranked_top10_qids": [
+      "291210",
+      "291210",
+      "451480",
+      "47594",
+      "432190",
+      "212440",
+      "7134",
+      "501653",
+      "561978",
+      "613922"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Is it wrong to choose features based on p-value?",
+    "rerank_query": "Is it wrong to choose features based on p-value?",
+    "sub_queries": [
+      "Is it wrong to choose features based on p-value?"
+    ],
+    "app_context_ids": [
+      "291239",
+      "291229",
+      "451576"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1454.2
+  },
+  {
+    "query_id": "std_033",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Jaccard Similarity - From Data Mining book - Homework problem",
+    "search_query": "Jaccard Similarity - From Data Mining book - Homework problem",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "79787",
+      "88296",
+      "191155",
+      "94362",
+      "438196",
+      "483937",
+      "256704",
+      "20522",
+      "256140",
+      "61910"
+    ],
+    "ranked_top10_qids": [
+      "62896",
+      "62896",
+      "62896",
+      "62896",
+      "62896",
+      "483903",
+      "256684",
+      "20519",
+      "255465",
+      "61705"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Jaccard Similarity - From Data Mining book - Homework problem",
+    "rerank_query": "Jaccard Similarity - From Data Mining book - Homework problem",
+    "sub_queries": [
+      "Jaccard Similarity - From Data Mining book - Homework problem"
+    ],
+    "app_context_ids": [
+      "79787",
+      "88296",
+      "191155"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1233.7
+  },
+  {
+    "query_id": "std_034",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How do to model selection and training?",
+    "search_query": "How do to model selection and training?",
+    "mrr": 0.0,
+    "hit_at": {
+      "3": false,
+      "5": false,
+      "10": false
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "ranked_top10": [
+      "300000",
+      "299998",
+      "297770",
+      "419581",
+      "20860",
+      "73969",
+      "291375",
+      "41527",
+      "275055",
+      "519998"
+    ],
+    "ranked_top10_qids": [
+      "299992",
+      "299992",
+      "297756",
+      "418665",
+      "20836",
+      "73962",
+      "291368",
+      "41524",
+      "250803",
+      "519993"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How do to model selection and training?",
+    "rerank_query": "How do to model selection and training?",
+    "sub_queries": [
+      "How do to model selection and training?"
+    ],
+    "app_context_ids": [
+      "300000",
+      "299998",
+      "297770"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1261.9
+  },
+  {
+    "query_id": "std_035",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why my model overfits despite selecting best hyperparameters value in each tuning step?",
+    "search_query": "Why my model overfits despite selecting best hyperparameters value in each tuning step?",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "460538",
+      "460716",
+      "495120",
+      "495075",
+      "491227",
+      "413179",
+      "498007",
+      "462900",
+      "553674",
+      "254624"
+    ],
+    "ranked_top10_qids": [
+      "459770",
+      "459770",
+      "494900",
+      "494900",
+      "491214",
+      "413112",
+      "496721",
+      "462874",
+      "553658",
+      "254612"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why my model overfits despite selecting best hyperparameters value in each tuning step?",
+    "rerank_query": "Why my model overfits despite selecting best hyperparameters value in each tuning step?",
+    "sub_queries": [
+      "Why my model overfits despite selecting best hyperparameters value in each tuning step?"
+    ],
+    "app_context_ids": [
+      "460538",
+      "460716",
+      "495120"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1313.8
+  },
+  {
+    "query_id": "std_036",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Orthogonal polynomials + cross validation: should subsetting be done prior or after constructing the orthogonal polynomials?",
+    "search_query": "Orthogonal polynomials + cross validation: should subsetting be done prior or after constructing the orthogonal polynomials?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "311578",
+      "204695",
+      "408855",
+      "73042",
+      "95952",
+      "483467",
+      "104088",
+      "614033",
+      "174569",
+      "453243"
+    ],
+    "ranked_top10_qids": [
+      "309931",
+      "204667",
+      "253123",
+      "72626",
+      "95939",
+      "483465",
+      "104085",
+      "239898",
+      "169666",
+      "453212"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Orthogonal polynomials + cross validation: should subsetting be done prior or after constructing the orthogonal polynomials?",
+    "rerank_query": "Orthogonal polynomials + cross validation: should subsetting be done prior or after constructing the orthogonal polynomials?",
+    "sub_queries": [
+      "Orthogonal polynomials + cross validation: should subsetting be done prior or after constructing the orthogonal polynomials?"
+    ],
+    "app_context_ids": [
+      "311578",
+      "204695",
+      "408855"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1283.3
+  },
+  {
+    "query_id": "std_037",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Which is more appropriate? Poisson or regular linear regression?",
+    "search_query": "Which is more appropriate? Poisson or regular linear regression?",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "208027",
+      "208012",
+      "175007",
+      "579976",
+      "307765",
+      "489534",
+      "282601",
+      "28780",
+      "3027",
+      "253928"
+    ],
+    "ranked_top10_qids": [
+      "207999",
+      "207999",
+      "174859",
+      "579970",
+      "220199",
+      "489530",
+      "234718",
+      "28756",
+      "3024",
+      "5465"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Which is more appropriate? Poisson or regular linear regression?",
+    "rerank_query": "Which is more appropriate? Poisson or regular linear regression?",
+    "sub_queries": [
+      "Which is more appropriate? Poisson or regular linear regression?"
+    ],
+    "app_context_ids": [
+      "208027",
+      "208012",
+      "175007"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1086.9
+  },
+  {
+    "query_id": "std_038",
+    "sub_label": null,
+    "category": "standard",
+    "query": "When y= 1, logit is infinity. How can you regress that? Yet somehow, that's logistic regression",
+    "search_query": "When y= 1, logit is infinity. How can you regress that? Yet somehow, that's logistic regression",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "69821",
+      "525290",
+      "69873",
+      "420156",
+      "475032",
+      "10174",
+      "462504",
+      "481355",
+      "112058",
+      "597038"
+    ],
+    "ranked_top10_qids": [
+      "69820",
+      "69820",
+      "69820",
+      "420057",
+      "475030",
+      "10155",
+      "462502",
+      "481331",
+      "111941",
+      "597031"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "When y= 1, logit is infinity. How can you regress that? Yet somehow, that's logistic regression",
+    "rerank_query": "When y= 1, logit is infinity. How can you regress that? Yet somehow, that's logistic regression",
+    "sub_queries": [
+      "When y= 1, logit is infinity. How can you regress that? Yet somehow, that's logistic regression"
+    ],
+    "app_context_ids": [
+      "69821",
+      "525290",
+      "69873"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1554.8
+  },
+  {
+    "query_id": "std_039",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What perspective does maximum likelihood (ML) introduce to regression analysis, and how does it compare to deriving formulas via MSE minimization?",
+    "search_query": "What perspective does maximum likelihood (ML) introduce to regression analysis, and how does it compare to deriving formulas via MSE minimization?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "395339",
+      "144496",
+      "125116",
+      "52418",
+      "442339",
+      "534857",
+      "80384",
+      "436786",
+      "348681",
+      "48676"
+    ],
+    "ranked_top10_qids": [
+      "395334",
+      "144495",
+      "124576",
+      "52395",
+      "442337",
+      "534851",
+      "80380",
+      "436775",
+      "347161",
+      "48671"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What perspective does maximum likelihood (ML) introduce to regression analysis, and how does it compare to deriving formulas via MSE minimization?",
+    "rerank_query": "What perspective does maximum likelihood (ML) introduce to regression analysis, and how does it compare to deriving formulas via MSE minimization?",
+    "sub_queries": [
+      "What perspective does maximum likelihood (ML) introduce to regression analysis, and how does it compare to deriving formulas via MSE minimization?",
+      "Maximum likelihood estimation in linear regression and its interpretation",
+      "Deriving linear regression coefficients by minimizing mean squared error (MSE) formulas"
+    ],
+    "app_context_ids": [
+      "395339",
+      "144496",
+      "125116"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2788.1
+  },
+  {
+    "query_id": "std_040",
+    "sub_label": null,
+    "category": "standard",
+    "query": "List verbatim the two exact conditions stated in the answer that guarantee the consistency of a Method\u2011of\u2011Moments (MOM) estimator.",
+    "search_query": "List verbatim the two exact conditions stated in the answer that guarantee the consistency of a Method\u2011of\u2011Moments (MOM) estimator.",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "287272",
+      "406768",
+      "506",
+      "262548",
+      "6661",
+      "122440",
+      "305984",
+      "323814",
+      "526496",
+      "38277"
+    ],
+    "ranked_top10_qids": [
+      "287269",
+      "406759",
+      "287",
+      "262546",
+      "6655",
+      "122430",
+      "305952",
+      "322733",
+      "526264",
+      "38262"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "List verbatim the two exact conditions stated in the answer that guarantee the consistency of a Method\u2011of\u2011Moments (MOM) estimator.",
+    "rerank_query": "List verbatim the two exact conditions stated in the answer that guarantee the consistency of a Method\u2011of\u2011Moments (MOM) estimator.",
+    "sub_queries": [
+      "List verbatim the two exact conditions stated in the answer that guarantee the consistency of a Method\u2011of\u2011Moments (MOM) estimator."
+    ],
+    "app_context_ids": [
+      "287272",
+      "406768",
+      "506"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1309.8
+  },
+  {
+    "query_id": "std_041",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How is the autocorrelation function geometrically bounded for a short memory ARMA process, and how does it compare to a long memory process?",
+    "search_query": "How is the autocorrelation function geometrically bounded for a short memory ARMA process, and how does it compare to a long memory process?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "124845",
+      "461859",
+      "545751",
+      "535468",
+      "237347",
+      "515465",
+      "555152",
+      "606716",
+      "384392",
+      "233165"
+    ],
+    "ranked_top10_qids": [
+      "124843",
+      "212388",
+      "379522",
+      "535319",
+      "237312",
+      "514736",
+      "555146",
+      "606259",
+      "384358",
+      "233127"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How is the autocorrelation function geometrically bounded for a short memory ARMA process, and how does it compare to a long memory process?",
+    "rerank_query": "How is the autocorrelation function geometrically bounded for a short memory ARMA process, and how does it compare to a long memory process?",
+    "sub_queries": [
+      "How is the autocorrelation function geometrically bounded for a short memory ARMA process, and how does it compare to a long memory process?",
+      "Geometric decay of the autocorrelation function for short\u2011memory ARMA processes",
+      "Comparison of autocorrelation decay in short\u2011memory ARMA versus long\u2011memory processes"
+    ],
+    "app_context_ids": [
+      "124845"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1862.1
+  },
+  {
+    "query_id": "std_042",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How does the answer argue against the idea that propositions can only be falsified but never proven, and how does it analyze the probability of drug effectiveness given a positive test?",
+    "search_query": "How does the answer argue against the idea that propositions can only be falsified but never proven, and how does it analyze the probability of drug effectiveness given a positive test?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "13804",
+      "2489",
+      "441957",
+      "512825",
+      "532668",
+      "185095",
+      "2636",
+      "345404",
+      "204178",
+      "195332"
+    ],
+    "ranked_top10_qids": [
+      "13797",
+      "2483",
+      "441951",
+      "512678",
+      "532658",
+      "185023",
+      "2547",
+      "345200",
+      "204001",
+      "195328"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How does the answer argue against the idea that propositions can only be falsified but never proven, and how does it analyze the probability of drug effectiveness given a positive test?",
+    "rerank_query": "How does the answer argue against the idea that propositions can only be falsified but never proven, and how does it analyze the probability of drug effectiveness given a positive test?",
+    "sub_queries": [
+      "How does the answer argue against the idea that propositions can only be falsified but never proven, and how does it analyze the probability of drug effectiveness given a positive test?"
+    ],
+    "app_context_ids": [
+      "13804"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1308.3
+  },
+  {
+    "query_id": "std_043",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How to calculate Rousseeuw\u2019s and Croux\u2019 (1993) Qn scale estimator for large samples?",
+    "search_query": "How to calculate Rousseeuw\u2019s and Croux\u2019 (1993) Qn scale estimator for large samples?",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "346671",
+      "3992",
+      "201444",
+      "105938",
+      "250298",
+      "76860",
+      "130174",
+      "492562",
+      "7904",
+      "135959"
+    ],
+    "ranked_top10_qids": [
+      "3989",
+      "3989",
+      "3989",
+      "105934",
+      "223451",
+      "76848",
+      "130156",
+      "308432",
+      "7894",
+      "135955"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How to calculate Rousseeuw\u2019s and Croux\u2019 (1993) Qn scale estimator for large samples?",
+    "rerank_query": "How to calculate Rousseeuw\u2019s and Croux\u2019 (1993) Qn scale estimator for large samples?",
+    "sub_queries": [
+      "How to calculate Rousseeuw\u2019s and Croux\u2019 (1993) Qn scale estimator for large samples?"
+    ],
+    "app_context_ids": [
+      "346671",
+      "3992",
+      "201444"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1812.8
+  },
+  {
+    "query_id": "std_044",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Model fitting when errors take a Cauchy distribution",
+    "search_query": "Model fitting when errors take a Cauchy distribution",
+    "mrr": 0.2,
+    "hit_at": {
+      "3": false,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "68675",
+      "68694",
+      "68605",
+      "294368",
+      "171336",
+      "375222",
+      "238253",
+      "90566",
+      "36037",
+      "375467"
+    ],
+    "ranked_top10_qids": [
+      "68596",
+      "68596",
+      "68596",
+      "68596",
+      "68596",
+      "375208",
+      "238246",
+      "90531",
+      "36027",
+      "375208"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Model fitting when errors take a Cauchy distribution",
+    "rerank_query": "Model fitting when errors take a Cauchy distribution",
+    "sub_queries": [
+      "Model fitting when errors take a Cauchy distribution"
+    ],
+    "app_context_ids": [
+      "68675",
+      "68694",
+      "68605"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1140.4
+  },
+  {
+    "query_id": "std_045",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How well gradient boosting can predict outside training values domain?",
+    "search_query": "How well gradient boosting can predict outside training values domain?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "385451",
+      "385444",
+      "279064",
+      "162933",
+      "446688",
+      "510539",
+      "94986",
+      "547095",
+      "481025",
+      "585747"
+    ],
+    "ranked_top10_qids": [
+      "385447",
+      "304962",
+      "278440",
+      "162928",
+      "446664",
+      "510531",
+      "94769",
+      "331221",
+      "479424",
+      "585613"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How well gradient boosting can predict outside training values domain?",
+    "rerank_query": "How well gradient boosting can predict outside training values domain?",
+    "sub_queries": [
+      "How well gradient boosting can predict outside training values domain?"
+    ],
+    "app_context_ids": [
+      "385451",
+      "385444",
+      "279064"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1203.2
+  },
+  {
+    "query_id": "std_046",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why is it bad to teach students that p-values are the probability that findings are due to chance?",
+    "search_query": "Why is it bad to teach students that p-values are the probability that findings are due to chance?",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "46288",
+      "229427",
+      "16962",
+      "45872",
+      "45863",
+      "16940",
+      "16944",
+      "16942",
+      "608933",
+      "88202"
+    ],
+    "ranked_top10_qids": [
+      "16939",
+      "16939",
+      "16939",
+      "16939",
+      "16939",
+      "16939",
+      "16939",
+      "5591",
+      "608846",
+      "88188"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why is it bad to teach students that p-values are the probability that findings are due to chance?",
+    "rerank_query": "Why is it bad to teach students that p-values are the probability that findings are due to chance?",
+    "sub_queries": [
+      "Why is it bad to teach students that p-values are the probability that findings are due to chance?"
+    ],
+    "app_context_ids": [
+      "46288",
+      "229427",
+      "16962"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1379.2
+  },
+  {
+    "query_id": "std_047",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What are the standardized mean change/gain formulas using change score standardization versus raw score standardization?",
+    "search_query": "What are the standardized mean change/gain formulas using change score standardization versus raw score standardization?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "275834",
+      "87084",
+      "191358",
+      "593314",
+      "142139",
+      "145322",
+      "275013",
+      "84110",
+      "448991",
+      "345027"
+    ],
+    "ranked_top10_qids": [
+      "275632",
+      "87068",
+      "190712",
+      "593051",
+      "142135",
+      "145154",
+      "274454",
+      "84109",
+      "448871",
+      "345015"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What are the standardized mean change/gain formulas using change score standardization versus raw score standardization?",
+    "rerank_query": "What are the standardized mean change/gain formulas using change score standardization versus raw score standardization?",
+    "sub_queries": [
+      "What are the standardized mean change/gain formulas using change score standardization versus raw score standardization?",
+      "Standardized mean change using change\u2011score standardization formula",
+      "Standardized mean change using raw\u2011score standardization formula"
+    ],
+    "app_context_ids": [
+      "275834",
+      "87084",
+      "191358"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2424.5
+  },
+  {
+    "query_id": "std_048",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Molecules movement distribution puzzle",
+    "search_query": "Molecules movement distribution puzzle",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "147400",
+      "500369",
+      "506096",
+      "51645",
+      "49349",
+      "48465",
+      "389776",
+      "467729",
+      "162570",
+      "149657"
+    ],
+    "ranked_top10_qids": [
+      "147236",
+      "500277",
+      "506085",
+      "48129",
+      "48129",
+      "18844",
+      "388733",
+      "467721",
+      "162560",
+      "149582"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Molecules movement distribution puzzle",
+    "rerank_query": "Molecules movement distribution puzzle",
+    "sub_queries": [
+      "Molecules movement distribution puzzle"
+    ],
+    "app_context_ids": [
+      "147400"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1101.8
+  },
+  {
+    "query_id": "std_049",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Estimate statistical significance of a feature in a time series",
+    "search_query": "Estimate statistical significance of a feature in a time series",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "143486",
+      "459148",
+      "5153",
+      "467292",
+      "52280",
+      "264416",
+      "437787",
+      "451896",
+      "454461",
+      "478984"
+    ],
+    "ranked_top10_qids": [
+      "143327",
+      "459124",
+      "5149",
+      "465692",
+      "52270",
+      "264392",
+      "437778",
+      "451865",
+      "454447",
+      "478531"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Estimate statistical significance of a feature in a time series",
+    "rerank_query": "Estimate statistical significance of a feature in a time series",
+    "sub_queries": [
+      "Estimate statistical significance of a feature in a time series"
+    ],
+    "app_context_ids": [
+      "143486",
+      "459148",
+      "5153"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1109.4
+  },
+  {
+    "query_id": "std_050",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why is it risky to average mechanics, electricity, and biology scores to find a relationship between proportion spent and average score?",
+    "search_query": "Why is it risky to average mechanics, electricity, and biology scores to find a relationship between proportion spent and average score?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "161765",
+      "161222",
+      "112412",
+      "100937",
+      "335823",
+      "1489",
+      "561630",
+      "71936",
+      "396985",
+      "333859"
+    ],
+    "ranked_top10_qids": [
+      "161208",
+      "161208",
+      "111001",
+      "60190",
+      "333139",
+      "1487",
+      "504883",
+      "71720",
+      "396735",
+      "333139"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why is it risky to average mechanics, electricity, and biology scores to find a relationship between proportion spent and average score?",
+    "rerank_query": "Why is it risky to average mechanics, electricity, and biology scores to find a relationship between proportion spent and average score?",
+    "sub_queries": [
+      "Why is it risky to average mechanics, electricity, and biology scores to find a relationship between proportion spent and average score?",
+      "mechanics score variability and measurement error",
+      "electricity score variability and measurement error",
+      "biology score variability and measurement error",
+      "risks of averaging heterogeneous subject scores for proportion analysis"
+    ],
+    "app_context_ids": [
+      "161765"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3803.5
+  },
+  {
+    "query_id": "std_051",
+    "sub_label": null,
+    "category": "standard",
+    "query": "GARCH in STATA: significant results but still volatility clustering",
+    "search_query": "GARCH in STATA: significant results but still volatility clustering",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "199374",
+      "162932",
+      "237043",
+      "314781",
+      "251951",
+      "520938",
+      "268649",
+      "169246",
+      "169855",
+      "344057"
+    ],
+    "ranked_top10_qids": [
+      "199370",
+      "161182",
+      "237036",
+      "314774",
+      "199351",
+      "520798",
+      "254101",
+      "169244",
+      "169244",
+      "343879"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "GARCH in STATA: significant results but still volatility clustering",
+    "rerank_query": "GARCH in STATA: significant results but still volatility clustering",
+    "sub_queries": [
+      "GARCH in STATA: significant results but still volatility clustering"
+    ],
+    "app_context_ids": [
+      "199374",
+      "162932",
+      "237043"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 6527.6
+  },
+  {
+    "query_id": "std_052",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Conditional expectation of Poisson process given number of events",
+    "search_query": "Conditional expectation of Poisson process given number of events",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "369216",
+      "477675",
+      "517752",
+      "544664",
+      "82697",
+      "126769",
+      "429482",
+      "125822",
+      "278626",
+      "261926"
+    ],
+    "ranked_top10_qids": [
+      "369204",
+      "477059",
+      "517724",
+      "544546",
+      "82675",
+      "126757",
+      "429421",
+      "125042",
+      "278538",
+      "180057"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Conditional expectation of Poisson process given number of events",
+    "rerank_query": "Conditional expectation of Poisson process given number of events",
+    "sub_queries": [
+      "Conditional expectation of Poisson process given number of events"
+    ],
+    "app_context_ids": [
+      "369216",
+      "477675",
+      "517752"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2772.5
+  },
+  {
+    "query_id": "std_053",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Intuition for cumulative hazard function (survival analysis)",
+    "search_query": "Intuition for cumulative hazard function (survival analysis)",
+    "mrr": 0.25,
+    "hit_at": {
+      "3": false,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "152920",
+      "60367",
+      "138185",
+      "60250",
+      "589597",
+      "597051",
+      "59996",
+      "569931",
+      "619901",
+      "520502"
+    ],
+    "ranked_top10_qids": [
+      "60238",
+      "60238",
+      "60238",
+      "60238",
+      "589511",
+      "596914",
+      "59984",
+      "569787",
+      "619834",
+      "284450"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Intuition for cumulative hazard function (survival analysis)",
+    "rerank_query": "Intuition for cumulative hazard function (survival analysis)",
+    "sub_queries": [
+      "Intuition for cumulative hazard function (survival analysis)"
+    ],
+    "app_context_ids": [
+      "152920",
+      "60367",
+      "138185"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1791.7
+  },
+  {
+    "query_id": "std_054",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Deriving Bellman's Equation in Reinforcement Learning",
+    "search_query": "Deriving Bellman's Equation in Reinforcement Learning",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "452547",
+      "370199",
+      "300360",
+      "383249",
+      "413974",
+      "395453",
+      "583747",
+      "324341",
+      "324350",
+      "299950"
+    ],
+    "ranked_top10_qids": [
+      "243384",
+      "243384",
+      "243384",
+      "243384",
+      "243384",
+      "243384",
+      "243384",
+      "324339",
+      "324339",
+      "272777"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Deriving Bellman's Equation in Reinforcement Learning",
+    "rerank_query": "Deriving Bellman's Equation in Reinforcement Learning",
+    "sub_queries": [
+      "Deriving Bellman's Equation in Reinforcement Learning"
+    ],
+    "app_context_ids": [
+      "452547",
+      "370199",
+      "300360"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 5086.9
+  },
+  {
+    "query_id": "std_055",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why is the Fruchterman-Reingold layout method limited when relative placement of disconnected subgraphs in a graph is arbitrary?",
+    "search_query": "Why is the Fruchterman-Reingold layout method limited when relative placement of disconnected subgraphs in a graph is arbitrary?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "64139",
+      "122159",
+      "514861",
+      "19943",
+      "497365",
+      "231221",
+      "120222",
+      "459214",
+      "295537",
+      "584216"
+    ],
+    "ranked_top10_qids": [
+      "64057",
+      "121952",
+      "508577",
+      "19931",
+      "157775",
+      "230954",
+      "113370",
+      "459202",
+      "295093",
+      "583390"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why is the Fruchterman-Reingold layout method limited when relative placement of disconnected subgraphs in a graph is arbitrary?",
+    "rerank_query": "Why is the Fruchterman-Reingold layout method limited when relative placement of disconnected subgraphs in a graph is arbitrary?",
+    "sub_queries": [
+      "Why is the Fruchterman-Reingold layout method limited when relative placement of disconnected subgraphs in a graph is arbitrary?"
+    ],
+    "app_context_ids": [
+      "64139"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 4698.7
+  },
+  {
+    "query_id": "std_056",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Zero-centering the testing set after PCA on the training set",
+    "search_query": "Zero-centering the testing set after PCA on the training set",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "287335",
+      "255178",
+      "142219",
+      "55745",
+      "122515",
+      "373660",
+      "122966",
+      "532698",
+      "445281",
+      "307065"
+    ],
+    "ranked_top10_qids": [
+      "142216",
+      "142216",
+      "142216",
+      "55718",
+      "121522",
+      "55718",
+      "121522",
+      "532623",
+      "445259",
+      "307059"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Zero-centering the testing set after PCA on the training set",
+    "rerank_query": "Zero-centering the testing set after PCA on the training set",
+    "sub_queries": [
+      "Zero-centering the testing set after PCA on the training set"
+    ],
+    "app_context_ids": [
+      "287335",
+      "255178",
+      "142219"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2965.4
+  },
+  {
+    "query_id": "std_057",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Survival Analysis tools in Python",
+    "search_query": "Survival Analysis tools in Python",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "69484",
+      "1746",
+      "370616",
+      "2736",
+      "62570",
+      "32874",
+      "1741",
+      "353772",
+      "175679",
+      "612002"
+    ],
+    "ranked_top10_qids": [
+      "1736",
+      "1736",
+      "1736",
+      "1736",
+      "1736",
+      "1736",
+      "1736",
+      "353655",
+      "175521",
+      "611820"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Survival Analysis tools in Python",
+    "rerank_query": "Survival Analysis tools in Python",
+    "sub_queries": [
+      "Survival Analysis tools in Python"
+    ],
+    "app_context_ids": [
+      "69484",
+      "1746",
+      "370616"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2227.2
+  },
+  {
+    "query_id": "std_058",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Explain why model comparison via k\u2011fold cross\u2011validation is only valid when identical data splits are used for each model, and how re\u2011sampling (juggling draws) affects the comparison, as described in the answer.",
+    "search_query": "Explain why model comparison via k\u2011fold cross\u2011validation is only valid when identical data splits are used for each model, and how re\u2011sampling (juggling draws) affects the comparison, as described in the answer.",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "357254",
+      "270030",
+      "250291",
+      "222602",
+      "164951",
+      "561651",
+      "100641",
+      "391424",
+      "254449",
+      "218531"
+    ],
+    "ranked_top10_qids": [
+      "314299",
+      "270027",
+      "250282",
+      "222593",
+      "164808",
+      "561647",
+      "100631",
+      "391286",
+      "52274",
+      "218060"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Explain why model comparison via k\u2011fold cross\u2011validation is only valid when identical data splits are used for each model, and how re\u2011sampling (juggling draws) affects the comparison, as described in the answer.",
+    "rerank_query": "Explain why model comparison via k\u2011fold cross\u2011validation is only valid when identical data splits are used for each model, and how re\u2011sampling (juggling draws) affects the comparison, as described in the answer.",
+    "sub_queries": [
+      "Explain why model comparison via k\u2011fold cross\u2011validation is only valid when identical data splits are used for each model, and how re\u2011sampling (juggling draws) affects the comparison, as described in the answer."
+    ],
+    "app_context_ids": [
+      "357254",
+      "270030",
+      "250291"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3884.6
+  },
+  {
+    "query_id": "std_059",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How is the standard error calculated for the `lambda.1se` output in the cv.glmnet function?",
+    "search_query": "How is the standard error calculated for the `lambda.1se` output in the cv.glmnet function?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "511257",
+      "261134",
+      "253969",
+      "478928",
+      "261137",
+      "93572",
+      "617334",
+      "621530",
+      "618034",
+      "77549"
+    ],
+    "ranked_top10_qids": [
+      "511244",
+      "93561",
+      "253963",
+      "478924",
+      "93561",
+      "93561",
+      "617326",
+      "228899",
+      "617875",
+      "77546"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How is the standard error calculated for the `lambda.1se` output in the cv.glmnet function?",
+    "rerank_query": "How is the standard error calculated for the `lambda.1se` output in the cv.glmnet function?",
+    "sub_queries": [
+      "How is the standard error calculated for the `lambda.1se` output in the cv.glmnet function?"
+    ],
+    "app_context_ids": [
+      "511257",
+      "261134",
+      "253969"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3695.5
+  },
+  {
+    "query_id": "std_060",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What is the equivalent condition for a random vector to have a multivariate normal distribution based on linear combinations of its components?",
+    "search_query": "What is the equivalent condition for a random vector to have a multivariate normal distribution based on linear combinations of its components?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "174159",
+      "175814",
+      "540459",
+      "175742",
+      "19013",
+      "485839",
+      "182826",
+      "316646",
+      "37831",
+      "157128"
+    ],
+    "ranked_top10_qids": [
+      "174158",
+      "175728",
+      "540446",
+      "175728",
+      "18969",
+      "485821",
+      "182820",
+      "7263",
+      "37829",
+      "156965"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What is the equivalent condition for a random vector to have a multivariate normal distribution based on linear combinations of its components?",
+    "rerank_query": "What is the equivalent condition for a random vector to have a multivariate normal distribution based on linear combinations of its components?",
+    "sub_queries": [
+      "What is the equivalent condition for a random vector to have a multivariate normal distribution based on linear combinations of its components?"
+    ],
+    "app_context_ids": [
+      "174159",
+      "175814",
+      "540459"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 7389.3
+  },
+  {
+    "query_id": "std_061",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How does statsmodels' fit option use_t affect the distribution used in Wald tests for GLM and discrete models?",
+    "search_query": "How does statsmodels' fit option use_t affect the distribution used in Wald tests for GLM and discrete models?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "547323",
+      "56083",
+      "615927",
+      "289138",
+      "642490",
+      "185369",
+      "373824",
+      "368330",
+      "557720",
+      "37808"
+    ],
+    "ranked_top10_qids": [
+      "547312",
+      "56066",
+      "615902",
+      "56066",
+      "547312",
+      "185360",
+      "372423",
+      "368321",
+      "556072",
+      "37805"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How does statsmodels' fit option use_t affect the distribution used in Wald tests for GLM and discrete models?",
+    "rerank_query": "How does statsmodels' fit option use_t affect the distribution used in Wald tests for GLM and discrete models?",
+    "sub_queries": [
+      "How does statsmodels' fit option use_t affect the distribution used in Wald tests for GLM and discrete models?"
+    ],
+    "app_context_ids": [
+      "547323",
+      "56083",
+      "615927"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 10917.3
+  },
+  {
+    "query_id": "std_062",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Comparing the variance of paired observations",
+    "search_query": "Comparing the variance of paired observations",
+    "mrr": 0.0,
+    "hit_at": {
+      "3": false,
+      "5": false,
+      "10": false
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "ranked_top10": [
+      "844",
+      "7013",
+      "1756",
+      "845",
+      "76773",
+      "482459",
+      "207423",
+      "183570",
+      "78490",
+      "570061"
+    ],
+    "ranked_top10_qids": [
+      "841",
+      "841",
+      "841",
+      "841",
+      "76763",
+      "482118",
+      "207348",
+      "183559",
+      "78489",
+      "570047"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Comparing the variance of paired observations",
+    "rerank_query": "Comparing the variance of paired observations",
+    "sub_queries": [
+      "Comparing the variance of paired observations"
+    ],
+    "app_context_ids": [
+      "844",
+      "7013",
+      "1756"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 4552.3
+  },
+  {
+    "query_id": "std_063",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why does the Type-3 ANOVA using LRT via car::Anova() give different result than term-by-term LRT model comparison via anova() in R?",
+    "search_query": "Why does the Type-3 ANOVA using LRT via car::Anova() give different result than term-by-term LRT model comparison via anova() in R?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "612485",
+      "433503",
+      "305982",
+      "347713",
+      "548546",
+      "110920",
+      "265029",
+      "478769",
+      "605683",
+      "501274"
+    ],
+    "ranked_top10_qids": [
+      "612467",
+      "399777",
+      "305020",
+      "347510",
+      "546982",
+      "110917",
+      "249884",
+      "478765",
+      "605679",
+      "501241"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why does the Type-3 ANOVA using LRT via car::Anova() give different result than term-by-term LRT model comparison via anova() in R?",
+    "rerank_query": "Why does the Type-3 ANOVA using LRT via car::Anova() give different result than term-by-term LRT model comparison via anova() in R?",
+    "sub_queries": [
+      "Why does the Type-3 ANOVA using LRT via car::Anova() give different result than term-by-term LRT model comparison via anova() in R?",
+      "Type\u20113 ANOVA LRT car::Anova R differences",
+      "Term\u2011by\u2011term LRT model comparison anova R Type\u20113 discrepancy"
+    ],
+    "app_context_ids": [
+      "612485",
+      "433503",
+      "305982"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 5244.8
+  },
+  {
+    "query_id": "std_064",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How does Lasso penalty affect covariates based on correlation magnitude, and what role does the covariance matrix play in simple linear models?",
+    "search_query": "How does Lasso penalty affect covariates based on correlation magnitude, and what role does the covariance matrix play in simple linear models?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "401705",
+      "453467",
+      "108920",
+      "487174",
+      "206182",
+      "248504",
+      "360904",
+      "367176",
+      "574328",
+      "307133"
+    ],
+    "ranked_top10_qids": [
+      "401381",
+      "283952",
+      "108912",
+      "487101",
+      "206178",
+      "248462",
+      "360873",
+      "367155",
+      "509944",
+      "307099"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How does Lasso penalty affect covariates based on correlation magnitude, and what role does the covariance matrix play in simple linear models?",
+    "rerank_query": "How does Lasso penalty affect covariates based on correlation magnitude, and what role does the covariance matrix play in simple linear models?",
+    "sub_queries": [
+      "How does Lasso penalty affect covariates based on correlation magnitude, and what role does the covariance matrix play in simple linear models?"
+    ],
+    "app_context_ids": [
+      "401705",
+      "453467",
+      "108920"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2819.9
+  },
+  {
+    "query_id": "std_065",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Simulate a mixture distribution in R",
+    "search_query": "Simulate a mixture distribution in R",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "179776",
+      "64046",
+      "155974",
+      "64058",
+      "355349",
+      "28893",
+      "129028",
+      "883",
+      "161120",
+      "100206"
+    ],
+    "ranked_top10_qids": [
+      "179773",
+      "64037",
+      "155867",
+      "64037",
+      "355344",
+      "28851",
+      "128677",
+      "881",
+      "161116",
+      "100204"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Simulate a mixture distribution in R",
+    "rerank_query": "Simulate a mixture distribution in R",
+    "sub_queries": [
+      "Simulate a mixture distribution in R"
+    ],
+    "app_context_ids": [
+      "179776",
+      "64046",
+      "155974"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2586.4
+  },
+  {
+    "query_id": "std_066",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How can clustering and inverse distances from centroids be used to ensemble different kinds of regressors?",
+    "search_query": "How can clustering and inverse distances from centroids be used to ensemble different kinds of regressors?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "143139",
+      "96071",
+      "130953",
+      "76112",
+      "158239",
+      "187089",
+      "91025",
+      "109372",
+      "123909",
+      "507283"
+    ],
+    "ranked_top10_qids": [
+      "139042",
+      "96038",
+      "130805",
+      "66110",
+      "158210",
+      "183236",
+      "90881",
+      "109352",
+      "120573",
+      "506747"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How can clustering and inverse distances from centroids be used to ensemble different kinds of regressors?",
+    "rerank_query": "How can clustering and inverse distances from centroids be used to ensemble different kinds of regressors?",
+    "sub_queries": [
+      "How can clustering and inverse distances from centroids be used to ensemble different kinds of regressors?",
+      "clustering inverse distance weighting from centroids for regression ensembles",
+      "ensembling diverse regressors using distance\u2011based weighting techniques"
+    ],
+    "app_context_ids": [
+      "143139",
+      "96071"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3359.9
+  },
+  {
+    "query_id": "std_067",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Simulating KL Divergence between Cauchy RV and the MLE estimate of the RV - Multimodality seems wrong",
+    "search_query": "Simulating KL Divergence between Cauchy RV and the MLE estimate of the RV - Multimodality seems wrong",
+    "mrr": 0.3333333333333333,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "340284",
+      "340165",
+      "340263",
+      "60699",
+      "481947",
+      "370048",
+      "7443",
+      "181437",
+      "465307",
+      "517275"
+    ],
+    "ranked_top10_qids": [
+      "340136",
+      "340136",
+      "340136",
+      "60680",
+      "481941",
+      "318748",
+      "7440",
+      "180412",
+      "357963",
+      "517224"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Simulating KL Divergence between Cauchy RV and the MLE estimate of the RV - Multimodality seems wrong",
+    "rerank_query": "Simulating KL Divergence between Cauchy RV and the MLE estimate of the RV - Multimodality seems wrong",
+    "sub_queries": [
+      "Simulating KL Divergence between Cauchy RV and the MLE estimate of the RV - Multimodality seems wrong"
+    ],
+    "app_context_ids": [
+      "340284",
+      "340165",
+      "340263"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 5685.4
+  },
+  {
+    "query_id": "std_068",
+    "sub_label": null,
+    "category": "standard",
+    "query": "For Welch's t\u2011test, why does the author say the p\u2011value is reliable around 0.05 but not when it is far smaller than 0.05? Summarize the reasoning from the answer.",
+    "search_query": "For Welch's t\u2011test, why does the author say the p\u2011value is reliable around 0.05 but not when it is far smaller than 0.05? Summarize the reasoning from the answer.",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "28157",
+      "28082",
+      "431095",
+      "529285",
+      "593191",
+      "47280",
+      "616948",
+      "576003",
+      "138213",
+      "201175"
+    ],
+    "ranked_top10_qids": [
+      "28077",
+      "28077",
+      "431009",
+      "527250",
+      "593170",
+      "47279",
+      "616899",
+      "575905",
+      "137702",
+      "201146"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "For Welch's t\u2011test, why does the author say the p\u2011value is reliable around 0.05 but not when it is far smaller than 0.05? Summarize the reasoning from the answer.",
+    "rerank_query": "For Welch's t\u2011test, why does the author say the p\u2011value is reliable around 0.05 but not when it is far smaller than 0.05? Summarize the reasoning from the answer.",
+    "sub_queries": [
+      "For Welch's t\u2011test, why does the author say the p\u2011value is reliable around 0.05 but not when it is far smaller than 0.05? Summarize the reasoning from the answer."
+    ],
+    "app_context_ids": [
+      "28157",
+      "28082",
+      "431095"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1968.2
+  },
+  {
+    "query_id": "std_069",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why linear regression and then approximation to the closest integer value is a bad idea if your dependent variable is ordinal?",
+    "search_query": "Why linear regression and then approximation to the closest integer value is a bad idea if your dependent variable is ordinal?",
+    "mrr": 0.3333333333333333,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "391742",
+      "391734",
+      "391913",
+      "541241",
+      "447399",
+      "151865",
+      "618919",
+      "494911",
+      "367932",
+      "73224"
+    ],
+    "ranked_top10_qids": [
+      "391621",
+      "391621",
+      "391621",
+      "541236",
+      "446153",
+      "151864",
+      "618915",
+      "493254",
+      "367929",
+      "70417"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why linear regression and then approximation to the closest integer value is a bad idea if your dependent variable is ordinal?",
+    "rerank_query": "Why linear regression and then approximation to the closest integer value is a bad idea if your dependent variable is ordinal?",
+    "sub_queries": [
+      "Why linear regression and then approximation to the closest integer value is a bad idea if your dependent variable is ordinal?"
+    ],
+    "app_context_ids": [
+      "391742",
+      "391734",
+      "391913"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2967.2
+  },
+  {
+    "query_id": "std_070",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How can the Kullback-Leibler (KL) divergence be used to measure closeness between distributions, and what is its main limitation as a distance metric?",
+    "search_query": "How can the Kullback-Leibler (KL) divergence be used to measure closeness between distributions, and what is its main limitation as a distance metric?",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "563706",
+      "465942",
+      "189750",
+      "269442",
+      "9338",
+      "323994",
+      "581361",
+      "99793",
+      "4047",
+      "342659"
+    ],
+    "ranked_top10_qids": [
+      "563685",
+      "465196",
+      "188903",
+      "269357",
+      "9311",
+      "9311",
+      "581097",
+      "57772",
+      "4044",
+      "338016"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How can the Kullback-Leibler (KL) divergence be used to measure closeness between distributions, and what is its main limitation as a distance metric?",
+    "rerank_query": "How can the Kullback-Leibler (KL) divergence be used to measure closeness between distributions, and what is its main limitation as a distance metric?",
+    "sub_queries": [
+      "How can the Kullback-Leibler (KL) divergence be used to measure closeness between distributions, and what is its main limitation as a distance metric?"
+    ],
+    "app_context_ids": [
+      "563706",
+      "465942",
+      "189750"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2376.2
+  },
+  {
+    "query_id": "std_071",
+    "sub_label": null,
+    "category": "standard",
+    "query": "From beta distribution to Dirichlet: Estimation of the concentrantion parameters",
+    "search_query": "From beta distribution to Dirichlet: Estimation of the concentrantion parameters",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "410797",
+      "44773",
+      "501591",
+      "584137",
+      "495816",
+      "373038",
+      "254750",
+      "116213",
+      "575402",
+      "521079"
+    ],
+    "ranked_top10_qids": [
+      "410788",
+      "44144",
+      "501542",
+      "581777",
+      "495800",
+      "372295",
+      "253690",
+      "22787",
+      "574457",
+      "520775"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "From beta distribution to Dirichlet: Estimation of the concentrantion parameters",
+    "rerank_query": "From beta distribution to Dirichlet: Estimation of the concentrantion parameters",
+    "sub_queries": [
+      "From beta distribution to Dirichlet: Estimation of the concentrantion parameters"
+    ],
+    "app_context_ids": [
+      "410797",
+      "44773",
+      "501591"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1831.4
+  },
+  {
+    "query_id": "std_072",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why is it mathematically incorrect to interpret a p-value as the posterior probability of the null hypothesis in a Bayesian formula?",
+    "search_query": "Why is it mathematically incorrect to interpret a p-value as the posterior probability of the null hypothesis in a Bayesian formula?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "558396",
+      "503033",
+      "90385",
+      "198237",
+      "616948",
+      "362607",
+      "342587",
+      "20393",
+      "341560",
+      "613866"
+    ],
+    "ranked_top10_qids": [
+      "558394",
+      "230415",
+      "90378",
+      "198235",
+      "616899",
+      "362586",
+      "341553",
+      "5591",
+      "341553",
+      "386466"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why is it mathematically incorrect to interpret a p-value as the posterior probability of the null hypothesis in a Bayesian formula?",
+    "rerank_query": "Why is it mathematically incorrect to interpret a p-value as the posterior probability of the null hypothesis in a Bayesian formula?",
+    "sub_queries": [
+      "Why is it mathematically incorrect to interpret a p-value as the posterior probability of the null hypothesis in a Bayesian formula?"
+    ],
+    "app_context_ids": [
+      "558396",
+      "503033",
+      "90385"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2852.3
+  },
+  {
+    "query_id": "std_073",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What are the primary differences between z-scores and t-scores, and are they both considered standard scores?",
+    "search_query": "What are the primary differences between z-scores and t-scores, and are they both considered standard scores?",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "13415",
+      "13423",
+      "13425",
+      "13424",
+      "275013",
+      "90106",
+      "603909",
+      "8495",
+      "262241",
+      "251240"
+    ],
+    "ranked_top10_qids": [
+      "13412",
+      "13412",
+      "13412",
+      "13412",
+      "274454",
+      "90105",
+      "603907",
+      "8472",
+      "45555",
+      "251238"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What are the primary differences between z-scores and t-scores, and are they both considered standard scores?",
+    "rerank_query": "What are the primary differences between z-scores and t-scores, and are they both considered standard scores?",
+    "sub_queries": [
+      "What are the primary differences between z-scores and t-scores, and are they both considered standard scores?"
+    ],
+    "app_context_ids": [
+      "13415",
+      "13423",
+      "13425"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3689.6
+  },
+  {
+    "query_id": "std_074",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Transition from pure mathematics to statistics via operational research",
+    "search_query": "Transition from pure mathematics to statistics via operational research",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "89526",
+      "89077",
+      "8613",
+      "92773",
+      "12387",
+      "56389",
+      "2431",
+      "478736",
+      "608461",
+      "38596"
+    ],
+    "ranked_top10_qids": [
+      "89074",
+      "89074",
+      "8581",
+      "92736",
+      "12385",
+      "56385",
+      "2423",
+      "478666",
+      "608436",
+      "38593"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Transition from pure mathematics to statistics via operational research",
+    "rerank_query": "Transition from pure mathematics to statistics via operational research",
+    "sub_queries": [
+      "Transition from pure mathematics to statistics via operational research"
+    ],
+    "app_context_ids": [
+      "89526",
+      "89077",
+      "8613"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1480.6
+  },
+  {
+    "query_id": "std_075",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Orthogonalized regression reference?",
+    "search_query": "Orthogonalized regression reference?",
+    "mrr": 0.25,
+    "hit_at": {
+      "3": false,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "24042",
+      "24019",
+      "458558",
+      "24015",
+      "630827",
+      "94211",
+      "258453",
+      "483467",
+      "82240",
+      "40813"
+    ],
+    "ranked_top10_qids": [
+      "24013",
+      "24013",
+      "24013",
+      "24013",
+      "630812",
+      "94210",
+      "258447",
+      "483465",
+      "82225",
+      "14946"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Orthogonalized regression reference?",
+    "rerank_query": "Orthogonalized regression reference?",
+    "sub_queries": [
+      "Orthogonalized regression reference?"
+    ],
+    "app_context_ids": [
+      "24042",
+      "24019",
+      "458558"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1620.2
+  },
+  {
+    "query_id": "std_076",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Can you perform an ANOVA on r-values (correlation values)?",
+    "search_query": "Can you perform an ANOVA on r-values (correlation values)?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "163669",
+      "163659",
+      "190558",
+      "66256",
+      "10040",
+      "15532",
+      "477184",
+      "433503",
+      "10043",
+      "157131"
+    ],
+    "ranked_top10_qids": [
+      "163641",
+      "163641",
+      "163641",
+      "66250",
+      "10038",
+      "15526",
+      "477148",
+      "399777",
+      "10038",
+      "156846"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Can you perform an ANOVA on r-values (correlation values)?",
+    "rerank_query": "Can you perform an ANOVA on r-values (correlation values)?",
+    "sub_queries": [
+      "Can you perform an ANOVA on r-values (correlation values)?"
+    ],
+    "app_context_ids": [
+      "163669",
+      "163659",
+      "190558"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3363.1
+  },
+  {
+    "query_id": "std_077",
+    "sub_label": null,
+    "category": "standard",
+    "query": "In PCA, do the principal components beyond the first optimize any expression?",
+    "search_query": "In PCA, do the principal components beyond the first optimize any expression?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "222548",
+      "306573",
+      "88137",
+      "628763",
+      "272309",
+      "224598",
+      "200419",
+      "277074",
+      "419219",
+      "579420"
+    ],
+    "ranked_top10_qids": [
+      "222515",
+      "306541",
+      "88118",
+      "628716",
+      "272296",
+      "224591",
+      "200410",
+      "276916",
+      "419199",
+      "579419"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "In PCA, do the principal components beyond the first optimize any expression?",
+    "rerank_query": "In PCA, do the principal components beyond the first optimize any expression?",
+    "sub_queries": [
+      "In PCA, do the principal components beyond the first optimize any expression?"
+    ],
+    "app_context_ids": [
+      "222548",
+      "306573",
+      "88137"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 1927.9
+  },
+  {
+    "query_id": "std_078",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What resources, books, and software tools like IMLStudio are recommended when comparing SAS/IML to R?",
+    "search_query": "What resources, books, and software tools like IMLStudio are recommended when comparing SAS/IML to R?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "5723",
+      "6236",
+      "5683",
+      "8050",
+      "1213",
+      "8067",
+      "137748",
+      "34144",
+      "4789",
+      "33811"
+    ],
+    "ranked_top10_qids": [
+      "5682",
+      "5682",
+      "5682",
+      "8044",
+      "138",
+      "8044",
+      "15904",
+      "33780",
+      "4759",
+      "33780"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What resources, books, and software tools like IMLStudio are recommended when comparing SAS/IML to R?",
+    "rerank_query": "What resources, books, and software tools like IMLStudio are recommended when comparing SAS/IML to R?",
+    "sub_queries": [
+      "What resources, books, and software tools like IMLStudio are recommended when comparing SAS/IML to R?"
+    ],
+    "app_context_ids": [
+      "5723",
+      "6236",
+      "5683"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3272.2
+  },
+  {
+    "query_id": "std_079",
+    "sub_label": null,
+    "category": "standard",
+    "query": "When analyzing stochastic algorithms, how can random number generator seeds affect the sources of variability between repeated runs?",
+    "search_query": "When analyzing stochastic algorithms, how can random number generator seeds affect the sources of variability between repeated runs?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "10188",
+      "377668",
+      "517600",
+      "411292",
+      "460497",
+      "126434",
+      "354377",
+      "354509",
+      "1226",
+      "310550"
+    ],
+    "ranked_top10_qids": [
+      "10186",
+      "377658",
+      "517590",
+      "411282",
+      "460476",
+      "126426",
+      "354373",
+      "354373",
+      "30",
+      "80407"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "When analyzing stochastic algorithms, how can random number generator seeds affect the sources of variability between repeated runs?",
+    "rerank_query": "When analyzing stochastic algorithms, how can random number generator seeds affect the sources of variability between repeated runs?",
+    "sub_queries": [
+      "When analyzing stochastic algorithms, how can random number generator seeds affect the sources of variability between repeated runs?"
+    ],
+    "app_context_ids": [
+      "10188",
+      "377668",
+      "517600"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2953.8
+  },
+  {
+    "query_id": "std_080",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Understanding linear projection in \"The Elements of Statistical Learning\"",
+    "search_query": "Understanding linear projection in \"The Elements of Statistical Learning\"",
+    "mrr": 0.0,
+    "hit_at": {
+      "3": false,
+      "5": false,
+      "10": false
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "ranked_top10": [
+      "486778",
+      "215309",
+      "216168",
+      "383443",
+      "383413",
+      "442145",
+      "214315",
+      "180426",
+      "580872",
+      "383430"
+    ],
+    "ranked_top10_qids": [
+      "185634",
+      "170",
+      "170",
+      "381991",
+      "381991",
+      "442128",
+      "213464",
+      "179558",
+      "580850",
+      "381991"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Understanding linear projection in \"The Elements of Statistical Learning\"",
+    "rerank_query": "Understanding linear projection in \"The Elements of Statistical Learning\"",
+    "sub_queries": [
+      "Understanding linear projection in \"The Elements of Statistical Learning\""
+    ],
+    "app_context_ids": [
+      "486778",
+      "215309"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2058.5
+  },
+  {
+    "query_id": "std_081",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Explain why keeping all masked tokens masked guarantees independence in BERT\u2019s masked\u2011language\u2011modeling, and how random sampling of the input\u202fX biases the resulting representation, according to the answer.",
+    "search_query": "Explain why keeping all masked tokens masked guarantees independence in BERT\u2019s masked\u2011language\u2011modeling, and how random sampling of the input\u202fX biases the resulting representation, according to the answer.",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "467622",
+      "635701",
+      "460849",
+      "482283",
+      "575036",
+      "634883",
+      "519805",
+      "446571",
+      "517317",
+      "387138"
+    ],
+    "ranked_top10_qids": [
+      "460354",
+      "460354",
+      "460354",
+      "481990",
+      "575002",
+      "634864",
+      "519791",
+      "422890",
+      "517297",
+      "387114"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Explain why keeping all masked tokens masked guarantees independence in BERT\u2019s masked\u2011language\u2011modeling, and how random sampling of the input\u202fX biases the resulting representation, according to the answer.",
+    "rerank_query": "Explain why keeping all masked tokens masked guarantees independence in BERT\u2019s masked\u2011language\u2011modeling, and how random sampling of the input\u202fX biases the resulting representation, according to the answer.",
+    "sub_queries": [
+      "Explain why keeping all masked tokens masked guarantees independence in BERT\u2019s masked\u2011language\u2011modeling, and how random sampling of the input\u202fX biases the resulting representation, according to the answer."
+    ],
+    "app_context_ids": [
+      "467622",
+      "635701",
+      "460849"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3110.4
+  },
+  {
+    "query_id": "std_082",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How can multi-state survival analysis and inhomogeneous Markov models be used to model client state transitions?",
+    "search_query": "How can multi-state survival analysis and inhomogeneous Markov models be used to model client state transitions?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "162740",
+      "220619",
+      "148113",
+      "603035",
+      "547781",
+      "444574",
+      "205244",
+      "580522",
+      "359166",
+      "163096"
+    ],
+    "ranked_top10_qids": [
+      "162529",
+      "220564",
+      "147922",
+      "603003",
+      "547758",
+      "444508",
+      "205220",
+      "580450",
+      "359162",
+      "162917"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How can multi-state survival analysis and inhomogeneous Markov models be used to model client state transitions?",
+    "rerank_query": "How can multi-state survival analysis and inhomogeneous Markov models be used to model client state transitions?",
+    "sub_queries": [
+      "How can multi-state survival analysis and inhomogeneous Markov models be used to model client state transitions?"
+    ],
+    "app_context_ids": [
+      "162740",
+      "220619",
+      "148113"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 4263.9
+  },
+  {
+    "query_id": "std_083",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Where does the answer point the user to find a list of tests for recurrent neural networks and slides on Schmidhuber's presentation?",
+    "search_query": "Where does the answer point the user to find a list of tests for recurrent neural networks and slides on Schmidhuber's presentation?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "203641",
+      "369361",
+      "470601",
+      "19859",
+      "362427",
+      "351608",
+      "158995",
+      "2218",
+      "513812",
+      "612293"
+    ],
+    "ranked_top10_qids": [
+      "154549",
+      "369322",
+      "9148",
+      "19620",
+      "362425",
+      "351605",
+      "153599",
+      "2213",
+      "513740",
+      "612290"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Where does the answer point the user to find a list of tests for recurrent neural networks and slides on Schmidhuber's presentation?",
+    "rerank_query": "Where does the answer point the user to find a list of tests for recurrent neural networks and slides on Schmidhuber's presentation?",
+    "sub_queries": [
+      "Where does the answer point the user to find a list of tests for recurrent neural networks and slides on Schmidhuber's presentation?"
+    ],
+    "app_context_ids": [
+      "203641"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 4582.1
+  },
+  {
+    "query_id": "std_084",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Linear discriminant analysis posterior not giving expected values in R",
+    "search_query": "Linear discriminant analysis posterior not giving expected values in R",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "226034",
+      "478597",
+      "485912",
+      "10919",
+      "376446",
+      "228361",
+      "325935",
+      "20232",
+      "572410",
+      "223122"
+    ],
+    "ranked_top10_qids": [
+      "226032",
+      "478568",
+      "463675",
+      "10918",
+      "376437",
+      "226854",
+      "325301",
+      "20196",
+      "563129",
+      "219453"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Linear discriminant analysis posterior not giving expected values in R",
+    "rerank_query": "Linear discriminant analysis posterior not giving expected values in R",
+    "sub_queries": [
+      "Linear discriminant analysis posterior not giving expected values in R"
+    ],
+    "app_context_ids": [
+      "226034",
+      "478597"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2260.1
+  },
+  {
+    "query_id": "std_085",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Very small p-value after performing ANOVA TEST (small sample size)",
+    "search_query": "Very small p-value after performing ANOVA TEST (small sample size)",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "426851",
+      "426910",
+      "426912",
+      "575530",
+      "109422",
+      "394995",
+      "149062",
+      "571906",
+      "78840",
+      "629931"
+    ],
+    "ranked_top10_qids": [
+      "426848",
+      "426848",
+      "426848",
+      "575518",
+      "83131",
+      "394799",
+      "149036",
+      "571893",
+      "78839",
+      "629924"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Very small p-value after performing ANOVA TEST (small sample size)",
+    "rerank_query": "Very small p-value after performing ANOVA TEST (small sample size)",
+    "sub_queries": [
+      "Very small p-value after performing ANOVA TEST (small sample size)"
+    ],
+    "app_context_ids": [
+      "426851",
+      "426910",
+      "426912"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3665.7
+  },
+  {
+    "query_id": "std_086",
+    "sub_label": null,
+    "category": "standard",
+    "query": "In scikit-learn, should classifiers be reinstated after every fold?",
+    "search_query": "In scikit-learn, should classifiers be reinstated after every fold?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "327682",
+      "198490",
+      "440039",
+      "541267",
+      "553415",
+      "484571",
+      "203742",
+      "457710",
+      "224926",
+      "8833"
+    ],
+    "ranked_top10_qids": [
+      "327676",
+      "65828",
+      "219193",
+      "541216",
+      "553413",
+      "484286",
+      "203740",
+      "51416",
+      "224904",
+      "8817"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "In scikit-learn, should classifiers be reinstated after every fold?",
+    "rerank_query": "In scikit-learn, should classifiers be reinstated after every fold?",
+    "sub_queries": [
+      "In scikit-learn, should classifiers be reinstated after every fold?"
+    ],
+    "app_context_ids": [
+      "327682",
+      "198490",
+      "440039"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 8521.5
+  },
+  {
+    "query_id": "std_087",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What free cloud service product allows users to upload csv/excel files and visualize data without logging in?",
+    "search_query": "free online cloud service upload CSV Excel visualize data without login",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "128875",
+      "60059",
+      "91325",
+      "281039",
+      "23855",
+      "46320",
+      "14508",
+      "31966",
+      "263848",
+      "4357"
+    ],
+    "ranked_top10_qids": [
+      "44204",
+      "44204",
+      "91253",
+      "5238",
+      "23830",
+      "44204",
+      "14497",
+      "31919",
+      "263771",
+      "7"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": true,
+    "rewritten_query": "free online cloud service upload CSV Excel visualize data without login",
+    "rerank_query": "free online cloud service upload CSV Excel visualize data without login",
+    "sub_queries": [
+      "free online cloud service upload CSV Excel visualize data without login"
+    ],
+    "app_context_ids": [
+      "128875"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2282.0
+  },
+  {
+    "query_id": "std_088",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What does googling Two-Way Multidimensional Scaling reveal about whether it is an alternative name for MDS, and what does Three-Way MDS generalize?",
+    "search_query": "What does googling Two-Way Multidimensional Scaling reveal about whether it is an alternative name for MDS, and what does Three-Way MDS generalize?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "36042",
+      "294806",
+      "43285",
+      "14017",
+      "18441",
+      "11651",
+      "32943",
+      "132731",
+      "228329",
+      "148202"
+    ],
+    "ranked_top10_qids": [
+      "36018",
+      "181417",
+      "43279",
+      "14002",
+      "18432",
+      "11650",
+      "32925",
+      "14002",
+      "227146",
+      "148137"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What does googling Two-Way Multidimensional Scaling reveal about whether it is an alternative name for MDS, and what does Three-Way MDS generalize?",
+    "rerank_query": "What does googling Two-Way Multidimensional Scaling reveal about whether it is an alternative name for MDS, and what does Three-Way MDS generalize?",
+    "sub_queries": [
+      "What does googling Two-Way Multidimensional Scaling reveal about whether it is an alternative name for MDS, and what does Three-Way MDS generalize?"
+    ],
+    "app_context_ids": [
+      "36042",
+      "294806",
+      "43285"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3738.6
+  },
+  {
+    "query_id": "std_089",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Impose a condition on neural network",
+    "search_query": "Impose a condition on neural network",
+    "mrr": 0.3333333333333333,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "562299",
+      "562309",
+      "562519",
+      "344399",
+      "277614",
+      "569806",
+      "352037",
+      "370720",
+      "352547",
+      "597715"
+    ],
+    "ranked_top10_qids": [
+      "562294",
+      "562294",
+      "562294",
+      "277606",
+      "277606",
+      "569801",
+      "352036",
+      "94511",
+      "352452",
+      "569801"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Impose a condition on neural network",
+    "rerank_query": "Impose a condition on neural network",
+    "sub_queries": [
+      "Impose a condition on neural network"
+    ],
+    "app_context_ids": [
+      "562299",
+      "562309",
+      "562519"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 4796.2
+  },
+  {
+    "query_id": "std_090",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Sampling 100000 times from normal distribution in R : strange distribution of samples' standard deviation",
+    "search_query": "Sampling 100000 times from normal distribution in R : strange distribution of samples' standard deviation",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "202454",
+      "39131",
+      "486067",
+      "256333",
+      "70881",
+      "55918",
+      "130174",
+      "481548",
+      "89159",
+      "470512"
+    ],
+    "ranked_top10_qids": [
+      "202453",
+      "39126",
+      "486065",
+      "256314",
+      "70855",
+      "55917",
+      "130156",
+      "481529",
+      "89154",
+      "470488"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Sampling 100000 times from normal distribution in R : strange distribution of samples' standard deviation",
+    "rerank_query": "Sampling 100000 times from normal distribution in R : strange distribution of samples' standard deviation",
+    "sub_queries": [
+      "Sampling 100000 times from normal distribution in R : strange distribution of samples' standard deviation"
+    ],
+    "app_context_ids": [
+      "202454",
+      "39131",
+      "486067"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3937.2
+  },
+  {
+    "query_id": "std_091",
+    "sub_label": null,
+    "category": "standard",
+    "query": "What options and external resources (such as Andrew Ng's course or scikit-learn) does the answer mention for implementing L2 logistic regression, SVMs, and Random Forests?",
+    "search_query": "What options and external resources (such as Andrew Ng's course or scikit-learn) does the answer mention for implementing L2 logistic regression, SVMs, and Random Forests?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "149289",
+      "90285",
+      "8833",
+      "6902",
+      "619605",
+      "424386",
+      "324382",
+      "15152",
+      "1566",
+      "200497"
+    ],
+    "ranked_top10_qids": [
+      "149285",
+      "90159",
+      "8817",
+      "1595",
+      "11859",
+      "424374",
+      "324370",
+      "14856",
+      "1485",
+      "199148"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "What options and external resources (such as Andrew Ng's course or scikit-learn) does the answer mention for implementing L2 logistic regression, SVMs, and Random Forests?",
+    "rerank_query": "What options and external resources (such as Andrew Ng's course or scikit-learn) does the answer mention for implementing L2 logistic regression, SVMs, and Random Forests?",
+    "sub_queries": [
+      "What options and external resources (such as Andrew Ng's course or scikit-learn) does the answer mention for implementing L2 logistic regression, SVMs, and Random Forests?"
+    ],
+    "app_context_ids": [
+      "149289"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3428.4
+  },
+  {
+    "query_id": "std_092",
+    "sub_label": null,
+    "category": "standard",
+    "query": "How to model nested fixed-factor with GLMM",
+    "search_query": "How to model nested fixed-factor with GLMM",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "243812",
+      "489696",
+      "115346",
+      "27583",
+      "637604",
+      "582512",
+      "602315",
+      "63190",
+      "61466",
+      "143652"
+    ],
+    "ranked_top10_qids": [
+      "243811",
+      "489680",
+      "113980",
+      "27560",
+      "637591",
+      "582506",
+      "602309",
+      "63189",
+      "13166",
+      "138719"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "How to model nested fixed-factor with GLMM",
+    "rerank_query": "How to model nested fixed-factor with GLMM",
+    "sub_queries": [
+      "How to model nested fixed-factor with GLMM"
+    ],
+    "app_context_ids": [
+      "243812",
+      "489696",
+      "115346"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 2452.2
+  },
+  {
+    "query_id": "std_093",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Probability distribution of two different probabilities",
+    "search_query": "Probability distribution of two different probabilities",
+    "mrr": 0.0,
+    "hit_at": {
+      "3": false,
+      "5": false,
+      "10": false
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "ranked_top10": [
+      "9513",
+      "253390",
+      "78196",
+      "397466",
+      "238295",
+      "470299",
+      "78497",
+      "343044",
+      "160979",
+      "452266"
+    ],
+    "ranked_top10_qids": [
+      "9510",
+      "253215",
+      "9510",
+      "397399",
+      "238276",
+      "470290",
+      "78466",
+      "343029",
+      "4220",
+      "452158"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Probability distribution of two different probabilities",
+    "rerank_query": "Probability distribution of two different probabilities",
+    "sub_queries": [
+      "Probability distribution of two different probabilities",
+      "distribution of a probability estimate in statistics",
+      "joint distribution of two independent probabilities"
+    ],
+    "app_context_ids": [
+      "9513",
+      "253390",
+      "78196"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": false,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 10855.0
+  },
+  {
+    "query_id": "std_094",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Practically speaking, how do people handle ANOVA when the data doesn't quite meet assumptions?",
+    "search_query": "Practically speaking, how do people handle ANOVA when the data doesn't quite meet assumptions?",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "103446",
+      "97105",
+      "97120",
+      "97177",
+      "220064",
+      "525364",
+      "210636",
+      "27723",
+      "41233",
+      "253928"
+    ],
+    "ranked_top10_qids": [
+      "97098",
+      "97098",
+      "97098",
+      "97098",
+      "218126",
+      "525361",
+      "210229",
+      "27721",
+      "41227",
+      "5465"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Practically speaking, how do people handle ANOVA when the data doesn't quite meet assumptions?",
+    "rerank_query": "Practically speaking, how do people handle ANOVA when the data doesn't quite meet assumptions?",
+    "sub_queries": [
+      "Practically speaking, how do people handle ANOVA when the data doesn't quite meet assumptions?"
+    ],
+    "app_context_ids": [
+      "103446",
+      "97105",
+      "97120"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 4736.2
+  },
+  {
+    "query_id": "std_095",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Use of expression \"statistically significantly positive\"",
+    "search_query": "Use of expression \"statistically significantly positive\"",
+    "mrr": 0.5,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "431891",
+      "431908",
+      "493900",
+      "622867",
+      "474035",
+      "474049",
+      "125558",
+      "441957",
+      "336775",
+      "192188"
+    ],
+    "ranked_top10_qids": [
+      "431884",
+      "431884",
+      "493738",
+      "202879",
+      "474031",
+      "474031",
+      "125542",
+      "441951",
+      "336767",
+      "191645"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Use of expression \"statistically significantly positive\"",
+    "rerank_query": "Use of expression \"statistically significantly positive\"",
+    "sub_queries": [
+      "Use of expression \"statistically significantly positive\""
+    ],
+    "app_context_ids": [
+      "431891",
+      "431908",
+      "493900"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 5937.4
+  },
+  {
+    "query_id": "std_096",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Learning classifier system frameworks",
+    "search_query": "Learning classifier system frameworks",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "38398",
+      "105632",
+      "144447",
+      "45918",
+      "25141",
+      "78454",
+      "478028",
+      "558552",
+      "95280",
+      "209546"
+    ],
+    "ranked_top10_qids": [
+      "38383",
+      "105564",
+      "144439",
+      "45851",
+      "25121",
+      "78391",
+      "477857",
+      "552383",
+      "95247",
+      "897"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Learning classifier system frameworks",
+    "rerank_query": "Learning classifier system frameworks",
+    "sub_queries": [
+      "Learning classifier system frameworks"
+    ],
+    "app_context_ids": [
+      "38398",
+      "105632"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 8409.9
+  },
+  {
+    "query_id": "std_097",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Permutation test for mob() tree in partykit",
+    "search_query": "Permutation test for mob() tree in partykit",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "569816",
+      "313571",
+      "212562",
+      "610319",
+      "428854",
+      "171364",
+      "601062",
+      "404515",
+      "639507",
+      "523831"
+    ],
+    "ranked_top10_qids": [
+      "569765",
+      "313412",
+      "212550",
+      "6127",
+      "428849",
+      "171301",
+      "600866",
+      "404472",
+      "639275",
+      "523815"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Permutation test for mob() tree in partykit",
+    "rerank_query": "Permutation test for mob() tree in partykit",
+    "sub_queries": [
+      "Permutation test for mob() tree in partykit"
+    ],
+    "app_context_ids": [
+      "569816",
+      "313571"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3796.9
+  },
+  {
+    "query_id": "std_098",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Image Clustering with K-means - Postprocessing",
+    "search_query": "Image Clustering with K-means - Postprocessing",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "49304",
+      "317498",
+      "580288",
+      "136344",
+      "202462",
+      "272207",
+      "92259",
+      "323658",
+      "188427",
+      "513787"
+    ],
+    "ranked_top10_qids": [
+      "39119",
+      "317493",
+      "580240",
+      "136309",
+      "202461",
+      "272197",
+      "74351",
+      "323608",
+      "188344",
+      "449492"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Image Clustering with K-means - Postprocessing",
+    "rerank_query": "Image Clustering with K-means - Postprocessing",
+    "sub_queries": [
+      "Image Clustering with K-means - Postprocessing"
+    ],
+    "app_context_ids": [
+      "49304",
+      "317498",
+      "580288"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 4021.0
+  },
+  {
+    "query_id": "std_099",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Test repeated (within-subjects) observations of multinomial categorical data?",
+    "search_query": "Test repeated (within-subjects) observations of multinomial categorical data?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "299727",
+      "300021",
+      "300523",
+      "219368",
+      "590520",
+      "88316",
+      "55179",
+      "593",
+      "201714",
+      "14751"
+    ],
+    "ranked_top10_qids": [
+      "299229",
+      "299229",
+      "299229",
+      "219354",
+      "590510",
+      "88158",
+      "46321",
+      "575",
+      "201681",
+      "14739"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Test repeated (within-subjects) observations of multinomial categorical data?",
+    "rerank_query": "Test repeated (within-subjects) observations of multinomial categorical data?",
+    "sub_queries": [
+      "Test repeated (within-subjects) observations of multinomial categorical data?"
+    ],
+    "app_context_ids": [
+      "299727",
+      "300021",
+      "300523"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 6192.1
+  },
+  {
+    "query_id": "std_100",
+    "sub_label": null,
+    "category": "standard",
+    "query": "Why does rescaling items to 0-1 cause issues with psych::polychoric(), and what is an alternative function like POLYCHORDIC_R in EFA.dimensions?",
+    "search_query": "Why does rescaling items to 0-1 cause issues with psych::polychoric(), and what is an alternative function like POLYCHORDIC_R in EFA.dimensions?",
+    "mrr": 1.0,
+    "hit_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "hit_q_at": {
+      "3": true,
+      "5": true,
+      "10": true
+    },
+    "precision_at": {
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "10": 0.1
+    },
+    "ranked_top10": [
+      "618325",
+      "412054",
+      "595230",
+      "32136",
+      "59507",
+      "175264",
+      "156033",
+      "262614",
+      "106001",
+      "548869"
+    ],
+    "ranked_top10_qids": [
+      "618250",
+      "295833",
+      "595182",
+      "31948",
+      "59502",
+      "174908",
+      "155651",
+      "262611",
+      "105903",
+      "548778"
+    ],
+    "rerank_source": "local",
+    "rewrite_used": false,
+    "rewritten_query": "Why does rescaling items to 0-1 cause issues with psych::polychoric(), and what is an alternative function like POLYCHORDIC_R in EFA.dimensions?",
+    "rerank_query": "Why does rescaling items to 0-1 cause issues with psych::polychoric(), and what is an alternative function like POLYCHORDIC_R in EFA.dimensions?",
+    "sub_queries": [
+      "Why does rescaling items to 0-1 cause issues with psych::polychoric(), and what is an alternative function like POLYCHORDIC_R in EFA.dimensions?"
+    ],
+    "app_context_ids": [
+      "618325"
+    ],
+    "app_refused": false,
+    "gold_in_app_context": true,
+    "gold_thread_in_app_context": true,
+    "retrieval_ms": 3013.2
+  }
+]

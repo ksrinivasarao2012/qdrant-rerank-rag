@@ -71,6 +71,7 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 from backend.core.vector_store import VectorDBManager
 from backend.core.reranker import ReRanker
+from backend.core import reranker as reranker_module
 from backend.core.llm_service import build_search_query, decompose_query
 from backend.core import pipeline
 
@@ -278,8 +279,8 @@ def app_pipeline_ranking(db_manager, reranker, llm_service, decompose_fn,
         candidate_k=pool, rank_depth=pool, decompose_fn=decompose_fn,
     )
     ranked, ranked_qids = answer_ids_from_chunks(result.ranked)
-    app_ids, _ = answer_ids_from_chunks(result.chunks)
-    return result, ranked, ranked_qids, app_ids
+    app_ids, app_qids = answer_ids_from_chunks(result.chunks)
+    return result, ranked, ranked_qids, app_ids, app_qids
 
 
 def git_commit() -> str:
@@ -332,6 +333,7 @@ def evaluate():
               + (f" reranker_model={args.reranker_model}" if not args.no_rerank else ""))
     else:
         print(f"Config [APP PIPELINE]: retrieve_context() pool={pool} ks={top_ks} "
+              f"rewrite_mode={pipeline.rewrite_mode()} "
               f"rewrite_timeout={os.environ['REWRITE_TIMEOUT_SECONDS']}s")
     print(f"Golden set: {golden_path.name}")
     print(f"Loaded {len(cases)} cases ({len(evaluable)} evaluable, "
@@ -389,6 +391,7 @@ def evaluate():
             print(f"LLM cache: {cache.path.name} ({len(cache.data)} entries"
                   f"{', refreshing' if args.refresh_cache else ''})")
     rewrite_unchanged = 0
+    rewrite_used_count = 0
     app_refusals = 0
     rerank_sources = defaultdict(int)
 
@@ -427,13 +430,17 @@ def evaluate():
         rewritten_query = None
         extra = {}
         if not args.legacy:
-            result, ranked, ranked_qids, app_ids = app_pipeline_ranking(
+            t0 = time.perf_counter()
+            result, ranked, ranked_qids, app_ids, app_qids = app_pipeline_ranking(
                 db_manager, reranker, app_llm, app_decompose,
                 query_text, case.get("chat_history"), pool)
+            retrieval_ms = (time.perf_counter() - t0) * 1000
             search_query = result.search_query
             rewritten_query = result.rewritten_query
-            if rewritten_query.strip() == query_text.strip():
-                rewrite_unchanged += 1
+            if result.rewrite_used:
+                rewrite_used_count += 1
+                if rewritten_query.strip() == query_text.strip():
+                    rewrite_unchanged += 1
             if not result.chunks:
                 app_refusals += 1
             # Which reranker actually scored this query. Jina silently falls
@@ -444,6 +451,7 @@ def evaluate():
             rerank_sources[rerank_source] += 1
             extra = {
                 "rerank_source": rerank_source,
+                "rewrite_used": result.rewrite_used,
                 "rewritten_query": rewritten_query,
                 "rerank_query": result.rerank_query,
                 "sub_queries": result.sub_queries,
@@ -452,6 +460,13 @@ def evaluate():
                 "app_context_ids": app_ids,
                 "app_refused": not result.chunks,
                 "gold_in_app_context": bool(gold_ids & set(app_ids)),
+                # Thread-level: ANY answer to the gold question reached the
+                # LLM. Reported separately, never mixed into Recall@k.
+                "gold_thread_in_app_context": bool(gold_qids & set(app_qids)),
+                # Rewrite + search + rerank + floor. Includes LLM time only
+                # on cache misses. Eval pins torch to 1 thread, so absolute
+                # values are pessimistic; compare runs, not to production.
+                "retrieval_ms": round(retrieval_ms, 1),
             }
             if cache is not None and len(rows) % 20 == 0:
                 cache.save()   # don't lose paid-for LLM calls if the run dies
@@ -563,9 +578,11 @@ def evaluate():
         meta.update({
             "rerank": True,
             "rewrite": True,
+            "rewrite_mode": pipeline.rewrite_mode(),
+            "rewrite_used": rewrite_used_count,
             "decompose": True,
             "reranker_model": DEFAULT_RERANKER_MODEL,
-            "jina_reranker": bool(os.getenv("JINA_API_KEY")),
+            "reranker_backend": reranker_module.ReRanker.backend(),
             "top_k_to_llm": pipeline.TOP_K,
             "rewrite_timeout_s": float(os.environ["REWRITE_TIMEOUT_SECONDS"]),
             "rewrite_prompt_variant": getattr(base_llm, "rewrite_variant", None),
@@ -573,6 +590,7 @@ def evaluate():
             "rewrite_unchanged": rewrite_unchanged,
             "app_refusals": app_refusals,
             "rerank_sources": dict(rerank_sources),
+            "torch_threads": 1,
             "llm_cache": None if cache is None else {
                 "file": cache.path.name, "hits": cache.hits, "misses": cache.misses},
         })
@@ -605,7 +623,14 @@ def print_summary(rows, top_ks, tag):
         gold_ctx = sum(1 for r in app_rows if r["gold_in_app_context"])
         refused = sum(1 for r in app_rows if r["app_refused"])
         print(f"  gold in the app's LLM context (top 3 after floor): {gold_ctx}/{n} = {gold_ctx/n:.3f}")
+        thread_ctx = sum(1 for r in app_rows if r.get("gold_thread_in_app_context"))
+        print(f"  gold THREAD in the app's LLM context (any answer):  {thread_ctx}/{n} = {thread_ctx/n:.3f}")
         print(f"  app refused (nothing cleared the floor):           {refused}/{n} = {refused/n:.3f}")
+        ms = sorted(r["retrieval_ms"] for r in app_rows if "retrieval_ms" in r)
+        if ms:
+            p = lambda q: ms[min(len(ms) - 1, int(q * len(ms)))]
+            print(f"  retrieval latency: p50={p(0.5):.0f}ms  p95={p(0.95):.0f}ms  "
+                  f"mean={sum(ms)/len(ms):.0f}ms  (eval pins torch to 1 thread)")
         src = defaultdict(int)
         for r in app_rows:
             src[r.get("rerank_source", "unknown")] += 1
