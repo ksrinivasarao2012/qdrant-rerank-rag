@@ -72,6 +72,7 @@ sys.path.insert(0, str(PROJECT_ROOT))
 from backend.core.vector_store import VectorDBManager
 from backend.core.reranker import ReRanker
 from backend.core import reranker as reranker_module
+from backend.core import vector_store as vector_store_module
 from backend.core.llm_service import build_search_query, decompose_query
 from backend.core import pipeline
 
@@ -334,6 +335,7 @@ def evaluate():
     else:
         print(f"Config [APP PIPELINE]: retrieve_context() pool={pool} ks={top_ks} "
               f"rewrite_mode={pipeline.rewrite_mode()} "
+              f"query_instruction={vector_store_module.VectorDBManager.query_instruction_mode()} "
               f"rewrite_timeout={os.environ['REWRITE_TIMEOUT_SECONDS']}s")
     print(f"Golden set: {golden_path.name}")
     print(f"Loaded {len(cases)} cases ({len(evaluable)} evaluable, "
@@ -579,6 +581,7 @@ def evaluate():
             "rerank": True,
             "rewrite": True,
             "rewrite_mode": pipeline.rewrite_mode(),
+            "query_instruction": vector_store_module.VectorDBManager.query_instruction_mode(),
             "rewrite_used": rewrite_used_count,
             "decompose": True,
             "reranker_model": DEFAULT_RERANKER_MODEL,

@@ -100,7 +100,29 @@ Furthermore, `AcceptedAnswerId` in the official StackExchange dump ensures **the
 
 ## Evaluation Benchmark & Results
 
-### Latest: full benchmark with current settings (2026-12-25)
+### Real-user benchmark: duplicate questions (2026-12-25)
+
+The categories below were mostly generated from the gold post itself, so they flatter retrieval. To measure how the app handles **real users' wording**, a second benchmark was built from StackExchange duplicate links ([`build_duplicate_benchmark.py`](backend/scripts/build_duplicate_benchmark.py)): the query is the title of a question that moderators closed as a duplicate, and the gold answers are those of the original question it points to.
+
+* 300 cases sampled (seed 42) from 4,480 clean pairs out of 9,535 duplicate links in the April 2024 dump.
+* Leak control: the duplicate question itself is never in the index (indexed chunks start with their question title), and pairs with near-identical titles (word overlap ≥ 0.5) are dropped. Median title word overlap: 11%.
+* Gold = every indexed answer to the original question (median 3).
+
+| Setting | Recall@3 | Recall@5 | Recall@10 | Gold answer in LLM context |
+|:---|:---:|:---:|:---:|:---:|
+| Current settings, no query instruction | 50/300 (17%) | 68/300 (23%) | 81/300 (27%) | 49/300 (16%) |
+| **+ BGE query instruction** (now default) | 52/300 (17%) | 68/300 (23%) | **92/300 (31%)** | 52/300 (17%) |
+
+**What this shows**
+
+* **Retrieval depends on shared words.** When the user's title shares little vocabulary with the original (word overlap < 0.1), the right thread reaches the top 10 in 10/134 cases; with overlap ≥ 0.2, in 50/89.
+* **The strict score understates usefulness.** Many "misses" retrieve a different thread that answers the same question (e.g. "From log.normal to normal" → *How can I convert a lognormal distribution into a normal distribution?*); only the one linked thread counts as correct. The true "useful answer" rate has not been measured yet.
+* **The query instruction** ("Represent this sentence for searching relevant passages: ", recommended by the [BGE model card](https://huggingface.co/BAAI/bge-base-en-v1.5) for queries only; optional for v1.5) **helps search but not yet the top 3.** It adds 11 hits at Recall@10 (15 gained, 4 lost; sign test p ≈ 0.02) at no extra cost, but the reranker keeps most of them at ranks 4–10, so what reaches the LLM barely changes. The next bottleneck is the reranker.
+* On `standard`, the instruction also helped and lost nothing: Recall@3 90 → 93, Recall@10 95 → 97.
+
+Result files: `evaluation/results/retriever_eval_app_pool20_20261225_171232.json` (without) and `..._180431.json` (with the instruction).
+
+### Full benchmark with current settings (2026-12-25)
 
 Current app settings: conditional query rewrite, candidate pool 20, local cross-encoder reranker. Same 309 queries as the 2026-12-21 run.
 
@@ -420,6 +442,7 @@ the timeout it was supposed to enforce.
 | The LLM rewrite ran on every query and could make precise questions vaguer | Rewrite only for follow-ups and exclusion queries (`REWRITE_MODE=always` restores the old behaviour); covered by tests |
 | 10 candidates were too few: right answers at search positions 11–20 never reached the reranker | Candidate pool raised to 20 |
 | Jina reranking ran whenever `JINA_API_KEY` existed, and silently fell back to the local model when the account ran out of credit, so the reranker in use depended on billing | Local cross-encoder is now the default; Jina only with `RERANKER_BACKEND=jina` |
+| Queries were embedded without the query instruction the [BGE model card](https://huggingface.co/BAAI/bge-base-en-v1.5) recommends for short-query → passage retrieval | Prefix added to the dense query only (passages need none, so no re-index); `QUERY_INSTRUCTION=off` disables it |
 | A single dropped Qdrant connection made search return nothing, so the app refused a question it could answer (seen once in the 2026-12-25 eval) | Each Qdrant query is retried once after 0.5s; covered by tests |
 
 ### Corrections

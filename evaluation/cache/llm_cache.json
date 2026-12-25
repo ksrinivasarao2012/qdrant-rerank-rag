@@ -1861,5 +1861,943 @@
  ],
  "eb866c7ad9a63123edcd4119": [
   "Questionable Beta Regression Results"
+ ],
+ "0f5ece8bba4495f1358dca33": [
+  "How can a regression be significant yet all predictors be non-significant?"
+ ],
+ "01b77935735d0a19e0869b0e": [
+  "Summation representation for multivariate regressions (or other time-saving techniques)"
+ ],
+ "033b459be1b35ec43a586911": [
+  "Can two RM ANOVAs be run including one variable that is the same but this variable only be significant in one of the ANOVAs?"
+ ],
+ "f3d8280385398631dec4d595": [
+  "Tests significative with parametric calculations and non-significative with non-parametric ones!"
+ ],
+ "9bf27f6eec64de5db3501010": [
+  "Conditional Expectation for Probability Distribution"
+ ],
+ "d6d245d152438e6834b4a6a4": "logistic regression model with only interaction term no main effects",
+ "1a15b18bd8b86a1eb3b9d282": [
+  "logistic regression model with only interaction term no main effects"
+ ],
+ "004dac52bc9b526bccd87cee": [
+  "Correlation between first and third variable, given correlations with second"
+ ],
+ "9dd5a90a81d889e231a47350": [
+  "Is there any way to know if my clusters are meaningful or meaningless?"
+ ],
+ "9842194658384cfe1954a735": [
+  "Help with pretest-postest data analysis"
+ ],
+ "2af1a844a82dc7ca89da8227": [
+  "How to preserve points near zero when taking logs?"
+ ],
+ "9479e768bd5801c3ff03f244": [
+  "How to code values for males when they're only meaningful for females?"
+ ],
+ "f809132ca9b0c1cd335c1c4a": [
+  "PCA- does KMO need to be over 0.5?"
+ ],
+ "0cbfac5cfcee8a8694aaad7b": [
+  "How does PCA improve the accuracy of a predictive model?"
+ ],
+ "f13ed2a67c1fa17fc0fbcb89": [
+  "Why `Density plot` peak value is higher than 1?"
+ ],
+ "a770a417fd0e07b0fd97b0bf": [
+  "Creating a Quality Index"
+ ],
+ "8e82f74fb24b1d86331f3580": [
+  "Should I bin my continuous input variables for neural networks?"
+ ],
+ "af6451699f2775062adb12f9": [
+  "improving fitting results of neural network"
+ ],
+ "d5f2e82b73509a70e6962c36": [
+  "Lack of correlation between similar variables"
+ ],
+ "a242f6f9e5456407af45ec2c": [
+  "strange density plot of p-value"
+ ],
+ "f2a61590622facf9aecb3926": [
+  "How to interpret the lasso selection plot"
+ ],
+ "1a88d963f18943dbbe35f861": [
+  "A simple optimization problem"
+ ],
+ "c8290d064f18225de15962bb": [
+  "exact percentage change for the estimated COOP effect"
+ ],
+ "dd4944f421209c9a188df9be": [
+  "Probability Given Datapoint Does Not Appear in a Bootstrap Sample?"
+ ],
+ "41d28556c5d9b903a3be8ea7": [
+  "How to test correlations between ordinal outcomes and various kinds of variables?"
+ ],
+ "408f791cdc23bf7e0370fbee": [
+  "Why does the type I error not depend on sample size?"
+ ],
+ "91e2e5efa4ec70b50c165b8d": [
+  "creating multiple categorical variable with specified degree of association (correlation) matrix"
+ ],
+ "dbc35f14f8c12aaed5f16a17": [
+  "ROC vs. Accuracy",
+  "ROC curve interpretation",
+  "Accuracy metric definition"
+ ],
+ "e156c48791a5b0439dcafbdf": [
+  "How to apply Shapiro test in R?"
+ ],
+ "f48baba7ce6221a69db2d33b": [
+  "$R^2$ equals square of correlation between observed and fitted responses"
+ ],
+ "4a66eb14a85fc65a6bddc4ad": [
+  "Standardizing data in Principal Component Analysis?"
+ ],
+ "23bd473e7686f67cfa149907": [
+  "Testing if the mean of one data set is bigger than the mean of the other data set"
+ ],
+ "8cf781e9de5fa71ed844065c": [
+  "OLS with categorical variables"
+ ],
+ "70a54e2f21b5a503ad3f9a28": [
+  "Is mean centering required in regression? if so, what does it do?"
+ ],
+ "db71e7d6fe5de9052adce705": [
+  "Categorical Variables - Factor Reduction - Can I use the dependent variable?"
+ ],
+ "30fc49325fbb374b17d0a36d": [
+  "comparing means for two groups with some overlap"
+ ],
+ "8ac670ddfa634c34868af9c8": [
+  "Is x(t) = ax(t-1) + e stationary or not?"
+ ],
+ "4b878fe666f2e8989d7a68d4": [
+  "How many times do I have to roll a die to get six six times in a row?"
+ ],
+ "56b809810fea8759bbe9c674": [
+  "Proof that a density proportional to Gaussian is Gaussian"
+ ],
+ "37a76d6efc35e5c36aa765ec": [
+  "Required number for logistic regression"
+ ],
+ "c7c4c69e6ac3cb611635ba6a": [
+  "Can a null be inconclusive?"
+ ],
+ "788837c8de433026e9b92025": [
+  "How do I read this linear model output from R?"
+ ],
+ "2fc3f3f21131a0a003768086": [
+  "Unbalanced groups and classification errors"
+ ],
+ "b182ad63c1a06e83da2aeb04": [
+  "Linear regression coefficients from covariance matrix"
+ ],
+ "824da43c855822683abf41fb": [
+  "In PCA, can the values in the principle component vectors which are close to zero be removed to see the important features?"
+ ],
+ "ddf5d7ad9b216f352233f2d6": [
+  "Within-group sum of squares of cluster"
+ ],
+ "fb7a12228449ea017537bb42": [
+  "Why the principal components correspond to the eigenvalues?"
+ ],
+ "b48d9fe89dad04a02051c141": [
+  "What does Density mean on Y-axis in qplot()?"
+ ],
+ "62f2d39d57931dd0bc1d34c7": [
+  "What is the best way to test normality for a very large sample size 15000?"
+ ],
+ "2b74824d8794474af97b71ea": [
+  "Given two correlations in a 3 by 3 correlation matrix, what are allowed values for the third correlation?"
+ ],
+ "d4adc08039e8f198d87e1eb8": [
+  "Diagnostic accuracy test done using mada package. How can I compare the AUC of SROC curves?",
+  "mada diagnostic accuracy test R package",
+  "compare AUC of SROC curves statistical methods"
+ ],
+ "472f3ade93dd79c41a05f816": [
+  "What is the general procedure or general rules for grouping factor levels?"
+ ],
+ "eb5abb93fcb922b3ba9d5192": [
+  "How to interpret logistic regression output?"
+ ],
+ "70682699f03af4bdcc4d1336": [
+  "How can my regression coefficients be so far from the underlying model?"
+ ],
+ "0c7e437b453aa515a57abf2b": [
+  "Why does the sum of residuals in regression through the origin need not be 0?"
+ ],
+ "8a6daf44de98b9543b2faf39": [
+  "What is the name for this iterative regression method?"
+ ],
+ "c5c980d47e01a8bb50682168": [
+  "crossvalidation for forecasting sales"
+ ],
+ "3b9549185b52e2127facd1cb": [
+  "Parametric vs nonparametric methods",
+  "Parametric statistical methods and assumptions",
+  "Nonparametric statistical methods and applications"
+ ],
+ "1927834a8c4e62d041b5092d": [
+  "Transformation methods : cumulative distribution function"
+ ],
+ "6fe950b8d253cafab2f3c8dc": [
+  "A strange ROC curve"
+ ],
+ "22d46740fcf4c7c6846bb831": [
+  "Distribution of samples from a uniform distribution"
+ ],
+ "ced4e498e84ec9040c9a3e04": [
+  "logistic regression - complete/quasi-separation"
+ ],
+ "67b7919deef5b9ce346f641b": [
+  "Comparing two groups with different size on multiple continuous variables",
+  "multivariate analysis of variance unequal sample sizes",
+  "t-test unequal sample sizes multiple continuous variables"
+ ],
+ "cee0499f07fdd438030d2479": [
+  "direction of association (beta value) using lm in R"
+ ],
+ "af06ca9eacf050f359814246": [
+  "Usage of AIC for comparing models"
+ ],
+ "2b0d41f041eaf891ba4ce127": [
+  "Cointegration test with I(1) and I(0) variables"
+ ],
+ "e10e1b61c5d69ec9537a533e": [
+  "Interpreting t-test results : Need a sanity check regarding t-statistic sign"
+ ],
+ "35d4182aceaa7f62730cd5c5": [
+  "How to deal with implausible answers to filter questions?"
+ ],
+ "8abbaa938191b0bc861b34b4": [
+  "How to fit a distribution of censored data?"
+ ],
+ "89c824b1a4f39a19be0afa01": [
+  "How to analyse paired data lacking pairing information?"
+ ],
+ "5a6a24170f2c5d43642d9db7": [
+  "Paired t-test for repeated measurements, but with 2 missing samples."
+ ],
+ "73f2f0c1b0bced7150770e1a": [
+  "Principal Component Analysis handled multicolinearity in data"
+ ],
+ "bfaaabf62c6b57f3b440dd1a": [
+  "Mahalanobis distance: What if S is not invertible?"
+ ],
+ "0f6d880894abee286d3b6f0c": [
+  "how do you calculate CI in R and explain the method?"
+ ],
+ "7919dff94c2bb79fef4f3375": [
+  "How to reduce variables in logistic regression?"
+ ],
+ "766906f19af563ddfb14bde8": [
+  "How to Deal with Large Number of Dummy Variables in Machine Learning?"
+ ],
+ "8384f2e4e9e77e9835b0b8f0": [
+  "In boosting, if the base learner is a linear model, does the final model is just a simple linear model?"
+ ],
+ "14d6b2bc6a05969c5356928c": [
+  "Conditional probability for Gaussian"
+ ],
+ "72d7fe0cf561fb6a44ee90c7": [
+  "High Level Elementary Statistics Textbook"
+ ],
+ "d1fea0ce5de1e1ab0c3f4327": [
+  "How to interpret ggbiplot() visualization of PCA in R?"
+ ],
+ "354eab1f8a09d84d2126f38b": [
+  "Are canonical link functions and link functions the same thing?"
+ ],
+ "b427950f9e26562255ae529a": [
+  "Data set with high imbalance and extremely low frequency of the minority class"
+ ],
+ "70ca1179ccb74ab7f2e7d74a": [
+  "What is the justification for a Chi Squared test to assume Chi Squared distribution?"
+ ],
+ "201ec7761eb47dbec43d2b9a": [
+  "K-means clustering: is data set standardization strongly advised?"
+ ],
+ "21112286a1b6b7c1c0833652": [
+  "Is the LogSumExp trick really necessary for Naive Bayes?"
+ ],
+ "396b7e056300d1c6e590aaa0": [
+  "What to do with a very big sample size? (effect size)"
+ ],
+ "cc322fe4f84b609d4c5bc0e5": [
+  "Cross validation step by step description"
+ ],
+ "4e19c8fc4e5e6bb61080b69b": [
+  "textbook example of KL Divergence"
+ ],
+ "106482f4c588dcb14074921a": [
+  "Approximate likelihood of covariance matrix by bootstrapping?"
+ ],
+ "4ef7553acdbfefad9e650b40": [
+  "How to approximate standard deviation with summarized stats"
+ ],
+ "592739ff5947367369777d17": [
+  "Training a neural network (R)"
+ ],
+ "57b6fa614199ab99f57407fb": [
+  "SVM: intuition behind maximizing the margin"
+ ],
+ "1b3762e837cb9ad4ba7678f3": [
+  "why is the variance of t-distribution with 1 and 2 degrees of freedom undefined while these distributions can be drawn?"
+ ],
+ "b681f32d41e996cae05083a3": [
+  "Calculate posterior from normal prior and some observations"
+ ],
+ "8102351151234a26d94c3e7a": [
+  "interpreting coefficients with binary dependent and independent variables"
+ ],
+ "f8cb98e535d3a0d4f2011409": [
+  "How do I know what side is skewed?"
+ ],
+ "44a3480fdc8d47f83624e4f7": [
+  "Deep Learning Book - deriving sigmoid units for Bernoulli output"
+ ],
+ "6e156bd2c16d729b44157567": [
+  "Adding more features improves the variance explained by PCA but the prediction model performs worse"
+ ],
+ "1b0ebfdd3771a4048e9614fd": [
+  "Confidence interval deeper explanation?"
+ ],
+ "be1386cea44bc5eeef358140": [
+  "Multiple Regression - Significant model but one variable does not significantly predict the behaviour."
+ ],
+ "6c31c75b059f809ec3a29eef": [
+  "Why should boostrap sample size equal the original sample size?"
+ ],
+ "c81f6e27b3335443284e8207": [
+  "VC dimension upper bound for Random Forest"
+ ],
+ "8d3beb72c0dfbfe47d31b8fe": [
+  "Generating correlated uniform random variable with R"
+ ],
+ "d764b47ea9af691347aa92e5": [
+  "Variable changes from not significant to significant, don't know why, please help"
+ ],
+ "60bcd4594795f4cdcb3db801": [
+  "Histograms for severely skewed data"
+ ],
+ "29b26d3cffdeff1025849d95": [
+  "What's the difference between multivariate regression and univariate regression?",
+  "multivariate regression vs univariate regression differences",
+  "univariate regression definition and applications vs multivariate regression definition and applications"
+ ],
+ "3449c4657dec8b72cfc7ee76": "t-test two discrete values alternative methods nonparametric tests Mann-Whitney U Wilcoxon rank-sum Fisher's exact test chi-square test for independence two-sample proportion test",
+ "36309125edaafd1325c3b439": [
+  "t-test two discrete values alternative methods nonparametric tests Mann-Whitney U Wilcoxon rank-sum Fisher's exact test chi-square test for independence two-sample proportion test"
+ ],
+ "cec91857f35025619aa1e471": [
+  "How to take population size into account when running a Poisson regression?"
+ ],
+ "7bbdd9efbaea86beb87f332d": [
+  "How to prove biased estimator with SVD of X"
+ ],
+ "462bc45018fd738c5960b654": [
+  "Why score test, Wald test, Likelihood Ratio Test etc?"
+ ],
+ "ae847d63c1d5023a12d4f539": [
+  "How do PCA/SVD Decorrelate the variables"
+ ],
+ "327e8f180a2c17a1ca1d7e69": [
+  "Derivation of odds ratios from logit equation parameters?"
+ ],
+ "5c147a16e272a2d444aa1858": [
+  "When can likelihood be interpreted as probability function?"
+ ],
+ "b688cbffda718b2c80373be9": [
+  "How to infer \"groupings\" of data points separated alone one dimension?"
+ ],
+ "51fb43fbb486de2d7162fd37": [
+  "Can the variance of a continuous random variable with known distribution be impossible to find?"
+ ],
+ "e1d14b77f83aeff4c363049a": [
+  "How does a decision tree split on a categorical variable?"
+ ],
+ "e97aa868d2d3d94c43bc7d54": [
+  "How to transform a dataset so that it has a given mean and standard deviation?"
+ ],
+ "f43d9441c70bc964239147fa": [
+  "How to read multiple linear regression coefficients for dummy variables in Python?"
+ ],
+ "c60a7542ddee3b1ba00067ed": [
+  "How to use a one-to-one mapping to transform the support of K-dimensional Dirichlet distribution to K-1 dimensional Euclidean space?"
+ ],
+ "520e0ad530776d550e124ea3": [
+  "purpose of using quasi likelihood"
+ ],
+ "2d5ae531ad01750cede73620": [
+  "Does ordering matter for logistic regression features (Titanic problem on Kaggle)?"
+ ],
+ "94bbd5b0b371dc53084d3766": [
+  "Can you generalize a function?"
+ ],
+ "3e5d685d02f6370040802705": [
+  "How to check significant change in the actual population, not sample"
+ ],
+ "07d92fb38a0e86d0992d78de": [
+  "Derive t-distribution PDF kernel from its definition"
+ ],
+ "8f9a131a4e15321a532e5623": [
+  "Finding residual and error term of a regression model"
+ ],
+ "49b32547999a449154ef8658": [
+  "Sampling from conditional distribution using copula"
+ ],
+ "efaf7dca8d80f03e7127381b": [
+  "Origin of \"machine\" in SVM, GBM etc"
+ ],
+ "6911c8f1c1cddb5c34881c7e": [
+  "log transformation vs square root transformation, Can I do both?",
+  "log transformation for data normalization",
+  "square root transformation for variance stabilization",
+  "combining log and square root transformations in data preprocessing"
+ ],
+ "5247f886c755aba379dc5c6d": [
+  "Time series: Getting from monthly to semi-annually data by summing - how to determine the forecast interval?"
+ ],
+ "b96ed7a3fc752b90fae16d49": "alternative linear unbiased estimators to ordinary least squares",
+ "8cb33a4e086f82da76d1cebe": [
+  "alternative linear unbiased estimators to ordinary least squares"
+ ],
+ "941704a40f1762e21f9f3dfa": [
+  "Linear Mixed-Effects Models (lmer function in R) - Statistical significance?"
+ ],
+ "7192bb0a87f2486a064d2c46": [
+  "P-value for t test in GLM"
+ ],
+ "986cb0a14162dc9479fbd8af": [
+  "Logistic regression normality and homoscedasticity"
+ ],
+ "4b04bef8208580cb7c1062c9": [
+  "Strong pattern on residual plot (simple linear regression in R)"
+ ],
+ "a2f9d41e879b807047739852": [
+  "Where do the values for t tables come from?"
+ ],
+ "4bd022c811c2fde71f8259a1": [
+  "automatic determination of the correct number of required clusters in text mining using R"
+ ],
+ "717ca99b5fc90ad2afba567e": [
+  "Estimate parameters from truncated normal sample"
+ ],
+ "b495eb9165b706f106f07dc1": [
+  "is this a correct way of using cross validation"
+ ],
+ "188530d2e4b3db042ef0432a": [
+  "The Sums of squares in 3 way Anova in R output has changed as the order of the variables in the modes changes"
+ ],
+ "98c5d87ebc5a3e06cb1d5e6f": [
+  "When should one use the Welch's T-test?"
+ ],
+ "590fcbf1f22f903a48e9d33b": [
+  "Cannot understand this residuals plot in r"
+ ],
+ "4cba06e29cfa679895d2caaa": [
+  "Best Graph for Comparing Data with a Nominal DV and Nominal IV?"
+ ],
+ "4eae6d91d7b30bb410d9515e": [
+  "Calculating the maximum likelihood estimate for a binomial parameter"
+ ],
+ "eac11638dd1c4f427951d7d6": [
+  "Have doubt in Summary function R?"
+ ],
+ "bf07479bd24245b22e2f44ff": [
+  "How to apply standardization when using the model to predict (not testing phase)?"
+ ],
+ "d3d8a0b3c5101cace0b6ffc8": [
+  "Coefficient of variation for nonparametric data"
+ ],
+ "6d95524e726093997d4da485": [
+  "Keras accuracy not affected by any change in model"
+ ],
+ "b5e7818ce09f74bb8460c348": [
+  "What is the purpose of dimension reduction in classification?"
+ ],
+ "2730b050372e8c2049a18971": [
+  "Test of equality of means if the data is from poisson distribution"
+ ],
+ "aee6159a07579241c4d34379": [
+  "Is a T-test appropriate for comparing two monthly data sets of mean values where one set is a subset of the other?"
+ ],
+ "5bc2e91060a38c2c93069abd": [
+  "How do you cross-validate moving time predictions?"
+ ],
+ "6e97d33e326de35c4e1a5461": [
+  "When and when not to use activation function between input layer and hidden layer?"
+ ],
+ "23bd9db893643af4a6c12a59": [
+  "Obtaining Standard Errors in Optim() in R"
+ ],
+ "feaf2b7456e2f1fbcb01b111": [
+  "Proof of NOT initialization of weights to zero"
+ ],
+ "41777096596542e703c294c9": [
+  "Question about Validation Set for hyperparameter tuning"
+ ],
+ "3ffe246a9831f6f44c905bda": "biological basis for excluding values beyond three standard deviations from the mean",
+ "3d1ad759e9e5a6f4472b56f9": [
+  "biological basis for excluding values beyond three standard deviations from the mean"
+ ],
+ "8a14d711379be5d81d5357f3": [
+  "Conflicting \"facts\" about the likelihood employed in Bayes theorem"
+ ],
+ "7834d96c5d07f39e08036652": [
+  "How do I determine the likelihood of a single measurement coming from a known distribution?"
+ ],
+ "202a3a52fc2be1ad53d940de": [
+  "non-parametric tests for repeated observations"
+ ],
+ "59d2d6d813051d4cf473a4f1": [
+  "Is the critical t-statistic value always 1.96 for the standard normal distribution?"
+ ],
+ "1235f1e9d2670a7c456a4b7b": [
+  "Adjust thresholds in multi-class classification"
+ ],
+ "17e8c98309b5fd5e99c27625": [
+  "What is the maximum likelihood for this distribution(received signal)?"
+ ],
+ "f9afdc5072d5fbd6b4564709": [
+  "Why is L2 regression good for handling multicollinearity?"
+ ],
+ "4f79380d04be13d2eea4121f": [
+  "change a categorical variable to a numeric variable in Stata"
+ ],
+ "e3aea33b3b802cb805fd03c8": [
+  "How to test if regression coefficient = 1"
+ ],
+ "edd08887a7f8a0237054de37": [
+  "At what scale to plot variables in different units?",
+  "plot variables on a common scale for visualization",
+  "scale variables with different units for comparative plotting"
+ ],
+ "0e7560abf5bbcec8a3679757": [
+  "If a study indicates no correlation between two variables, does it also indicate a lack of casual relationship?"
+ ],
+ "9465887764e4c0dbf8cd41ed": [
+  "Multiclass Segmentation Using U-Net: My training loss is not decreasing after certain epoch (accuracy not increasing)"
+ ],
+ "0f22542f8fc149218a5e7a8e": [
+  "Need help understanding what a natural log transformation is actually doing and why specific transformations are required for linear regression"
+ ],
+ "b588b7fa075b3a9460f2db09": [
+  "Warnings during propensity-score matching: 1: glm.fit: algorithm did not converge 2: glm.fit: fitted probabilities numerically 0 or 1 occurred"
+ ],
+ "d2b3e48ae6cfbb79b8a5cbc8": [
+  "Predict a vector of values with constraints?"
+ ],
+ "31b78cf9d860760d54ed463c": [
+  "R, RandomForest, the meaning of nodesize parameter"
+ ],
+ "6cf764dd4dcfbff56b2f970b": [
+  "How to generate and correlate more than two random variables which are from different non-parametric distributions given then correlation matrix?",
+  "generate correlated non‑parametric random variables given a target correlation matrix",
+  "correlate multiple random variables from different non‑parametric distributions with a specified correlation structure"
+ ],
+ "85b963482fee2a3dd7a8a375": [
+  "What would Xt and delta Xt equation look like?"
+ ],
+ "17de5973d27ffa25fc9b984a": [
+  "Beginner : Interpreting Regression Model Summary"
+ ],
+ "4d31796c0456aa33014c55c6": [
+  "Should we penalize dummy variables?"
+ ],
+ "2ce899dc91e2644b3c6cc360": [
+  "is cost function of logistic regression convex or not?"
+ ],
+ "4f148277a4dba0837479c396": [
+  "The correlation coefficient captures only strength linear dependence, due to the normalised covariance, what does that mean?"
+ ],
+ "a234a2a2de7495a49e142045": [
+  "Ridge regression is similar to Linear regression"
+ ],
+ "9e24b63699c1f2feb42c7c09": [
+  "ARIMA: no trend, no seasonality, so what is there to forcast?"
+ ],
+ "1ddf81237e1ef3ec81729b1d": [
+  "How do we combine probability distributions component-wise to make a more accurate probability distribution?"
+ ],
+ "58640a38555d4a9101a10991": [
+  "How does Polynomial Regression work?"
+ ],
+ "818e54987a333e867ab99a5e": [
+  "Calculating Confidence Intervals when proportion is skewed"
+ ],
+ "a344f09ffe68adb66fc91848": [
+  "GLM Logistic regression in R: one category is significant, but others are not. Should I drop the variable?"
+ ],
+ "fda1076c50c95e4d78368e1a": [
+  "Non-parameteric test on 2*2 contingency table"
+ ],
+ "240ec1897d957cb061784330": [
+  "interpreting a violin plot"
+ ],
+ "e272f9216f529be2b6ea8a18": [
+  "Is it possible to refit after cross-validation and continue to train the model for better accuracy?"
+ ],
+ "0ee7d2a1266e606ea9e8a780": [
+  "Accept-reject algorithm , why is c>1?"
+ ],
+ "fd2a240f6ec6ee8b8f6d396e": [
+  "What does it indicate if a multiple regression model is significant but none of the individual predictors are significant?"
+ ],
+ "0bd28e9168124286fb31cf62": [
+  "About binary logistic regression"
+ ],
+ "df557f9fd1fe9c1690cfc6a0": "How to optimize performance of cluster model without ground truth",
+ "0879423f4e3b8e28004f99f5": [
+  "How to optimize performance of cluster model without ground truth"
+ ],
+ "ef5ec0d246f5e35e503e317e": [
+  "Why rare events carry much information?"
+ ],
+ "3f10c5a28e04dd10d4e957ee": [
+  "From log.normal to normal"
+ ],
+ "9ddfa963a018085f008c6903": [
+  "Tensorflow - keras: bad performance for simple curve fitting task"
+ ],
+ "b6147be3fc1a54fae2aa6d87": [
+  "What will be the value of AR and MA order?"
+ ],
+ "5a28a7c35b6b094e8dd9e5f6": [
+  "SVM vs Logistic Regression",
+  "Support Vector Machine (SVM) classification algorithm",
+  "Logistic Regression for binary classification and probability estimation"
+ ],
+ "1c9a3f72f5cf206c841df11b": [
+  "Are Conv nets suitable for Regression?"
+ ],
+ "038be58e96345771b5e71cec": [
+  "Why using Bayes theorem with gaussian distributions precision of posterior cannot decrease?"
+ ],
+ "d7c6f7231f737b0cf823662a": [
+  "Equivalence between Mahalanobis distance and PCA (mathematical proof)"
+ ],
+ "21e5fb78e6d9442f6ecb3ca4": [
+  "Determining the distribution of fitted values and residuals"
+ ],
+ "94ccdff9dd4ac26da55e3db6": [
+  "Probability density of conditional multivariate distribution"
+ ],
+ "1d3048b06fa822bbfb110792": [
+  "Past error terms in MA process"
+ ],
+ "3226fbaddf6a1e6ba7edffc3": [
+  "Two definitions of logistic loss function?"
+ ],
+ "16237e7aa5bd8a6e35826d57": [
+  "Why does Logistic Regression output show Z-test whereas Linear regression show T-test in the ouput?"
+ ],
+ "eb64afcae87f235af3059ede": [
+  "Normally its easy to solving mean and covariance of Bernoulli Distribution but how we do when its Bernoulli Distribution vector in below Questions?"
+ ],
+ "b5d7b6efef53ddfe5a69d81c": [
+  "What cross-validation to use on this data set, when selecting best model"
+ ],
+ "05a2adce3cea8d75337aec45": [
+  "If V=X+Y how to prove that there is no independent random variables X,Y make V a uniform distribution"
+ ],
+ "bb88e4c367e8bb57d94c7d79": [
+  "How to get multiple solutions for a given input using neural network?"
+ ],
+ "6fb648dda513b15a9780af7b": [
+  "which one to choose in supervised learning?"
+ ],
+ "b628443709cdb2693bdd69e0": [
+  "cosine of angle between random variables is equal to the correlation coefficient?"
+ ],
+ "6cf3a4f05cd3569941bd746e": [
+  "When to admit that your target cannot be predicted?"
+ ],
+ "506d939ee55e07cd7fddde0f": [
+  "General Questions on Measure Theory"
+ ],
+ "25e05defa5b4875a42bf4f3e": [
+  "How do we determine if the true population distribution has a finite mean and/or variance?"
+ ],
+ "7d614c99905c4dd120c47c29": [
+  "Autocorrelation in residuals, what to do next?"
+ ],
+ "5b7eda831413b8f9e06cf2e7": [
+  "Coefficient of $Y$ on $X$ and Coefficient of $X$ on $Y$"
+ ],
+ "cd7d6ce28bd4108ffdd2ff95": [
+  "What does it mean to transform a random variable into a different distribution?",
+  "transforming a random variable into a different distribution",
+  "changing the distribution of a random variable through transformation"
+ ],
+ "476c51e7affb05b02b579d33": [
+  "Is variable contribution to the top principal components a valid method to asses variable importance in a k-means clustering?"
+ ],
+ "e71e8b862fc720b1a685453f": [
+  "Should PCA be fit on test set or only on training set"
+ ],
+ "b124f89d259f829e0607f277": [
+  "Correlation between categorical data"
+ ],
+ "748d57b301d1b0dffc3e990d": [
+  "Best Statistical Test for Median Comparison"
+ ],
+ "809338c26dab922c96211f74": [
+  "Excel NORM.DIST() calculation for a specific value of x (CUMULATIVE = FALSE)?"
+ ],
+ "6c73e560f79c9cbbc5b64cdf": [
+  "Justification of the log transformation of independent variables"
+ ],
+ "a93f1860e121df4f2e1d67b9": [
+  "unbiased estimator Bernoulli variance"
+ ],
+ "f3939dfe73be3dc80c0291bb": [
+  "testing the accuracy of a probability logistic regression"
+ ],
+ "7d0e19ac968cfb67ab637451": [
+  "Jointly complete and sufficient statistics for multivariate normal distribution"
+ ],
+ "f401325903a1f6dc7bc56f67": [
+  "Why should you use propensity score matching?"
+ ],
+ "d9b5898dbd1e1bc15795803e": [
+  "Why we cannot computing the integral of P(x) in Bayesian Inference analytically?"
+ ],
+ "e5745cd75d85ec69f6faaa88": [
+  "Can you use Cox Regression to model non-linear relationships?"
+ ],
+ "5ff29a8b31747271796c4e3d": [
+  "How to explain an important feature of Decision Tree?"
+ ],
+ "bdb871d6eba6bcbcc3b750ad": [
+  "Number of units in fully connected layers"
+ ],
+ "83078b7dd9ccf9114cb62dc7": "variance of OLS slope random design linear regression unconditional variance of least‑squares estimator sampling distribution of slope coefficient without assuming fixed X variables",
+ "71b2b944ab1d3222a97e2138": [
+  "variance of OLS slope random design linear regression unconditional variance of least‑squares estimator sampling distribution of slope coefficient without assuming fixed X variables"
+ ],
+ "f38f810573b808e331565786": [
+  "How is the likelihood different from the posterior?",
+  "definition of likelihood in statistics",
+  "definition of posterior distribution in Bayesian inference"
+ ],
+ "ac70836e5327cdbc5b70374b": [
+  "Why is it bad idea to initialize all weight to same value?"
+ ],
+ "e53e48d735fed0e0637424cd": [
+  "How to do low scale time series prediction?"
+ ],
+ "c0299fb14c15fe6eecc19042": [
+  "What are E(max(X1, X2)) and Var(max(X1, X2)) when the Xs are normal random variables?"
+ ],
+ "0c4c81a54ea41ddd535a1ebd": [
+  "KNN Distance measures"
+ ],
+ "3e8e1a660c8058c27c5f4083": [
+  "Transform regression model with all logged terms to 'unlogged' form"
+ ],
+ "4acffb897793e133c6ca2699": [
+  "Kurtosis and Skewness for 2 or more samples' combination"
+ ],
+ "c6c7c01104b3007858b2c072": [
+  "K means clustering with survey data"
+ ],
+ "0069ea85bab0d3ee8b9b1e72": [
+  "Calculate $ E(Y) $ when $ Y = max(X, 2\\theta - X ) $"
+ ],
+ "c858a1d26cc0a7404753360c": [
+  "What does this mean - \"Normal error distribution has a support covering the entire line\"?"
+ ],
+ "df075a7b15221d25c2bc80bf": [
+  "How does GLM in R behave when given highly correlated predictors"
+ ],
+ "16fa9f0e247ae29b46e89d3a": [
+  "variance of a categorical variable"
+ ],
+ "f6adb1623c9ff4292e281e79": [
+  "recommended ways of splitting train/validation/test in time series in neural networks"
+ ],
+ "f98823876f1707503440cc24": [
+  "Interpreting coefficient of variation results"
+ ],
+ "9978c45f266bf7dbf32a575d": [
+  "If LN(X1) is N(0,1) but LN(X2) follows N(0,4), their Pearson correlation is -0.09<p<0.66, not -1<p<1. What's the math behind the result? Sources?"
+ ],
+ "1a368e9421754da9d4b198d9": [
+  "How to sample from non-gaussian dataset"
+ ],
+ "9b4fe07dd795c15e9c38909f": [
+  "Use Monte Carlo to produce new 'p' correlated data from existing data"
+ ],
+ "9d6a4a004d9c1983eb9b5f2e": [
+  "What is the meaning of these subscripts in iid random variables?"
+ ],
+ "8f1a4da371cf59aaf7ed44b3": [
+  "How can orthogonal factors explain more than 100% of the variance?"
+ ],
+ "74b4d014a3e59c8972756e37": [
+  "Build an index to determine a ranking"
+ ],
+ "dc02599957fd47c6fe0da715": [
+  "Why use n-1 in the sample variance when random tests show little differences between a \"n-1 standard deviation\" and a \"n standard deviation\"?"
+ ],
+ "bc04bf4ba54325788001984d": [
+  "Well-defined OLS estimator"
+ ],
+ "bd994b14f097155a97a4c89f": [
+  "Interpretation of coefficients when multiplied OLS"
+ ],
+ "ce1a68452e0ba3dc0f9561b8": [
+  "What does e+ mean in linear mixed model output?"
+ ],
+ "09c10ce2c3c3a9023fae5325": [
+  "What if learning rate is too small or large in machine learning problems?"
+ ],
+ "3093b0475068e06729effae5": [
+  "Regularization and Shrinkage : Theoretical Advantages vs. Empirical Advantages",
+  "Regularization and shrinkage methods in statistical learning",
+  "Theoretical advantages of regularization and shrinkage techniques",
+  "Empirical advantages and performance gains of regularization and shrinkage"
+ ],
+ "8e1852783429ca981e0215d4": [
+  "History of Regularization and Shrinkage"
+ ],
+ "9bdb42c83c2fd04f4eb7eaf3": [
+  "Gaussian Process Classification"
+ ],
+ "149f37e3314841d33f872911": [
+  "Finding the eigenvalues of covariance matrix"
+ ],
+ "2f1724261fa5fc249ec7b8cb": [
+  "Meta Analysis (metafor in R): Difference between Mixed-Effects Models that have an intercept and those who don't?",
+  "Mixed-effects meta-analysis models with intercept in metafor R",
+  "Mixed-effects meta-analysis models without intercept in metafor R"
+ ],
+ "73c12fff05d44a8607c79dff": [
+  "Will threshold of logistic regression change accuracy? Any relationship with the incidence of disease?"
+ ],
+ "2084ca18b7f3112a1d624906": [
+  "Linear Regression Model output in R saying: \"2 not defined because of singularities\""
+ ],
+ "10c9c1e65c8950b68c5be4c2": [
+  "Get probability distribution function from density function and calculate the cumulative value"
+ ],
+ "245686a656f5c2a47f54bfc2": [
+  "Lower confidence interval for quantile function"
+ ],
+ "0b9d665755cb1fbd7748a3d4": [
+  "Find pdf of X+Y"
+ ],
+ "f8503cd0bcc93856af059927": [
+  "confusion about logistic regression and its weights"
+ ],
+ "7298f4bcc3034cfc02fa9cf8": [
+  "MAE or RMSE for my data?"
+ ],
+ "187f07a5fdcc3d1da783bb53": [
+  "How to distinguish numerical categorical (Ex: White = 1, Latino = 2 etc) from numerical continuous or discrete variables on a dataset?"
+ ],
+ "2a83eb3f62a76d2d305df300": [
+  "When I convert the result of 'predict' function of logistic regression into factor, should the cutoff be same with the that of dependent variable?"
+ ],
+ "0d5a5b5e2322e00a7908c8b6": [
+  "X, Y are independent normal distributions, find E[X | X+Y = s]"
+ ],
+ "ea81f2e42fd6ce09b03e3965": [
+  "R glm() Output function in r"
+ ],
+ "c6980e1d9dfa7fc2a2e48b5d": [
+  "Why do we scale features in PCA? Wouldn't that mean the variance in all dimensions is just $1$?"
+ ],
+ "a41f12ec26d9a6a38b76e3a0": [
+  "Does Correlation \"Sometimes\" Imply Causality?"
+ ],
+ "0513c2d69faeb86387576e07": [
+  "Is \"No significant evidence for $X$\" the same as \"(Significant?) evidence for (Not $X$)\"?"
+ ],
+ "e41b1519e29cb1101fc6888d": [
+  "Is the mixture of two Gaussians with same mean also Gaussian?"
+ ],
+ "3131fd446ae26798c340ceb0": [
+  "Learning materials about Time Series Forecasting?"
+ ],
+ "83890b072fe0fab0bdb2dea1": [
+  "How would you scale binary variables?"
+ ],
+ "82aff190afa05f1761d06d29": [
+  "Is a quadratic model fitted with OLS still a linear regression model?"
+ ],
+ "8d487091364f63fe235703b2": [
+  "Why not scale before PCA as a default step?"
+ ],
+ "4dc1410c9bc39a40a6ca6e31": [
+  "Binning continuous predictors, What is the best way?"
+ ],
+ "e0dbf9215879d18e821a3430": [
+  "General methods to deal with time series data"
+ ],
+ "ed119efe3a152c55120f7a2c": [
+  "Adding paramter in linear model improves significance?"
+ ],
+ "87be2f57c1ef974cde8f87b5": [
+  "Interpreting the biased coefficients of a ridge or LASSO regression model"
+ ],
+ "8aa371ff2d41ff07a2257dbc": [
+  "Having difficulty finding regression function and conditional variance"
+ ],
+ "9e1ebe7707087ec23f1349ea": [
+  "Why do we need nested cross-validation?"
+ ],
+ "8ca2cbe5c3275b0271f51a63": [
+  "Lasso vs. Ridge Regression",
+  "Lasso regression regularization and feature selection",
+  "Ridge regression regularization and multicollinearity mitigation"
+ ],
+ "b53998e33164df3cf1530475": [
+  "Overestimation of low values, and an underestimation of high values: Random forest"
+ ],
+ "60a9f3ee13b081b89cd9dfae": [
+  "Binary data correlation with many variables"
+ ],
+ "689743e1bdbfbe878305c411": [
+  "Regression on a Stratified Sample"
+ ],
+ "fdab62597412e8932f20231c": [
+  "If you condition on O, you stop the flow of information from which arrow into or out of O?"
+ ],
+ "c4f3fd2d9cfa8f71a3d0fbbf": [
+  "Random shuffle vs random access",
+  "random shuffle algorithm statistics machine learning",
+  "random access memory performance data structures"
+ ],
+ "586b5cfba8d2c2f61f2eb495": [
+  "Interpretation of pca plot"
+ ],
+ "296033b4700be65ba183ea30": [
+  "When A/B testing a two sample hypothesis test of means, should we always use the welch t-test?"
+ ],
+ "4e4261872156ce8225903da2": [
+  "Is this the formula for the conditional covariance of normally distributed random variables?"
+ ],
+ "407b6c29a846b9ea64453495": [
+  "Interpretation of 95% confidence interval"
+ ],
+ "f706b0e517bb6d3f5a5a9865": [
+  "How to visually check for homoscedasticity?"
+ ],
+ "e7a9d5f1300010d84ce40c0f": [
+  "Highest posterior density"
+ ],
+ "2b4178585302b98fb4fbf34c": [
+  "How my linear mixed effect model should look like?"
+ ],
+ "51daef43f3982e3fd0e1e5ca": [
+  "Advice on Gaussian Process Classifier optimisation best practises?"
+ ],
+ "2a4c5fd1129d287e4d091750": [
+  "calculating unstandardised betas for categorical predictors"
  ]
 }

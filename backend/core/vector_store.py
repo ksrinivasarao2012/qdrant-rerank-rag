@@ -73,6 +73,24 @@ class VectorDBManager:
     def embedding(self):
         return get_embeddings()
 
+    # The BGE model card (BAAI) recommends this prefix on the QUERY side for
+    # short-query -> long-passage retrieval; passages get no instruction, so it
+    # needs no re-index. For v1.5 it is optional (small gain), not required:
+    # https://huggingface.co/BAAI/bge-base-en-v1.5 On by default since 2026-12-25: duplicate benchmark Recall@10
+    # 81 -> 92/300 (15 gained, 4 lost), `standard` 95 -> 97/100 (none lost).
+    # QUERY_INSTRUCTION=off disables it.
+    BGE_QUERY_INSTRUCTION = "Represent this sentence for searching relevant passages: "
+
+    @staticmethod
+    def query_instruction_mode() -> str:
+        value = os.getenv("QUERY_INSTRUCTION", "bge").strip().lower()
+        return value if value in ("off", "bge") else "bge"
+
+    def _embed_query(self, query: str):
+        if self.query_instruction_mode() == "bge":
+            query = self.BGE_QUERY_INSTRUCTION + query
+        return self.embedding.embed_query(query)
+
     @property
     def collection(self):
         if self._collection_ready:
@@ -277,7 +295,7 @@ class VectorDBManager:
         """
         logger.info(f"Performing dense search query: '{query}' (limit={n_results})")
         try:
-            query_vector = self.embedding.embed_query(query)
+            query_vector = self._embed_query(query)
             results = self._query_points(
                 collection_name=self.collection,
                 query=query_vector,
@@ -320,7 +338,7 @@ class VectorDBManager:
         try:
             from concurrent.futures import ThreadPoolExecutor
             with ThreadPoolExecutor(max_workers=2) as executor:
-                f_dense = executor.submit(self.embedding.embed_query, query)
+                f_dense = executor.submit(self._embed_query, query)
                 f_sparse = executor.submit(sparse_generator.to_qdrant_sparse, query)
                 query_vector = f_dense.result()
                 sparse_query = f_sparse.result()
