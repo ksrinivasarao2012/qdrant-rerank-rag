@@ -28,3 +28,10 @@ test_filter.py
 .DS_Store
 Thumbs.db
 .claude/
+
+# Colab upload bundle (rebuilt on demand)
+colab/*.zip
+
+# rebuildable eval caches (~30 MB) and personal files
+evaluation/cache/candidates_*.json
+Claude outputs/

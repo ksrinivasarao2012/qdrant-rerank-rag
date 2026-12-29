@@ -107,20 +107,58 @@ The categories below were mostly generated from the gold post itself, so they fl
 * 300 cases sampled (seed 42) from 4,480 clean pairs out of 9,535 duplicate links in the April 2024 dump.
 * Leak control: the duplicate question itself is never in the index (indexed chunks start with their question title), and pairs with near-identical titles (word overlap ≥ 0.5) are dropped. Median title word overlap: 11%.
 * Gold = every indexed answer to the original question (median 3).
+* **Quality review:** all 300 pairs were read (both titles and the start of both question bodies) and labelled. 253 are the same question (kept), 8 are the same question but with a title too vague to search on (kept as a separate `duplicate_vague` group), and 39 were removed (36 only topically related, 3 bad links). Criteria and every non-SAME decision: [`golden_duplicates_review.md`](evaluation/golden_duplicates_review.md). The review was done by an LLM (Claude), not a person.
 
-| Setting | Recall@3 | Recall@5 | Recall@10 | Gold answer in LLM context |
-|:---|:---:|:---:|:---:|:---:|
-| Current settings, no query instruction | 50/300 (17%) | 68/300 (23%) | 81/300 (27%) | 49/300 (16%) |
-| **+ BGE query instruction** (now default) | 52/300 (17%) | 68/300 (23%) | **92/300 (31%)** | 52/300 (17%) |
+Scores on the 253 reviewed duplicates:
+
+| Setting | Recall@3 | Recall@10 | Gold answer in LLM context |
+|:---|:---:|:---:|:---:|
+| Current settings, no query instruction | 48/253 (19%) | 77/253 (30%) | 47/253 (19%) |
+| **+ BGE query instruction** (now default) | 51/253 (20%) | **89/253 (35%)** | 51/253 (20%) |
+
+The 8 vague-title cases score 0–1/8 in both settings; the 39 removed pairs scored 3/39, so removing them raises the score from the unreviewed 31% to 35%.
 
 **What this shows**
 
 * **Retrieval depends on shared words.** When the user's title shares little vocabulary with the original (word overlap < 0.1), the right thread reaches the top 10 in 10/134 cases; with overlap ≥ 0.2, in 50/89.
-* **The strict score understates usefulness.** Many "misses" retrieve a different thread that answers the same question (e.g. "From log.normal to normal" → *How can I convert a lognormal distribution into a normal distribution?*); only the one linked thread counts as correct. The true "useful answer" rate has not been measured yet.
-* **The query instruction** ("Represent this sentence for searching relevant passages: ", recommended by the [BGE model card](https://huggingface.co/BAAI/bge-base-en-v1.5) for queries only; optional for v1.5) **helps search but not yet the top 3.** It adds 11 hits at Recall@10 (15 gained, 4 lost; sign test p ≈ 0.02) at no extra cost, but the reranker keeps most of them at ranks 4–10, so what reaches the LLM barely changes. The next bottleneck is the reranker.
+* **The strict score understates usefulness.** Many "misses" retrieve a different thread that answers the same question (e.g. "From log.normal to normal" → *How can I convert a lognormal distribution into a normal distribution?*); only the one linked thread counts as correct. The "useful answer" rate was measured later with an LLM judge (see the reranker study below): 138/261 with the current reranker vs 51 strict.
+* **The query instruction** ("Represent this sentence for searching relevant passages: ", recommended by the [BGE model card](https://huggingface.co/BAAI/bge-base-en-v1.5) for queries only; optional for v1.5) **helps search but not yet the top 3.** It adds 12 hits at Recall@10 on the reviewed set (15 gained, 3 lost; sign test p ≈ 0.008) at no extra cost, but the reranker keeps most of them at ranks 4–10, so what reaches the LLM barely changes. (The follow-up reranker study and question-body test below show the limit is both search and reranking.)
 * On `standard`, the instruction also helped and lost nothing: Recall@3 90 → 93, Recall@10 95 → 97.
 
 Result files: `evaluation/results/retriever_eval_app_pool20_20261225_171232.json` (without) and `..._180431.json` (with the instruction).
+
+### Reranker study: 6 rerankers on the real-user questions (2026-12-26)
+
+Every reranker scored the **same saved 20-candidate pools** ([`save_candidates.py`](evaluation/save_candidates.py), [`reranker_bakeoff.py`](evaluation/reranker_bakeoff.py)), with the decision rules written down before running. Because the strict score only accepts the one moderator-linked thread, a local LLM judge (qwen2.5:7b via Ollama on a Colab T4, [`judge_useful.py`](evaluation/judge_useful.py)) also labelled every answer that any reranker put in its top 3: **Useful@3** = the top 3 contains the linked answer or one the judge says answers the question.
+
+| Reranker | Strict Hit@3 | Useful@3 | vs current (better/worse, p) | CPU p50 |
+|:---|:---:|:---:|:---:|:---:|
+| gte-reranker-modernbert-base | 55/261 | 151/261 | 27/14, p = 0.06 | 15.6 s |
+| bge-reranker-v2-m3 | 48/261 | 148/261 | 25/15, p = 0.15 | 21.9 s |
+| **ms-marco-MiniLM-L-6-v2 (current)** | 51/261 | **138/261** | – | **1.6 s** |
+| ms-marco-MiniLM-L-12-v2 | 49/261 | 133/261 | 4/9 | 2.4 s |
+| bge-reranker-base | 45/261 | 131/261 | 17/24 | 6.5 s |
+| none (search order) | 46/261 | 112/261 | 18/44, p = 0.001 | – |
+
+* **Kept MiniLM-L6.** No reranker gave a significant gain, and the best one (gte) is about 10x slower on CPU.
+* **Reranking clearly helps** (112 → 138 Useful@3 vs no reranker, p = 0.001).
+* **The strict score hides most useful answers:** 51 → 138 for the same top 3.
+* The judge is strict (it called only 61 of 174 known-correct answers a full "yes"), so Useful@3 is a lower bound; all rerankers get the same judge. Its first prompt had an example label that the model copied for 99% of pairs; it now has to pass a check on 40 known-correct answers before any full run.
+
+Details: [`USEFUL.md`](evaluation/results/rerank_bakeoff_20261226_001753_chars600/USEFUL.md), [`SUMMARY.md`](evaluation/results/rerank_bakeoff_20261226_001753_chars600/SUMMARY.md).
+
+### Tested and rejected: searching question bodies (2026-12-29)
+
+Indexed pieces are *question title + answer chunk*; the question **body**, where people describe their problem, is never searched. Test: embed all 60,892 questions, add the answers of the 5 best-matching threads to the pool, rerank. Run offline on a Colab GPU ([`question_search_offline.py`](evaluation/question_search_offline.py)), with rules fixed beforehand.
+
+| On 253 real-user questions (Hit@3, baseline 51) | Result | Verdict |
+|:---|:---:|:---|
+| Right thread in the candidate pool | 99 → **117** | search does find more |
+| Plain reranker on the bigger pool | 48 (3 better / 6 worse) | ✗ |
+| A: reranker also sees the start of the question body | 57 (17 / 11, p = 0.35) | ✗ not significant |
+| B: blend reranker rank with question-search rank | 52 (13 / 12); standard 98 → 88 | ✗ hurts |
+
+**Not shipped.** Question search finds 18 more right threads, but the reranker puts an in-pool right thread in the top 3 only about half the time, so the limit is **both search and reranking**. No further variants were tried on this benchmark, to avoid picking a lucky one. Full table: [`QUESTION_SEARCH.md`](evaluation/results/question_search_20261229/QUESTION_SEARCH.md).
 
 ### Full benchmark with current settings (2026-12-25)
 

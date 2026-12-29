@@ -1,0 +1,620 @@
+[
+ {
+  "query_id": "dup_004",
+  "category": "duplicate",
+  "query": "Tests significative with parametric calculations and non-significative with non-parametric ones!",
+  "gold_answer_ids": [
+   "25675",
+   "25678",
+   "25719",
+   "25722"
+  ],
+  "duplicate_question_id": "25708",
+  "original_question_id": "25671",
+  "original_title": "Comparing smoke and hormones level in two groups of people. Which test?",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_021",
+  "category": "duplicate",
+  "query": "A simple optimization problem",
+  "gold_answer_ids": [
+   "63146",
+   "66291",
+   "66295",
+   "540285",
+   "635718"
+  ],
+  "duplicate_question_id": "87866",
+  "original_question_id": "63143",
+  "original_title": "Why do normal equations always have at least one solution?",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_029",
+  "category": "duplicate",
+  "query": "$R^2$ equals square of correlation between observed and fitted responses",
+  "gold_answer_ids": [
+   "87973",
+   "87987"
+  ],
+  "duplicate_question_id": "111645",
+  "original_question_id": "87963",
+  "original_title": "Does the slope of a regression between observed and predicted values always equal the $R^2$ of the original model?",
+  "title_jaccard": 0.071,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_062",
+  "category": "duplicate",
+  "query": "Comparing two groups with different size on multiple continuous variables",
+  "gold_answer_ids": [
+   "92007",
+   "276297"
+  ],
+  "duplicate_question_id": "193648",
+  "original_question_id": "92000",
+  "original_title": "Does one need to adjust for multiple comparisons when using MANOVA?",
+  "title_jaccard": 0.077,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_068",
+  "category": "duplicate",
+  "query": "How to fit a distribution of censored data?",
+  "gold_answer_ids": [
+   "83059"
+  ],
+  "duplicate_question_id": "211780",
+  "original_question_id": "83047",
+  "original_title": "Modelling when the dependent variable has a \"cut-off\"",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_071",
+  "category": "duplicate",
+  "query": "Principal Component Analysis handled multicolinearity in data",
+  "gold_answer_ids": [
+   "2695",
+   "2697",
+   "2698",
+   "2700",
+   "2703",
+   "2706",
+   "2708",
+   "2716",
+   "6017",
+   "6271",
+   "15195",
+   "33654",
+   "35653",
+   "36080",
+   "36081",
+   "45521",
+   "52862",
+   "64411",
+   "74699",
+   "76690",
+   "81904",
+   "82427",
+   "140579",
+   "150978",
+   "185719",
+   "329695",
+   "380693"
+  ],
+  "duplicate_question_id": "217568",
+  "original_question_id": "2691",
+  "original_title": "Making sense of principal component analysis, eigenvectors & eigenvalues",
+  "title_jaccard": 0.3,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_072",
+  "category": "duplicate",
+  "query": "Mahalanobis distance: What if S is not invertible?",
+  "gold_answer_ids": [
+   "49913",
+   "49914",
+   "377011"
+  ],
+  "duplicate_question_id": "218619",
+  "original_question_id": "49905",
+  "original_title": "Ways to measure distance from multivariate Gaussian (Mahalanobis distance)",
+  "title_jaccard": 0.222,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_077",
+  "category": "duplicate",
+  "query": "Conditional probability for Gaussian",
+  "gold_answer_ids": [
+   "139530"
+  ],
+  "duplicate_question_id": "231293",
+  "original_question_id": "139522",
+  "original_title": "completing the square for Gaussian multivariate estimation",
+  "title_jaccard": 0.143,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_088",
+  "category": "duplicate",
+  "query": "Approximate likelihood of covariance matrix by bootstrapping?",
+  "gold_answer_ids": [
+   "47255",
+   "54855",
+   "158774"
+  ],
+  "duplicate_question_id": "248844",
+  "original_question_id": "47253",
+  "original_title": "Questions on parametric and non-parametric bootstrap",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_100",
+  "category": "duplicate",
+  "query": "Why should boostrap sample size equal the original sample size?",
+  "gold_answer_ids": [
+   "268162",
+   "620832"
+  ],
+  "duplicate_question_id": "263710",
+  "original_question_id": "268024",
+  "original_title": "Choosing the number of bootstrap resamples",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_120",
+  "category": "duplicate",
+  "query": "Does ordering matter for logistic regression features (Titanic problem on Kaggle)?",
+  "gold_answer_ids": [
+   "187889",
+   "187897",
+   "188124"
+  ],
+  "duplicate_question_id": "295068",
+  "original_question_id": "187881",
+  "original_title": "What is the correct way to use train, validation and test set when comparing classifiers?",
+  "title_jaccard": 0.0,
+  "review_label": "WRONG"
+ },
+ {
+  "query_id": "dup_121",
+  "category": "duplicate",
+  "query": "Can you generalize a function?",
+  "gold_answer_ids": [
+   "73958",
+   "77912",
+   "84217",
+   "87958",
+   "271016",
+   "450344",
+   "494607",
+   "521997"
+  ],
+  "duplicate_question_id": "298230",
+  "original_question_id": "69237",
+  "original_title": "Flexible and inflexible models in machine learning",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_134",
+  "category": "duplicate",
+  "query": "Where do the values for t tables come from?",
+  "gold_answer_ids": [
+   "394983"
+  ],
+  "duplicate_question_id": "333260",
+  "original_question_id": "394978",
+  "original_title": "How to approximate the student-t CDF at a point without the hypergeometric function?",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_136",
+  "category": "duplicate",
+  "query": "Estimate parameters from truncated normal sample",
+  "gold_answer_ids": [
+   "49446",
+   "49450",
+   "49456"
+  ],
+  "duplicate_question_id": "333804",
+  "original_question_id": "49443",
+  "original_title": "How to model this odd-shaped distribution (almost a reverse-J)",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_149",
+  "category": "duplicate",
+  "query": "Is a T-test appropriate for comparing two monthly data sets of mean values where one set is a subset of the other?",
+  "gold_answer_ids": [
+   "19333",
+   "19334",
+   "332916",
+   "391555",
+   "542247",
+   "587372"
+  ],
+  "duplicate_question_id": "367317",
+  "original_question_id": "19103",
+  "original_title": "How to statistically compare two time series?",
+  "title_jaccard": 0.056,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_152",
+  "category": "duplicate",
+  "query": "Obtaining Standard Errors in Optim() in R",
+  "gold_answer_ids": [
+   "361515",
+   "368510"
+  ],
+  "duplicate_question_id": "381549",
+  "original_question_id": "222233",
+  "original_title": "Residual standard error difference between optim and glm",
+  "title_jaccard": 0.25,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_154",
+  "category": "duplicate",
+  "query": "Question about Validation Set for hyperparameter tuning",
+  "gold_answer_ids": [
+   "254624"
+  ],
+  "duplicate_question_id": "383969",
+  "original_question_id": "254612",
+  "original_title": "How to obtain optimal hyperparameters after nested cross validation?",
+  "title_jaccard": 0.083,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_157",
+  "category": "duplicate",
+  "query": "How do I determine the likelihood of a single measurement coming from a known distribution?",
+  "gold_answer_ids": [
+   "44476"
+  ],
+  "duplicate_question_id": "386582",
+  "original_question_id": "44475",
+  "original_title": "Is there a statistical test to compare two samples of size 1 and 3?",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_163",
+  "category": "duplicate",
+  "query": "change a categorical variable to a numeric variable in Stata",
+  "gold_answer_ids": [
+   "395160",
+   "395161"
+  ],
+  "duplicate_question_id": "395544",
+  "original_question_id": "395152",
+  "original_title": "Calculate E[X] from incomplete data?",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_168",
+  "category": "duplicate",
+  "query": "Need help understanding what a natural log transformation is actually doing and why specific transformations are required for linear regression",
+  "gold_answer_ids": [
+   "4833"
+  ],
+  "duplicate_question_id": "398966",
+  "original_question_id": "4831",
+  "original_title": "Regression: Transforming Variables",
+  "title_jaccard": 0.067,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_178",
+  "category": "duplicate",
+  "query": "Ridge regression is similar to Linear regression",
+  "gold_answer_ids": [
+   "69209",
+   "164540",
+   "164546",
+   "257596",
+   "266986"
+  ],
+  "duplicate_question_id": "415002",
+  "original_question_id": "69205",
+  "original_title": "How to derive the ridge regression solution?",
+  "title_jaccard": 0.333,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_181",
+  "category": "duplicate",
+  "query": "How does Polynomial Regression work?",
+  "gold_answer_ids": [
+   "1833",
+   "1834",
+   "1839",
+   "1845",
+   "1882",
+   "17558"
+  ],
+  "duplicate_question_id": "419164",
+  "original_question_id": "1829",
+  "original_title": "What algorithm is used in linear regression?",
+  "title_jaccard": 0.167,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_192",
+  "category": "duplicate",
+  "query": "From log.normal to normal",
+  "gold_answer_ids": [
+   "173750"
+  ],
+  "duplicate_question_id": "436026",
+  "original_question_id": "173715",
+  "original_title": "Calculate variance and standard deviation for Log Normal Distribution",
+  "title_jaccard": 0.286,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_196",
+  "category": "duplicate",
+  "query": "Are Conv nets suitable for Regression?",
+  "gold_answer_ids": [
+   "365806",
+   "366015",
+   "369476",
+   "414270",
+   "613041"
+  ],
+  "duplicate_question_id": "450418",
+  "original_question_id": "365778",
+  "original_title": "What should I do when my neural network doesn't generalize well?",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_204",
+  "category": "duplicate",
+  "query": "Normally its easy to solving mean and covariance of Bernoulli Distribution but how we do when its Bernoulli Distribution vector in below Questions?",
+  "gold_answer_ids": [
+   "16609",
+   "443820",
+   "604872"
+  ],
+  "duplicate_question_id": "469422",
+  "original_question_id": "16608",
+  "original_title": "What is the variance of the weighted mixture of two gaussians?",
+  "title_jaccard": 0.0,
+  "review_label": "WRONG"
+ },
+ {
+  "query_id": "dup_216",
+  "category": "duplicate",
+  "query": "Is variable contribution to the top principal components a valid method to asses variable importance in a k-means clustering?",
+  "gold_answer_ids": [
+   "183496",
+   "186787",
+   "187089",
+   "314072",
+   "354040",
+   "573757"
+  ],
+  "duplicate_question_id": "495171",
+  "original_question_id": "183236",
+  "original_title": "What is the relation between k-means clustering and PCA?",
+  "title_jaccard": 0.154,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_227",
+  "category": "duplicate",
+  "query": "Can you use Cox Regression to model non-linear relationships?",
+  "gold_answer_ids": [
+   "92066",
+   "92069",
+   "92087"
+  ],
+  "duplicate_question_id": "510686",
+  "original_question_id": "92065",
+  "original_title": "Why is polynomial regression considered a special case of multiple linear regression?",
+  "title_jaccard": 0.167,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_228",
+  "category": "duplicate",
+  "query": "How to explain an important feature of Decision Tree?",
+  "gold_answer_ids": [
+   "21457",
+   "21680",
+   "21686",
+   "159295",
+   "172839",
+   "175713",
+   "205581",
+   "364328",
+   "365831"
+  ],
+  "duplicate_question_id": "511437",
+  "original_question_id": "21152",
+  "original_title": "Obtaining knowledge from a random forest",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_231",
+  "category": "duplicate",
+  "query": "How is the likelihood different from the posterior?",
+  "gold_answer_ids": [
+   "31241",
+   "31248",
+   "136036",
+   "370273",
+   "558341"
+  ],
+  "duplicate_question_id": "513868",
+  "original_question_id": "31238",
+  "original_title": "What is the reason that a likelihood function is not a pdf?",
+  "title_jaccard": 0.143,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_237",
+  "category": "duplicate",
+  "query": "Kurtosis and Skewness for 2 or more samples' combination",
+  "gold_answer_ids": [
+   "51927"
+  ],
+  "duplicate_question_id": "533397",
+  "original_question_id": "51622",
+  "original_title": "Combining two covariance matrices",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_239",
+  "category": "duplicate",
+  "query": "Calculate $ E(Y) $ when $ Y = max(X, 2\\theta - X ) $",
+  "gold_answer_ids": [
+   "96000",
+   "96001",
+   "96086",
+   "370378"
+  ],
+  "duplicate_question_id": "535778",
+  "original_question_id": "95993",
+  "original_title": "Can anyone clarify the concept of a \"sum of random variables\"",
+  "title_jaccard": 0.0,
+  "review_label": "WRONG"
+ },
+ {
+  "query_id": "dup_248",
+  "category": "duplicate",
+  "query": "What is the meaning of these subscripts in iid random variables?",
+  "gold_answer_ids": [
+   "57",
+   "85",
+   "86",
+   "284",
+   "54894",
+   "108414",
+   "222371",
+   "264101",
+   "508513",
+   "600656"
+  ],
+  "duplicate_question_id": "550771",
+  "original_question_id": "50",
+  "original_title": "What is meant by a \"random variable\"?",
+  "title_jaccard": 0.125,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_249",
+  "category": "duplicate",
+  "query": "How can orthogonal factors explain more than 100% of the variance?",
+  "gold_answer_ids": [
+   "154477",
+   "155390",
+   "376960",
+   "416843"
+  ],
+  "duplicate_question_id": "551032",
+  "original_question_id": "154378",
+  "original_title": "Very different results of principal component analysis in SPSS and Stata after rotation",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_255",
+  "category": "duplicate",
+  "query": "What if learning rate is too small or large in machine learning problems?",
+  "gold_answer_ids": [
+   "301292",
+   "301752",
+   "369490"
+  ],
+  "duplicate_question_id": "557374",
+  "original_question_id": "301285",
+  "original_title": "what is vanishing gradient?",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_258",
+  "category": "duplicate",
+  "query": "Gaussian Process Classification",
+  "gold_answer_ids": [
+   "261788"
+  ],
+  "duplicate_question_id": "560850",
+  "original_question_id": "261784",
+  "original_title": "Why do we use logistic regression instead of linear regression?",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_263",
+  "category": "duplicate",
+  "query": "Get probability distribution function from density function and calculate the cumulative value",
+  "gold_answer_ids": [
+   "147031",
+   "147051",
+   "147366"
+  ],
+  "duplicate_question_id": "573490",
+  "original_question_id": "146996",
+  "original_title": "What exactly is a distribution?",
+  "title_jaccard": 0.111,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_275",
+  "category": "duplicate",
+  "query": "Is the mixture of two Gaussians with same mean also Gaussian?",
+  "gold_answer_ids": [
+   "451862"
+  ],
+  "duplicate_question_id": "594180",
+  "original_question_id": "451850",
+  "original_title": "Can Gaussian mixture models with different amount of populations have the same pdf",
+  "title_jaccard": 0.231,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_277",
+  "category": "duplicate",
+  "query": "How would you scale binary variables?",
+  "gold_answer_ids": [
+   "359370"
+  ],
+  "duplicate_question_id": "597749",
+  "original_question_id": "359015",
+  "original_title": "Ridge\\Lasso -- Standardization of dummy indicators",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ },
+ {
+  "query_id": "dup_299",
+  "category": "duplicate",
+  "query": "Advice on Gaussian Process Classifier optimisation best practises?",
+  "gold_answer_ids": [
+   "208464"
+  ],
+  "duplicate_question_id": "638063",
+  "original_question_id": "208449",
+  "original_title": "hyper parameter optimization grid search issues",
+  "title_jaccard": 0.0,
+  "review_label": "RELATED"
+ }
+]

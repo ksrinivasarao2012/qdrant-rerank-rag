@@ -1,0 +1,4530 @@
+[
+ {
+  "query_id": "dup_001",
+  "category": "duplicate",
+  "query": "How can a regression be significant yet all predictors be non-significant?",
+  "gold_answer_ids": [
+   "3553",
+   "3555",
+   "3557",
+   "14502",
+   "14510",
+   "14525",
+   "14528",
+   "33819",
+   "33833",
+   "626860"
+  ],
+  "duplicate_question_id": "14500",
+  "original_question_id": "3549",
+  "original_title": "Why is it possible to get significant F statistic (p<.001) but non-significant regressor t-tests?",
+  "title_jaccard": 0.154
+ },
+ {
+  "query_id": "dup_002",
+  "category": "duplicate",
+  "query": "Summation representation for multivariate regressions (or other time-saving techniques)",
+  "gold_answer_ids": [
+   "6922",
+   "6923",
+   "8681",
+   "8723",
+   "56642",
+   "369046"
+  ],
+  "duplicate_question_id": "16907",
+  "original_question_id": "6920",
+  "original_title": "Efficient online linear regression",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_003",
+  "category": "duplicate",
+  "query": "Can two RM ANOVAs be run including one variable that is the same but this variable only be significant in one of the ANOVAs?",
+  "gold_answer_ids": [
+   "25609",
+   "25618",
+   "25650",
+   "25652"
+  ],
+  "duplicate_question_id": "25651",
+  "original_question_id": "25605",
+  "original_title": "Why ANOVA/Regression results change when controlling for another variable",
+  "title_jaccard": 0.059
+ },
+ {
+  "query_id": "dup_004",
+  "category": "duplicate",
+  "query": "Tests significative with parametric calculations and non-significative with non-parametric ones!",
+  "gold_answer_ids": [
+   "25675",
+   "25678",
+   "25719",
+   "25722"
+  ],
+  "duplicate_question_id": "25708",
+  "original_question_id": "25671",
+  "original_title": "Comparing smoke and hormones level in two groups of people. Which test?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_005",
+  "category": "duplicate",
+  "query": "Conditional Expectation for Probability Distribution",
+  "gold_answer_ids": [
+   "221",
+   "311",
+   "10072"
+  ],
+  "duplicate_question_id": "26383",
+  "original_question_id": "220",
+  "original_title": "How is the minimum of a set of IID random variables distributed?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_006",
+  "category": "duplicate",
+  "query": "Excluding the components and only including the interaction term in a logistic regression?",
+  "gold_answer_ids": [
+   "5455",
+   "5473",
+   "5481",
+   "72429"
+  ],
+  "duplicate_question_id": "32000",
+  "original_question_id": "5450",
+  "original_title": "What if interaction wipes out my direct effects in regression?",
+  "title_jaccard": 0.154
+ },
+ {
+  "query_id": "dup_007",
+  "category": "duplicate",
+  "query": "Correlation between first and third variable, given correlations with second",
+  "gold_answer_ids": [
+   "5748",
+   "5751",
+   "5753",
+   "5756",
+   "5773",
+   "22522",
+   "238041",
+   "271859",
+   "526094"
+  ],
+  "duplicate_question_id": "33365",
+  "original_question_id": "5747",
+  "original_title": "If A and B are correlated with C, why are A and B not necessarily correlated?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_008",
+  "category": "duplicate",
+  "query": "Is there any way to know if my clusters are meaningful or meaningless?",
+  "gold_answer_ids": [
+   "11694",
+   "11698",
+   "11702",
+   "11730",
+   "35760",
+   "136844"
+  ],
+  "duplicate_question_id": "35981",
+  "original_question_id": "11691",
+  "original_title": "How to tell if data is \"clustered\" enough for clustering algorithms to produce meaningful results?",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_009",
+  "category": "duplicate",
+  "query": "Help with pretest-postest data analysis",
+  "gold_answer_ids": [
+   "3467",
+   "5229",
+   "57818",
+   "57833",
+   "255089"
+  ],
+  "duplicate_question_id": "38053",
+  "original_question_id": "3466",
+  "original_title": "Best practice when analysing pre-post treatment-control designs",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_010",
+  "category": "duplicate",
+  "query": "How to preserve points near zero when taking logs?",
+  "gold_answer_ids": [
+   "1445",
+   "1446",
+   "1452",
+   "1496",
+   "1514",
+   "1630",
+   "1795",
+   "60272",
+   "84055",
+   "222237",
+   "329291",
+   "430003",
+   "498471",
+   "593013"
+  ],
+  "duplicate_question_id": "39195",
+  "original_question_id": "1444",
+  "original_title": "How should I transform non-negative data including zeros?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_011",
+  "category": "duplicate",
+  "query": "How to code values for males when they're only meaningful for females?",
+  "gold_answer_ids": [
+   "372258"
+  ],
+  "duplicate_question_id": "43815",
+  "original_question_id": "372257",
+  "original_title": "How do you deal with \"nested\" variables in a regression model?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_012",
+  "category": "duplicate",
+  "query": "PCA- does KMO need to be over 0.5?",
+  "gold_answer_ids": [
+   "48503"
+  ],
+  "duplicate_question_id": "44756",
+  "original_question_id": "48497",
+  "original_title": "Is it valid to perform PCA if Kaiser-Meyer-Olkin (KMO) index is very low?",
+  "title_jaccard": 0.154
+ },
+ {
+  "query_id": "dup_013",
+  "category": "duplicate",
+  "query": "How does PCA improve the accuracy of a predictive model?",
+  "gold_answer_ids": [
+   "141911",
+   "141946",
+   "141962",
+   "142743",
+   "288079"
+  ],
+  "duplicate_question_id": "55034",
+  "original_question_id": "141864",
+  "original_title": "How can top principal components retain the predictive power on a dependent variable (or even lead to better predictions)?",
+  "title_jaccard": 0.062
+ },
+ {
+  "query_id": "dup_014",
+  "category": "duplicate",
+  "query": "Why `Density plot` peak value is higher than 1?",
+  "gold_answer_ids": [
+   "4221",
+   "4223",
+   "6179",
+   "160979",
+   "163938",
+   "391503"
+  ],
+  "duplicate_question_id": "62284",
+  "original_question_id": "4220",
+  "original_title": "Can a probability distribution value exceeding 1 be OK?",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_015",
+  "category": "duplicate",
+  "query": "Creating a Quality Index",
+  "gold_answer_ids": [
+   "9361",
+   "9362",
+   "9363",
+   "44868",
+   "448934"
+  ],
+  "duplicate_question_id": "67800",
+  "original_question_id": "9358",
+  "original_title": "Creating an index of quality from multiple variables to enable rank ordering",
+  "title_jaccard": 0.375
+ },
+ {
+  "query_id": "dup_016",
+  "category": "duplicate",
+  "query": "Should I bin my continuous input variables for neural networks?",
+  "gold_answer_ids": [
+   "68839",
+   "69102",
+   "82785",
+   "117994",
+   "177586",
+   "263335",
+   "324683",
+   "512469"
+  ],
+  "duplicate_question_id": "68972",
+  "original_question_id": "68834",
+  "original_title": "What is the benefit of breaking up a continuous predictor variable?",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_017",
+  "category": "duplicate",
+  "query": "improving fitting results of neural network",
+  "gold_answer_ids": [
+   "352037",
+   "352190",
+   "352195",
+   "352298",
+   "353588",
+   "449758",
+   "453789",
+   "478152",
+   "585623"
+  ],
+  "duplicate_question_id": "69163",
+  "original_question_id": "352036",
+  "original_title": "What should I do when my neural network doesn't learn?",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_018",
+  "category": "duplicate",
+  "query": "Lack of correlation between similar variables",
+  "gold_answer_ids": [
+   "5748",
+   "5751",
+   "5753",
+   "5756",
+   "5773",
+   "22522",
+   "238041",
+   "271859",
+   "526094"
+  ],
+  "duplicate_question_id": "69188",
+  "original_question_id": "5747",
+  "original_title": "If A and B are correlated with C, why are A and B not necessarily correlated?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_019",
+  "category": "duplicate",
+  "query": "strange density plot of p-value",
+  "gold_answer_ids": [
+   "4221",
+   "4223",
+   "6179",
+   "160979",
+   "163938",
+   "391503"
+  ],
+  "duplicate_question_id": "71806",
+  "original_question_id": "4220",
+  "original_title": "Can a probability distribution value exceeding 1 be OK?",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_020",
+  "category": "duplicate",
+  "query": "How to interpret the lasso selection plot",
+  "gold_answer_ids": [
+   "68435"
+  ],
+  "duplicate_question_id": "78694",
+  "original_question_id": "68431",
+  "original_title": "Interpretting LASSO variable trace plots",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_021",
+  "category": "duplicate",
+  "query": "A simple optimization problem",
+  "gold_answer_ids": [
+   "63146",
+   "66291",
+   "66295",
+   "540285",
+   "635718"
+  ],
+  "duplicate_question_id": "87866",
+  "original_question_id": "63143",
+  "original_title": "Why do normal equations always have at least one solution?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_022",
+  "category": "duplicate",
+  "query": "exact percentage change for the estimated COOP effect",
+  "gold_answer_ids": [
+   "45172"
+  ],
+  "duplicate_question_id": "87908",
+  "original_question_id": "45159",
+  "original_title": "Am I interpreting this coefficient correctly?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_023",
+  "category": "duplicate",
+  "query": "Probability Given Datapoint Does Not Appear in a Bootstrap Sample?",
+  "gold_answer_ids": [
+   "88993",
+   "88994",
+   "88997",
+   "89601",
+   "205221",
+   "513501"
+  ],
+  "duplicate_question_id": "91353",
+  "original_question_id": "88980",
+  "original_title": "Why on average does each bootstrap sample contain roughly two thirds of observations?",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_024",
+  "category": "duplicate",
+  "query": "How to test correlations between ordinal outcomes and various kinds of variables?",
+  "gold_answer_ids": [
+   "133772",
+   "133773",
+   "379000"
+  ],
+  "duplicate_question_id": "93466",
+  "original_question_id": "133769",
+  "original_title": "Correlation between two ordinal categorical variables",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_025",
+  "category": "duplicate",
+  "query": "Why does the type I error not depend on sample size?",
+  "gold_answer_ids": [
+   "52076",
+   "52356"
+  ],
+  "duplicate_question_id": "99309",
+  "original_question_id": "52063",
+  "original_title": "Why are the number of false positives independent of sample size, if we use p-values to compare two independent datasets?",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_026",
+  "category": "duplicate",
+  "query": "creating multiple categorical variable with specified degree of association (correlation) matrix",
+  "gold_answer_ids": [
+   "318935"
+  ],
+  "duplicate_question_id": "104540",
+  "original_question_id": "318759",
+  "original_title": "How to generate Bernoulli random variables with common correlation $\\rho$?",
+  "title_jaccard": 0.067
+ },
+ {
+  "query_id": "dup_027",
+  "category": "duplicate",
+  "query": "ROC vs. Accuracy",
+  "gold_answer_ids": [
+   "28746",
+   "28778",
+   "99561",
+   "436312"
+  ],
+  "duplicate_question_id": "109599",
+  "original_question_id": "28745",
+  "original_title": "Advantages of ROC curves",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_028",
+  "category": "duplicate",
+  "query": "How to apply Shapiro test in R?",
+  "gold_answer_ids": [
+   "3137",
+   "3138",
+   "3141",
+   "3154",
+   "36275",
+   "218065"
+  ],
+  "duplicate_question_id": "111319",
+  "original_question_id": "3136",
+  "original_title": "How to perform a test using R to see if data follows normal distribution",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_029",
+  "category": "duplicate",
+  "query": "$R^2$ equals square of correlation between observed and fitted responses",
+  "gold_answer_ids": [
+   "87973",
+   "87987"
+  ],
+  "duplicate_question_id": "111645",
+  "original_question_id": "87963",
+  "original_title": "Does the slope of a regression between observed and predicted values always equal the $R^2$ of the original model?",
+  "title_jaccard": 0.071
+ },
+ {
+  "query_id": "dup_030",
+  "category": "duplicate",
+  "query": "Standardizing data in Principal Component Analysis?",
+  "gold_answer_ids": [
+   "78",
+   "294",
+   "22126",
+   "62645",
+   "174837",
+   "181198",
+   "339042"
+  ],
+  "duplicate_question_id": "114906",
+  "original_question_id": "53",
+  "original_title": "PCA on correlation or covariance?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_031",
+  "category": "duplicate",
+  "query": "Testing if the mean of one data set is bigger than the mean of the other data set",
+  "gold_answer_ids": [
+   "15725",
+   "15734"
+  ],
+  "duplicate_question_id": "116045",
+  "original_question_id": "15724",
+  "original_title": "How to compare group means for two samples with t-test using R?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_032",
+  "category": "duplicate",
+  "query": "OLS with categorical variables",
+  "gold_answer_ids": [
+   "7950",
+   "23715",
+   "23716",
+   "23717",
+   "32509",
+   "32518",
+   "127517",
+   "300884",
+   "401508",
+   "588739"
+  ],
+  "duplicate_question_id": "118336",
+  "original_question_id": "7948",
+  "original_title": "When is it ok to remove the intercept in a linear regression model?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_033",
+  "category": "duplicate",
+  "query": "Is mean centering required in regression? if so, what does it do?",
+  "gold_answer_ids": [
+   "22331",
+   "610808"
+  ],
+  "duplicate_question_id": "121028",
+  "original_question_id": "22329",
+  "original_title": "How does centering the data get rid of the intercept in regression and PCA?",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_034",
+  "category": "duplicate",
+  "query": "Categorical Variables - Factor Reduction - Can I use the dependent variable?",
+  "gold_answer_ids": [
+   "237000",
+   "260958",
+   "298951",
+   "384952",
+   "384971",
+   "415304"
+  ],
+  "duplicate_question_id": "122005",
+  "original_question_id": "146907",
+  "original_title": "Principled way of collapsing categorical variables with many levels?",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_035",
+  "category": "duplicate",
+  "query": "comparing means for two groups with some overlap",
+  "gold_answer_ids": [
+   "25943",
+   "29840",
+   "44660",
+   "44976",
+   "99510",
+   "394590"
+  ],
+  "duplicate_question_id": "124311",
+  "original_question_id": "25941",
+  "original_title": "t-test for partially paired and partially unpaired data",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_036",
+  "category": "duplicate",
+  "query": "Is x(t) = ax(t-1) + e stationary or not?",
+  "gold_answer_ids": [
+   "123940"
+  ],
+  "duplicate_question_id": "126325",
+  "original_question_id": "123796",
+  "original_title": "Conceptual questions: Variance of a process",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_037",
+  "category": "duplicate",
+  "query": "How many times do I have to roll a die to get six six times in a row?",
+  "gold_answer_ids": [
+   "12176",
+   "12178",
+   "12196",
+   "24924",
+   "43328"
+  ],
+  "duplicate_question_id": "126884",
+  "original_question_id": "12174",
+  "original_title": "Time taken to hit a pattern of heads and tails in a series of coin-tosses",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_038",
+  "category": "duplicate",
+  "query": "Proof that a density proportional to Gaussian is Gaussian",
+  "gold_answer_ids": [
+   "66884"
+  ],
+  "duplicate_question_id": "128763",
+  "original_question_id": "66875",
+  "original_title": "How do we pass from proportionality back to equality in a Bayesian derivation?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_039",
+  "category": "duplicate",
+  "query": "Required number for logistic regression",
+  "gold_answer_ids": [
+   "167563"
+  ],
+  "duplicate_question_id": "130167",
+  "original_question_id": "167551",
+  "original_title": "Logistic Regression : 10 events per predictor rule",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_040",
+  "category": "duplicate",
+  "query": "Can a null be inconclusive?",
+  "gold_answer_ids": [
+   "85904",
+   "85908",
+   "85914",
+   "86086"
+  ],
+  "duplicate_question_id": "131269",
+  "original_question_id": "85903",
+  "original_title": "Why do statisticians say a non-significant result means \"you can't reject the null\" as opposed to accepting the null hypothesis?",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_041",
+  "category": "duplicate",
+  "query": "How do I read this linear model output from R?",
+  "gold_answer_ids": [
+   "5138",
+   "311766"
+  ],
+  "duplicate_question_id": "132747",
+  "original_question_id": "5135",
+  "original_title": "Interpretation of R's lm() output",
+  "title_jaccard": 0.167
+ },
+ {
+  "query_id": "dup_042",
+  "category": "duplicate",
+  "query": "Unbalanced groups and classification errors",
+  "gold_answer_ids": [
+   "6072",
+   "6086",
+   "282176"
+  ],
+  "duplicate_question_id": "133446",
+  "original_question_id": "6067",
+  "original_title": "Does an unbalanced sample matter when doing logistic regression?",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_043",
+  "category": "duplicate",
+  "query": "Linear regression coefficients from covariance matrix",
+  "gold_answer_ids": [
+   "135210",
+   "135240"
+  ],
+  "duplicate_question_id": "138871",
+  "original_question_id": "135201",
+  "original_title": "Standard error of regression coefficient without raw data",
+  "title_jaccard": 0.091
+ },
+ {
+  "query_id": "dup_044",
+  "category": "duplicate",
+  "query": "In PCA, can the values in the principle component vectors which are close to zero be removed to see the important features?",
+  "gold_answer_ids": [
+   "27301",
+   "27310",
+   "141991",
+   "462568",
+   "472377",
+   "599889",
+   "599894"
+  ],
+  "duplicate_question_id": "139444",
+  "original_question_id": "27300",
+  "original_title": "Using principal component analysis (PCA) for feature selection",
+  "title_jaccard": 0.133
+ },
+ {
+  "query_id": "dup_045",
+  "category": "duplicate",
+  "query": "Within-group sum of squares of cluster",
+  "gold_answer_ids": [
+   "237811",
+   "237823"
+  ],
+  "duplicate_question_id": "140688",
+  "original_question_id": "237792",
+  "original_title": "Sums-of-Squares (total, between, within): how to compute them from a Distance Matrix?",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_046",
+  "category": "duplicate",
+  "query": "Why the principal components correspond to the eigenvalues?",
+  "gold_answer_ids": [
+   "2695",
+   "2697",
+   "2698",
+   "2700",
+   "2703",
+   "2706",
+   "2708",
+   "2716",
+   "6017",
+   "6271",
+   "15195",
+   "33654",
+   "35653",
+   "36080",
+   "36081",
+   "45521",
+   "52862",
+   "64411",
+   "74699",
+   "76690",
+   "81904",
+   "82427",
+   "140579",
+   "150978",
+   "185719",
+   "329695",
+   "380693"
+  ],
+  "duplicate_question_id": "144626",
+  "original_question_id": "2691",
+  "original_title": "Making sense of principal component analysis, eigenvectors & eigenvalues",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_047",
+  "category": "duplicate",
+  "query": "What does Density mean on Y-axis in qplot()?",
+  "gold_answer_ids": [
+   "133370",
+   "133381",
+   "133420",
+   "431835"
+  ],
+  "duplicate_question_id": "145813",
+  "original_question_id": "133369",
+  "original_title": "\"The total area underneath a probability density function is 1\" - relative to what?",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_048",
+  "category": "duplicate",
+  "query": "What is the best way to test normality for a very large sample size 15000?",
+  "gold_answer_ids": [
+   "92379"
+  ],
+  "duplicate_question_id": "159894",
+  "original_question_id": "92374",
+  "original_title": "Testing large dataset for normality - how and is it reliable?",
+  "title_jaccard": 0.167
+ },
+ {
+  "query_id": "dup_049",
+  "category": "duplicate",
+  "query": "Given two correlations in a 3 by 3 correlation matrix, what are allowed values for the third correlation?",
+  "gold_answer_ids": [
+   "5748",
+   "5751",
+   "5753",
+   "5756",
+   "5773",
+   "22522",
+   "238041",
+   "271859",
+   "526094"
+  ],
+  "duplicate_question_id": "160688",
+  "original_question_id": "5747",
+  "original_title": "If A and B are correlated with C, why are A and B not necessarily correlated?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_050",
+  "category": "duplicate",
+  "query": "Diagnostic accuracy test done using mada package. How can I compare the AUC of SROC curves?",
+  "gold_answer_ids": [
+   "358449",
+   "358598",
+   "381939"
+  ],
+  "duplicate_question_id": "167278",
+  "original_question_id": "358101",
+  "original_title": "Statistical significance (p-value) for comparing two classifiers with respect to (mean) ROC AUC, sensitivity and specificity",
+  "title_jaccard": 0.048
+ },
+ {
+  "query_id": "dup_051",
+  "category": "duplicate",
+  "query": "What is the general procedure or general rules for grouping factor levels?",
+  "gold_answer_ids": [
+   "237000",
+   "260958",
+   "298951",
+   "384952",
+   "384971",
+   "415304"
+  ],
+  "duplicate_question_id": "167697",
+  "original_question_id": "146907",
+  "original_title": "Principled way of collapsing categorical variables with many levels?",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_052",
+  "category": "duplicate",
+  "query": "How to interpret logistic regression output?",
+  "gold_answer_ids": [
+   "66453",
+   "66454",
+   "66459",
+   "366820"
+  ],
+  "duplicate_question_id": "171879",
+  "original_question_id": "66448",
+  "original_title": "Should covariates that are not statistically significant be 'kept in' when creating a model?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_053",
+  "category": "duplicate",
+  "query": "How can my regression coefficients be so far from the underlying model?",
+  "gold_answer_ids": [
+   "95952",
+   "277609",
+   "343156",
+   "422254"
+  ],
+  "duplicate_question_id": "177418",
+  "original_question_id": "95939",
+  "original_title": "How to interpret coefficients from a polynomial model fit?",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_054",
+  "category": "duplicate",
+  "query": "Why does the sum of residuals in regression through the origin need not be 0?",
+  "gold_answer_ids": [
+   "308598"
+  ],
+  "duplicate_question_id": "178563",
+  "original_question_id": "308539",
+  "original_title": "Do these residuals sum to zero?",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_055",
+  "category": "duplicate",
+  "query": "What is the name for this iterative regression method?",
+  "gold_answer_ids": [
+   "127043",
+   "231120"
+  ],
+  "duplicate_question_id": "185128",
+  "original_question_id": "127001",
+  "original_title": "Analysing the residuals themselves",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_056",
+  "category": "duplicate",
+  "query": "crossvalidation for forecasting sales",
+  "gold_answer_ids": [
+   "76378",
+   "76432"
+  ],
+  "duplicate_question_id": "185885",
+  "original_question_id": "76376",
+  "original_title": "How is Hyndman's explanation of proper Time Series Cross Validation different from Leave-One-Out?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_057",
+  "category": "duplicate",
+  "query": "Parametric vs nonparametric methods",
+  "gold_answer_ids": [
+   "163925",
+   "163928",
+   "163935",
+   "163948",
+   "163975",
+   "164023",
+   "164028",
+   "164031",
+   "164035",
+   "164038",
+   "164045",
+   "164055",
+   "164070",
+   "164234",
+   "427592"
+  ],
+  "duplicate_question_id": "186327",
+  "original_question_id": "163915",
+  "original_title": "Why would parametric statistics ever be preferred over nonparametric?",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_058",
+  "category": "duplicate",
+  "query": "Transformation methods : cumulative distribution function",
+  "gold_answer_ids": [
+   "199776",
+   "199777"
+  ],
+  "duplicate_question_id": "189239",
+  "original_question_id": "199772",
+  "original_title": "Probability density of sum of two beta random variables",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_059",
+  "category": "duplicate",
+  "query": "A strange ROC curve",
+  "gold_answer_ids": [
+   "56662",
+   "82109",
+   "307483"
+  ],
+  "duplicate_question_id": "191450",
+  "original_question_id": "54525",
+  "original_title": "ROC curve crossing the diagonal",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_060",
+  "category": "duplicate",
+  "query": "Distribution of samples from a uniform distribution",
+  "gold_answer_ids": [
+   "41471",
+   "41520",
+   "43075"
+  ],
+  "duplicate_question_id": "193373",
+  "original_question_id": "41467",
+  "original_title": "Consider the sum of $n$ uniform distributions on $[0,1]$, or $Z_n$. Why does the cusp in the PDF of $Z_n$ disappear for $n \\geq 3$?",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_061",
+  "category": "duplicate",
+  "query": "logistic regression - complete/quasi-separation",
+  "gold_answer_ids": [
+   "11110",
+   "11137",
+   "68917",
+   "72128",
+   "183763",
+   "187561",
+   "339065",
+   "535860",
+   "535873"
+  ],
+  "duplicate_question_id": "193419",
+  "original_question_id": "11109",
+  "original_title": "How to deal with perfect separation in logistic regression?",
+  "title_jaccard": 0.429
+ },
+ {
+  "query_id": "dup_062",
+  "category": "duplicate",
+  "query": "Comparing two groups with different size on multiple continuous variables",
+  "gold_answer_ids": [
+   "92007",
+   "276297"
+  ],
+  "duplicate_question_id": "193648",
+  "original_question_id": "92000",
+  "original_title": "Does one need to adjust for multiple comparisons when using MANOVA?",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_063",
+  "category": "duplicate",
+  "query": "direction of association (beta value) using lm in R",
+  "gold_answer_ids": [
+   "5138",
+   "311766"
+  ],
+  "duplicate_question_id": "198282",
+  "original_question_id": "5135",
+  "original_title": "Interpretation of R's lm() output",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_064",
+  "category": "duplicate",
+  "query": "Usage of AIC for comparing models",
+  "gold_answer_ids": [
+   "59249"
+  ],
+  "duplicate_question_id": "201770",
+  "original_question_id": "59135",
+  "original_title": "Can you compare AIC values as long as the models are based on the same dataset?",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_065",
+  "category": "duplicate",
+  "query": "Cointegration test with I(1) and I(0) variables",
+  "gold_answer_ids": [
+   "60539",
+   "135116",
+   "159532",
+   "187242"
+  ],
+  "duplicate_question_id": "202825",
+  "original_question_id": "60328",
+  "original_title": "Time series: one I(1) and one I(0) variable, should I use VAR/VEC, test for cointegration?",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_066",
+  "category": "duplicate",
+  "query": "Interpreting t-test results : Need a sanity check regarding t-statistic sign",
+  "gold_answer_ids": [
+   "244495"
+  ],
+  "duplicate_question_id": "207858",
+  "original_question_id": "244492",
+  "original_title": "Claim the superiority of a treatment in the context of a significant difference with a two-sided test",
+  "title_jaccard": 0.059
+ },
+ {
+  "query_id": "dup_067",
+  "category": "duplicate",
+  "query": "How to deal with implausible answers to filter questions?",
+  "gold_answer_ids": [
+   "21921"
+  ],
+  "duplicate_question_id": "211571",
+  "original_question_id": "21919",
+  "original_title": "How do I clean up inconsistent survey data?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_068",
+  "category": "duplicate",
+  "query": "How to fit a distribution of censored data?",
+  "gold_answer_ids": [
+   "83059"
+  ],
+  "duplicate_question_id": "211780",
+  "original_question_id": "83047",
+  "original_title": "Modelling when the dependent variable has a \"cut-off\"",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_069",
+  "category": "duplicate",
+  "query": "How to analyse paired data lacking pairing information?",
+  "gold_answer_ids": [
+   "25943",
+   "29840",
+   "44660",
+   "44976",
+   "99510",
+   "394590"
+  ],
+  "duplicate_question_id": "215769",
+  "original_question_id": "25941",
+  "original_title": "t-test for partially paired and partially unpaired data",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_070",
+  "category": "duplicate",
+  "query": "Paired t-test for repeated measurements, but with 2 missing samples.",
+  "gold_answer_ids": [
+   "25943",
+   "29840",
+   "44660",
+   "44976",
+   "99510",
+   "394590"
+  ],
+  "duplicate_question_id": "217535",
+  "original_question_id": "25941",
+  "original_title": "t-test for partially paired and partially unpaired data",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_071",
+  "category": "duplicate",
+  "query": "Principal Component Analysis handled multicolinearity in data",
+  "gold_answer_ids": [
+   "2695",
+   "2697",
+   "2698",
+   "2700",
+   "2703",
+   "2706",
+   "2708",
+   "2716",
+   "6017",
+   "6271",
+   "15195",
+   "33654",
+   "35653",
+   "36080",
+   "36081",
+   "45521",
+   "52862",
+   "64411",
+   "74699",
+   "76690",
+   "81904",
+   "82427",
+   "140579",
+   "150978",
+   "185719",
+   "329695",
+   "380693"
+  ],
+  "duplicate_question_id": "217568",
+  "original_question_id": "2691",
+  "original_title": "Making sense of principal component analysis, eigenvectors & eigenvalues",
+  "title_jaccard": 0.3
+ },
+ {
+  "query_id": "dup_072",
+  "category": "duplicate",
+  "query": "Mahalanobis distance: What if S is not invertible?",
+  "gold_answer_ids": [
+   "49913",
+   "49914",
+   "377011"
+  ],
+  "duplicate_question_id": "218619",
+  "original_question_id": "49905",
+  "original_title": "Ways to measure distance from multivariate Gaussian (Mahalanobis distance)",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_073",
+  "category": "duplicate",
+  "query": "how do you calculate CI in R and explain the method?",
+  "gold_answer_ids": [
+   "29991"
+  ],
+  "duplicate_question_id": "222763",
+  "original_question_id": "29981",
+  "original_title": "Should confidence intervals for linear regression coefficients be based on the normal or $t$ distribution?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_074",
+  "category": "duplicate",
+  "query": "How to reduce variables in logistic regression?",
+  "gold_answer_ids": [
+   "398639",
+   "398641",
+   "398708"
+  ],
+  "duplicate_question_id": "224614",
+  "original_question_id": "398638",
+  "original_title": "How to reduce predictors the right way for a logistic regression model",
+  "title_jaccard": 0.375
+ },
+ {
+  "query_id": "dup_075",
+  "category": "duplicate",
+  "query": "How to Deal with Large Number of Dummy Variables in Machine Learning?",
+  "gold_answer_ids": [
+   "237000",
+   "260958",
+   "298951",
+   "384952",
+   "384971",
+   "415304"
+  ],
+  "duplicate_question_id": "230636",
+  "original_question_id": "146907",
+  "original_title": "Principled way of collapsing categorical variables with many levels?",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_076",
+  "category": "duplicate",
+  "query": "In boosting, if the base learner is a linear model, does the final model is just a simple linear model?",
+  "gold_answer_ids": [
+   "186974",
+   "336568",
+   "523563"
+  ],
+  "duplicate_question_id": "231286",
+  "original_question_id": "186966",
+  "original_title": "Gradient Boosting for Linear Regression - why does it not work?",
+  "title_jaccard": 0.154
+ },
+ {
+  "query_id": "dup_077",
+  "category": "duplicate",
+  "query": "Conditional probability for Gaussian",
+  "gold_answer_ids": [
+   "139530"
+  ],
+  "duplicate_question_id": "231293",
+  "original_question_id": "139522",
+  "original_title": "completing the square for Gaussian multivariate estimation",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_078",
+  "category": "duplicate",
+  "query": "High Level Elementary Statistics Textbook",
+  "gold_answer_ids": [
+   "415",
+   "417",
+   "437",
+   "439",
+   "1032",
+   "1666"
+  ],
+  "duplicate_question_id": "232662",
+  "original_question_id": "414",
+  "original_title": "Introduction to statistics for mathematicians",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_079",
+  "category": "duplicate",
+  "query": "How to interpret ggbiplot() visualization of PCA in R?",
+  "gold_answer_ids": [
+   "2039",
+   "2040"
+  ],
+  "duplicate_question_id": "232941",
+  "original_question_id": "2038",
+  "original_title": "Interpretation of biplots in principal components analysis",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_080",
+  "category": "duplicate",
+  "query": "Are canonical link functions and link functions the same thing?",
+  "gold_answer_ids": [
+   "40879",
+   "40880",
+   "349177",
+   "350540"
+  ],
+  "duplicate_question_id": "233161",
+  "original_question_id": "40876",
+  "original_title": "What is the difference between a \"link function\" and a \"canonical link function\" for GLM",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_081",
+  "category": "duplicate",
+  "query": "Data set with high imbalance and extremely low frequency of the minority class",
+  "gold_answer_ids": [
+   "235810",
+   "235812",
+   "235817",
+   "235822",
+   "235824",
+   "235940",
+   "477263"
+  ],
+  "duplicate_question_id": "234477",
+  "original_question_id": "235808",
+  "original_title": "Binary classification with strongly unbalanced classes",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_082",
+  "category": "duplicate",
+  "query": "What is the justification for a Chi Squared test to assume Chi Squared distribution?",
+  "gold_answer_ids": [
+   "112549",
+   "380631"
+  ],
+  "duplicate_question_id": "234673",
+  "original_question_id": "112545",
+  "original_title": "How does Pearson's Chi Squared Statistic approximate a Chi Squared Distribution",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_083",
+  "category": "duplicate",
+  "query": "K-means clustering: is data set standardization strongly advised?",
+  "gold_answer_ids": [
+   "21223",
+   "21226"
+  ],
+  "duplicate_question_id": "237164",
+  "original_question_id": "21222",
+  "original_title": "Are mean normalization and feature scaling needed for k-means clustering?",
+  "title_jaccard": 0.167
+ },
+ {
+  "query_id": "dup_084",
+  "category": "duplicate",
+  "query": "Is the LogSumExp trick really necessary for Naive Bayes?",
+  "gold_answer_ids": [
+   "105617",
+   "253319",
+   "455021"
+  ],
+  "duplicate_question_id": "238540",
+  "original_question_id": "105602",
+  "original_title": "Example of how the log-sum-exp trick works in Naive Bayes",
+  "title_jaccard": 0.273
+ },
+ {
+  "query_id": "dup_085",
+  "category": "duplicate",
+  "query": "What to do with a very big sample size? (effect size)",
+  "gold_answer_ids": [
+   "2517",
+   "2518",
+   "2519",
+   "2522",
+   "2528",
+   "2531",
+   "2767",
+   "2771",
+   "2793",
+   "11946",
+   "66236",
+   "214863",
+   "238283",
+   "296343",
+   "438529",
+   "455514"
+  ],
+  "duplicate_question_id": "238549",
+  "original_question_id": "2516",
+  "original_title": "Are large data sets inappropriate for hypothesis testing?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_086",
+  "category": "duplicate",
+  "query": "Cross validation step by step description",
+  "gold_answer_ids": [
+   "1828",
+   "1830",
+   "1840",
+   "1854",
+   "1933"
+  ],
+  "duplicate_question_id": "239414",
+  "original_question_id": "1826",
+  "original_title": "Cross-Validation in plain english?",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_087",
+  "category": "duplicate",
+  "query": "textbook example of KL Divergence",
+  "gold_answer_ids": [
+   "188904",
+   "188907",
+   "189750",
+   "189758",
+   "383213"
+  ],
+  "duplicate_question_id": "248610",
+  "original_question_id": "188903",
+  "original_title": "Intuition on the Kullback–Leibler (KL) Divergence",
+  "title_jaccard": 0.286
+ },
+ {
+  "query_id": "dup_088",
+  "category": "duplicate",
+  "query": "Approximate likelihood of covariance matrix by bootstrapping?",
+  "gold_answer_ids": [
+   "47255",
+   "54855",
+   "158774"
+  ],
+  "duplicate_question_id": "248844",
+  "original_question_id": "47253",
+  "original_title": "Questions on parametric and non-parametric bootstrap",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_089",
+  "category": "duplicate",
+  "query": "How to approximate standard deviation with summarized stats",
+  "gold_answer_ids": [
+   "10445",
+   "297042",
+   "642770"
+  ],
+  "duplicate_question_id": "251212",
+  "original_question_id": "10441",
+  "original_title": "How to calculate the variance of a partition of variables",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_090",
+  "category": "duplicate",
+  "query": "Training a neural network (R)",
+  "gold_answer_ids": [
+   "352037",
+   "352190",
+   "352195",
+   "352298",
+   "353588",
+   "449758",
+   "453789",
+   "478152",
+   "585623"
+  ],
+  "duplicate_question_id": "254042",
+  "original_question_id": "352036",
+  "original_title": "What should I do when my neural network doesn't learn?",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_091",
+  "category": "duplicate",
+  "query": "SVM: intuition behind maximizing the margin",
+  "gold_answer_ids": [
+   "23392",
+   "58216",
+   "254658",
+   "260105",
+   "353605"
+  ],
+  "duplicate_question_id": "254108",
+  "original_question_id": "23391",
+  "original_title": "How does a Support Vector Machine (SVM) work?",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_092",
+  "category": "duplicate",
+  "query": "why is the variance of t-distribution with 1 and 2 degrees of freedom undefined while these distributions can be drawn?",
+  "gold_answer_ids": [
+   "36028",
+   "36031",
+   "36037",
+   "36038",
+   "36131",
+   "36142",
+   "40898",
+   "84351"
+  ],
+  "duplicate_question_id": "255752",
+  "original_question_id": "36027",
+  "original_title": "Why does the Cauchy distribution have no mean?",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_093",
+  "category": "duplicate",
+  "query": "Calculate posterior from normal prior and some observations",
+  "gold_answer_ids": [
+   "237041",
+   "237056",
+   "237109"
+  ],
+  "duplicate_question_id": "255867",
+  "original_question_id": "237037",
+  "original_title": "Bayesian updating with new data",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_094",
+  "category": "duplicate",
+  "query": "interpreting coefficients with binary dependent and independent variables",
+  "gold_answer_ids": [
+   "182021"
+  ],
+  "duplicate_question_id": "256275",
+  "original_question_id": "181996",
+  "original_title": "Logistic regression interpretation",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_095",
+  "category": "duplicate",
+  "query": "How do I know what side is skewed?",
+  "gold_answer_ids": [
+   "101290",
+   "185070",
+   "343614",
+   "367733"
+  ],
+  "duplicate_question_id": "259093",
+  "original_question_id": "101274",
+  "original_title": "How to interpret a QQ plot?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_096",
+  "category": "duplicate",
+  "query": "Deep Learning Book - deriving sigmoid units for Bernoulli output",
+  "gold_answer_ids": [
+   "269640",
+   "361267",
+   "394287",
+   "561437"
+  ],
+  "duplicate_question_id": "260641",
+  "original_question_id": "269575",
+  "original_title": "Motivating sigmoid output units in neural networks starting with unnormalized log probabilities linear in $z=w^Th+b$ and $\\phi(z)$",
+  "title_jaccard": 0.167
+ },
+ {
+  "query_id": "dup_097",
+  "category": "duplicate",
+  "query": "Adding more features improves the variance explained by PCA but the prediction model performs worse",
+  "gold_answer_ids": [
+   "141911",
+   "141946",
+   "141962",
+   "142743",
+   "288079"
+  ],
+  "duplicate_question_id": "261819",
+  "original_question_id": "141864",
+  "original_title": "How can top principal components retain the predictive power on a dependent variable (or even lead to better predictions)?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_098",
+  "category": "duplicate",
+  "query": "Confidence interval deeper explanation?",
+  "gold_answer_ids": [
+   "6654",
+   "6669",
+   "6672",
+   "6714",
+   "6801",
+   "23031",
+   "24583",
+   "259314",
+   "285704",
+   "463382",
+   "502199",
+   "506408"
+  ],
+  "duplicate_question_id": "262976",
+  "original_question_id": "6652",
+  "original_title": "What, precisely, is a confidence interval?",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_099",
+  "category": "duplicate",
+  "query": "Multiple Regression - Significant model but one variable does not significantly predict the behaviour.",
+  "gold_answer_ids": [
+   "3553",
+   "3555",
+   "3557",
+   "14502",
+   "14510",
+   "14525",
+   "14528",
+   "33819",
+   "33833",
+   "626860"
+  ],
+  "duplicate_question_id": "263253",
+  "original_question_id": "3549",
+  "original_title": "Why is it possible to get significant F statistic (p<.001) but non-significant regressor t-tests?",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_100",
+  "category": "duplicate",
+  "query": "Why should boostrap sample size equal the original sample size?",
+  "gold_answer_ids": [
+   "268162",
+   "620832"
+  ],
+  "duplicate_question_id": "263710",
+  "original_question_id": "268024",
+  "original_title": "Choosing the number of bootstrap resamples",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_101",
+  "category": "duplicate",
+  "query": "VC dimension upper bound for Random Forest",
+  "gold_answer_ids": [
+   "231812",
+   "501313"
+  ],
+  "duplicate_question_id": "265416",
+  "original_question_id": "231089",
+  "original_title": "What is the VC dimension of a decision tree?",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_102",
+  "category": "duplicate",
+  "query": "Generating correlated uniform random variable with R",
+  "gold_answer_ids": [
+   "143271",
+   "143280"
+  ],
+  "duplicate_question_id": "265520",
+  "original_question_id": "31771",
+  "original_title": "Generate three correlated uniformly-distributed random variables",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_103",
+  "category": "duplicate",
+  "query": "Variable changes from not significant to significant, don't know why, please help",
+  "gold_answer_ids": [
+   "28476",
+   "28493",
+   "80579",
+   "133115",
+   "524081"
+  ],
+  "duplicate_question_id": "265970",
+  "original_question_id": "28474",
+  "original_title": "How can adding a 2nd IV make the 1st IV significant?",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_104",
+  "category": "duplicate",
+  "query": "Histograms for severely skewed data",
+  "gold_answer_ids": [
+   "145499"
+  ],
+  "duplicate_question_id": "267961",
+  "original_question_id": "145497",
+  "original_title": "Comparing and visualising highly skewed distributions",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_105",
+  "category": "duplicate",
+  "query": "What's the difference between multivariate regression and univariate regression?",
+  "gold_answer_ids": [
+   "229710"
+  ],
+  "duplicate_question_id": "268226",
+  "original_question_id": "229700",
+  "original_title": "Defining a univariate regression",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_106",
+  "category": "duplicate",
+  "query": "Using a t-test with only 2 discrete values (without a mean)",
+  "gold_answer_ids": [
+   "9567",
+   "9569",
+   "9571",
+   "123548"
+  ],
+  "duplicate_question_id": "269245",
+  "original_question_id": "9561",
+  "original_title": "Checking if two Poisson samples have the same mean",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_107",
+  "category": "duplicate",
+  "query": "How to take population size into account when running a Poisson regression?",
+  "gold_answer_ids": [
+   "11183"
+  ],
+  "duplicate_question_id": "270677",
+  "original_question_id": "11182",
+  "original_title": "When to use an offset in a Poisson regression?",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_108",
+  "category": "duplicate",
+  "query": "How to prove biased estimator with SVD of X",
+  "gold_answer_ids": [
+   "220324"
+  ],
+  "duplicate_question_id": "271445",
+  "original_question_id": "220243",
+  "original_title": "The proof of shrinking coefficients using ridge regression through \"spectral decomposition\"",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_109",
+  "category": "duplicate",
+  "query": "Why score test, Wald test, Likelihood Ratio Test etc?",
+  "gold_answer_ids": [
+   "144608"
+  ],
+  "duplicate_question_id": "273068",
+  "original_question_id": "144603",
+  "original_title": "Why do my p-values differ between logistic regression output, chi-squared test, and the confidence interval for the OR?",
+  "title_jaccard": 0.067
+ },
+ {
+  "query_id": "dup_110",
+  "category": "duplicate",
+  "query": "How do PCA/SVD Decorrelate the variables",
+  "gold_answer_ids": [
+   "134283",
+   "240492",
+   "299383",
+   "612674",
+   "635748"
+  ],
+  "duplicate_question_id": "275692",
+  "original_question_id": "134282",
+  "original_title": "Relationship between SVD and PCA. How to use SVD to perform PCA?",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_111",
+  "category": "duplicate",
+  "query": "Derivation of odds ratios from logit equation parameters?",
+  "gold_answer_ids": [
+   "133633"
+  ],
+  "duplicate_question_id": "279433",
+  "original_question_id": "133623",
+  "original_title": "Help me understand adjusted odds ratio in logistic regression",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_112",
+  "category": "duplicate",
+  "query": "When can likelihood be interpreted as probability function?",
+  "gold_answer_ids": [
+   "2642",
+   "2645",
+   "2646",
+   "2647",
+   "2649",
+   "2659",
+   "56035",
+   "183885",
+   "312148",
+   "415098",
+   "434821",
+   "522513"
+  ],
+  "duplicate_question_id": "280097",
+  "original_question_id": "2641",
+  "original_title": "What is the difference between \"likelihood\" and \"probability\"?",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_113",
+  "category": "duplicate",
+  "query": "How to infer \"groupings\" of data points separated alone one dimension?",
+  "gold_answer_ids": [
+   "67586",
+   "161677"
+  ],
+  "duplicate_question_id": "282522",
+  "original_question_id": "67571",
+  "original_title": "How can I group numerical data into naturally forming \"brackets\"? (e.g. income)",
+  "title_jaccard": 0.067
+ },
+ {
+  "query_id": "dup_114",
+  "category": "duplicate",
+  "query": "Can the variance of a continuous random variable with known distribution be impossible to find?",
+  "gold_answer_ids": [
+   "91515",
+   "241217",
+   "324353",
+   "410325",
+   "472380",
+   "473249",
+   "622494",
+   "622495"
+  ],
+  "duplicate_question_id": "283569",
+  "original_question_id": "91512",
+  "original_title": "How can a distribution have infinite mean and variance?",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_115",
+  "category": "duplicate",
+  "query": "How does a decision tree split on a categorical variable?",
+  "gold_answer_ids": [
+   "18005"
+  ],
+  "duplicate_question_id": "283744",
+  "original_question_id": "18004",
+  "original_title": "Difference in implementation of binary splits in decision trees",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_116",
+  "category": "duplicate",
+  "query": "How to transform a dataset so that it has a given mean and standard deviation?",
+  "gold_answer_ids": [
+   "46431",
+   "459972"
+  ],
+  "duplicate_question_id": "284166",
+  "original_question_id": "46429",
+  "original_title": "Transform Data to Desired Mean and Standard Deviation",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_117",
+  "category": "duplicate",
+  "query": "How to read multiple linear regression coefficients for dummy variables in Python?",
+  "gold_answer_ids": [
+   "120035",
+   "288022"
+  ],
+  "duplicate_question_id": "285382",
+  "original_question_id": "120030",
+  "original_title": "Interpretation of betas when there are multiple categorical variables",
+  "title_jaccard": 0.167
+ },
+ {
+  "query_id": "dup_118",
+  "category": "duplicate",
+  "query": "How to use a one-to-one mapping to transform the support of K-dimensional Dirichlet distribution to K-1 dimensional Euclidean space?",
+  "gold_answer_ids": [
+   "259223",
+   "270203",
+   "270338"
+  ],
+  "duplicate_question_id": "289308",
+  "original_question_id": "259208",
+  "original_title": "How to perform isometric log-ratio transformation",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_119",
+  "category": "duplicate",
+  "query": "purpose of using quasi likelihood",
+  "gold_answer_ids": [
+   "65049"
+  ],
+  "duplicate_question_id": "290873",
+  "original_question_id": "62939",
+  "original_title": "GEE, quasi-likelihood and what it generalizes",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_120",
+  "category": "duplicate",
+  "query": "Does ordering matter for logistic regression features (Titanic problem on Kaggle)?",
+  "gold_answer_ids": [
+   "187889",
+   "187897",
+   "188124"
+  ],
+  "duplicate_question_id": "295068",
+  "original_question_id": "187881",
+  "original_title": "What is the correct way to use train, validation and test set when comparing classifiers?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_121",
+  "category": "duplicate",
+  "query": "Can you generalize a function?",
+  "gold_answer_ids": [
+   "73958",
+   "77912",
+   "84217",
+   "87958",
+   "271016",
+   "450344",
+   "494607",
+   "521997"
+  ],
+  "duplicate_question_id": "298230",
+  "original_question_id": "69237",
+  "original_title": "Flexible and inflexible models in machine learning",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_122",
+  "category": "duplicate",
+  "query": "How to check significant change in the actual population, not sample",
+  "gold_answer_ids": [
+   "2629",
+   "2630",
+   "2657",
+   "2663",
+   "219647"
+  ],
+  "duplicate_question_id": "298737",
+  "original_question_id": "2628",
+  "original_title": "Statistical inference when the sample \"is\" the population",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_123",
+  "category": "duplicate",
+  "query": "Derive t-distribution PDF kernel from its definition",
+  "gold_answer_ids": [
+   "151861",
+   "151879",
+   "151969"
+  ],
+  "duplicate_question_id": "302363",
+  "original_question_id": "151854",
+  "original_title": "A normal divided by the $\\sqrt{\\chi^2(s)/s}$ gives you a t-distribution -- proof",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_124",
+  "category": "duplicate",
+  "query": "Finding residual and error term of a regression model",
+  "gold_answer_ids": [
+   "193263"
+  ],
+  "duplicate_question_id": "304927",
+  "original_question_id": "193262",
+  "original_title": "Definition of residuals versus prediction errors?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_125",
+  "category": "duplicate",
+  "query": "Sampling from conditional distribution using copula",
+  "gold_answer_ids": [
+   "239957"
+  ],
+  "duplicate_question_id": "304992",
+  "original_question_id": "239820",
+  "original_title": "Sampling from copula given a particular value of marginal",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_126",
+  "category": "duplicate",
+  "query": "Origin of \"machine\" in SVM, GBM etc",
+  "gold_answer_ids": [
+   "263682",
+   "263708",
+   "305988"
+  ],
+  "duplicate_question_id": "305981",
+  "original_question_id": "261041",
+  "original_title": "What does the \"machine\" in \"support vector machine\" and \"restricted Boltzmann machine\" mean?",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_127",
+  "category": "duplicate",
+  "query": "log transformation vs square root transformation, Can I do both?",
+  "gold_answer_ids": [
+   "4833"
+  ],
+  "duplicate_question_id": "306177",
+  "original_question_id": "4831",
+  "original_title": "Regression: Transforming Variables",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_128",
+  "category": "duplicate",
+  "query": "Time series: Getting from monthly to semi-annually data by summing - how to determine the forecast interval?",
+  "gold_answer_ids": [
+   "59070",
+   "59180"
+  ],
+  "duplicate_question_id": "306420",
+  "original_question_id": "59065",
+  "original_title": "Forecast total for a year given monthly time series",
+  "title_jaccard": 0.286
+ },
+ {
+  "query_id": "dup_129",
+  "category": "duplicate",
+  "query": "linear unbiased estimator alternative to OLS",
+  "gold_answer_ids": [
+   "153356"
+  ],
+  "duplicate_question_id": "315242",
+  "original_question_id": "153348",
+  "original_title": "Other unbiased estimators than the BLUE (OLS solution) for linear models",
+  "title_jaccard": 0.273
+ },
+ {
+  "query_id": "dup_130",
+  "category": "duplicate",
+  "query": "Linear Mixed-Effects Models (lmer function in R) - Statistical significance?",
+  "gold_answer_ids": [
+   "22993",
+   "22997",
+   "22998",
+   "23014",
+   "33687",
+   "33693",
+   "138720",
+   "290618",
+   "412914",
+   "531485",
+   "554436"
+  ],
+  "duplicate_question_id": "318506",
+  "original_question_id": "22988",
+  "original_title": "How to obtain the p-value (check significance) of an effect in a lme4 mixed model?",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_131",
+  "category": "duplicate",
+  "query": "P-value for t test in GLM",
+  "gold_answer_ids": [
+   "56083",
+   "289138"
+  ],
+  "duplicate_question_id": "324188",
+  "original_question_id": "56066",
+  "original_title": "Wald test in regression (OLS and GLMs): t- vs. z-distribution",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_132",
+  "category": "duplicate",
+  "query": "Logistic regression normality and homoscedasticity",
+  "gold_answer_ids": [
+   "291235"
+  ],
+  "duplicate_question_id": "324423",
+  "original_question_id": "291127",
+  "original_title": "Heteroskedasticity in logistic regression",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_133",
+  "category": "duplicate",
+  "query": "Strong pattern on residual plot (simple linear regression in R)",
+  "gold_answer_ids": [
+   "33167",
+   "33169",
+   "33170",
+   "33268"
+  ],
+  "duplicate_question_id": "333058",
+  "original_question_id": "33165",
+  "original_title": "Diagonal straight lines in residuals vs fitted values plot for multiple regression",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_134",
+  "category": "duplicate",
+  "query": "Where do the values for t tables come from?",
+  "gold_answer_ids": [
+   "394983"
+  ],
+  "duplicate_question_id": "333260",
+  "original_question_id": "394978",
+  "original_title": "How to approximate the student-t CDF at a point without the hypergeometric function?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_135",
+  "category": "duplicate",
+  "query": "automatic determination of the correct number of required clusters in text mining using R",
+  "gold_answer_ids": [
+   "23473",
+   "23474",
+   "23475",
+   "23476",
+   "23477",
+   "23478",
+   "23525",
+   "59523",
+   "185737",
+   "215148",
+   "447394"
+  ],
+  "duplicate_question_id": "333454",
+  "original_question_id": "23472",
+  "original_title": "How to decide on the correct number of clusters?",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_136",
+  "category": "duplicate",
+  "query": "Estimate parameters from truncated normal sample",
+  "gold_answer_ids": [
+   "49446",
+   "49450",
+   "49456"
+  ],
+  "duplicate_question_id": "333804",
+  "original_question_id": "49443",
+  "original_title": "How to model this odd-shaped distribution (almost a reverse-J)",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_137",
+  "category": "duplicate",
+  "query": "is this a correct way of using cross validation",
+  "gold_answer_ids": [
+   "187889",
+   "187897",
+   "188124"
+  ],
+  "duplicate_question_id": "333914",
+  "original_question_id": "187881",
+  "original_title": "What is the correct way to use train, validation and test set when comparing classifiers?",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_138",
+  "category": "duplicate",
+  "query": "The Sums of squares in 3 way Anova in R output has changed as the order of the variables in the modes changes",
+  "gold_answer_ids": [
+   "212236",
+   "213358"
+  ],
+  "duplicate_question_id": "337171",
+  "original_question_id": "13241",
+  "original_title": "The order of variables in ANOVA matters, doesn't it?",
+  "title_jaccard": 0.231
+ },
+ {
+  "query_id": "dup_139",
+  "category": "duplicate",
+  "query": "When should one use the Welch's T-test?",
+  "gold_answer_ids": [
+   "309",
+   "331",
+   "796",
+   "804",
+   "2761",
+   "2926",
+   "287627",
+   "594450"
+  ],
+  "duplicate_question_id": "341237",
+  "original_question_id": "305",
+  "original_title": "When conducting a t-test why would one prefer to assume (or test for) equal variances rather than always use a Welch approximation of the df?",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_140",
+  "category": "duplicate",
+  "query": "Cannot understand this residuals plot in r",
+  "gold_answer_ids": [
+   "76227",
+   "76228"
+  ],
+  "duplicate_question_id": "341297",
+  "original_question_id": "76226",
+  "original_title": "Interpreting the residuals vs. fitted values plot for verifying the assumptions of a linear model",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_141",
+  "category": "duplicate",
+  "query": "Best Graph for Comparing Data with a Nominal DV and Nominal IV?",
+  "gold_answer_ids": [
+   "147797",
+   "147868",
+   "158024",
+   "158313",
+   "577033"
+  ],
+  "duplicate_question_id": "341778",
+  "original_question_id": "147721",
+  "original_title": "Which is the best visualization for contingency tables?",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_142",
+  "category": "duplicate",
+  "query": "Calculating the maximum likelihood estimate for a binomial parameter",
+  "gold_answer_ids": [
+   "149215",
+   "149217",
+   "312321",
+   "353309"
+  ],
+  "duplicate_question_id": "345230",
+  "original_question_id": "149202",
+  "original_title": "Maximum likelihood estimation of p in a Binomial sample",
+  "title_jaccard": 0.375
+ },
+ {
+  "query_id": "dup_143",
+  "category": "duplicate",
+  "query": "Have doubt in Summary function R?",
+  "gold_answer_ids": [
+   "134239",
+   "294551"
+  ],
+  "duplicate_question_id": "346132",
+  "original_question_id": "134229",
+  "original_title": "Finding Quartiles in R",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_144",
+  "category": "duplicate",
+  "query": "How to apply standardization when using the model to predict (not testing phase)?",
+  "gold_answer_ids": [
+   "27632",
+   "27634",
+   "27659",
+   "346195"
+  ],
+  "duplicate_question_id": "350714",
+  "original_question_id": "27627",
+  "original_title": "Normalization prior to cross-validation",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_145",
+  "category": "duplicate",
+  "query": "Coefficient of variation for nonparametric data",
+  "gold_answer_ids": [
+   "169219",
+   "169224"
+  ],
+  "duplicate_question_id": "351404",
+  "original_question_id": "169213",
+  "original_title": "Is there a non-parametric Coefficient of Variation?",
+  "title_jaccard": 0.286
+ },
+ {
+  "query_id": "dup_146",
+  "category": "duplicate",
+  "query": "Keras accuracy not affected by any change in model",
+  "gold_answer_ids": [
+   "352037",
+   "352190",
+   "352195",
+   "352298",
+   "353588",
+   "449758",
+   "453789",
+   "478152",
+   "585623"
+  ],
+  "duplicate_question_id": "359847",
+  "original_question_id": "352036",
+  "original_title": "What should I do when my neural network doesn't learn?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_147",
+  "category": "duplicate",
+  "query": "What is the purpose of dimension reduction in classification?",
+  "gold_answer_ids": [
+   "142740",
+   "142747"
+  ],
+  "duplicate_question_id": "359984",
+  "original_question_id": "142557",
+  "original_title": "Is dimensionality reduction almost always useful for classification?",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_148",
+  "category": "duplicate",
+  "query": "Test of equality of means if the data is from poisson distribution",
+  "gold_answer_ids": [
+   "9567",
+   "9569",
+   "9571",
+   "123548"
+  ],
+  "duplicate_question_id": "361008",
+  "original_question_id": "9561",
+  "original_title": "Checking if two Poisson samples have the same mean",
+  "title_jaccard": 0.154
+ },
+ {
+  "query_id": "dup_149",
+  "category": "duplicate",
+  "query": "Is a T-test appropriate for comparing two monthly data sets of mean values where one set is a subset of the other?",
+  "gold_answer_ids": [
+   "19333",
+   "19334",
+   "332916",
+   "391555",
+   "542247",
+   "587372"
+  ],
+  "duplicate_question_id": "367317",
+  "original_question_id": "19103",
+  "original_title": "How to statistically compare two time series?",
+  "title_jaccard": 0.056
+ },
+ {
+  "query_id": "dup_150",
+  "category": "duplicate",
+  "query": "How do you cross-validate moving time predictions?",
+  "gold_answer_ids": [
+   "14107",
+   "14109",
+   "243201",
+   "268847",
+   "414664"
+  ],
+  "duplicate_question_id": "372369",
+  "original_question_id": "14099",
+  "original_title": "Using k-fold cross-validation for time-series model selection",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_151",
+  "category": "duplicate",
+  "query": "When and when not to use activation function between input layer and hidden layer?",
+  "gold_answer_ids": [
+   "362877"
+  ],
+  "duplicate_question_id": "374562",
+  "original_question_id": "362362",
+  "original_title": "is there any diffrence to use nonlinear or liner activation function in single hidden layer network",
+  "title_jaccard": 0.308
+ },
+ {
+  "query_id": "dup_152",
+  "category": "duplicate",
+  "query": "Obtaining Standard Errors in Optim() in R",
+  "gold_answer_ids": [
+   "361515",
+   "368510"
+  ],
+  "duplicate_question_id": "381549",
+  "original_question_id": "222233",
+  "original_title": "Residual standard error difference between optim and glm",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_153",
+  "category": "duplicate",
+  "query": "Proof of NOT initialization of weights to zero",
+  "gold_answer_ids": [
+   "45092",
+   "45260"
+  ],
+  "duplicate_question_id": "383362",
+  "original_question_id": "45087",
+  "original_title": "Why doesn't backpropagation work when you initialize the weights the same value?",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_154",
+  "category": "duplicate",
+  "query": "Question about Validation Set for hyperparameter tuning",
+  "gold_answer_ids": [
+   "254624"
+  ],
+  "duplicate_question_id": "383969",
+  "original_question_id": "254612",
+  "original_title": "How to obtain optimal hyperparameters after nested cross validation?",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_155",
+  "category": "duplicate",
+  "query": "biological basis for excluding values outside 3 standard deviations from the mean?",
+  "gold_answer_ids": [
+   "38003",
+   "38025",
+   "38027",
+   "38050"
+  ],
+  "duplicate_question_id": "385263",
+  "original_question_id": "38001",
+  "original_title": "Detecting outliers using standard deviations",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_156",
+  "category": "duplicate",
+  "query": "Conflicting \"facts\" about the likelihood employed in Bayes theorem",
+  "gold_answer_ids": [
+   "224039",
+   "224041",
+   "224299",
+   "224418",
+   "224623"
+  ],
+  "duplicate_question_id": "385560",
+  "original_question_id": "224037",
+  "original_title": "Wikipedia entry on likelihood seems ambiguous",
+  "title_jaccard": 0.091
+ },
+ {
+  "query_id": "dup_157",
+  "category": "duplicate",
+  "query": "How do I determine the likelihood of a single measurement coming from a known distribution?",
+  "gold_answer_ids": [
+   "44476"
+  ],
+  "duplicate_question_id": "386582",
+  "original_question_id": "44475",
+  "original_title": "Is there a statistical test to compare two samples of size 1 and 3?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_158",
+  "category": "duplicate",
+  "query": "non-parametric tests for repeated observations",
+  "gold_answer_ids": [
+   "160341",
+   "160857",
+   "161872"
+  ],
+  "duplicate_question_id": "386889",
+  "original_question_id": "160335",
+  "original_title": "Is there a two-way Friedman's test?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_159",
+  "category": "duplicate",
+  "query": "Is the critical t-statistic value always 1.96 for the standard normal distribution?",
+  "gold_answer_ids": [
+   "56083",
+   "289138"
+  ],
+  "duplicate_question_id": "388549",
+  "original_question_id": "56066",
+  "original_title": "Wald test in regression (OLS and GLMs): t- vs. z-distribution",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_160",
+  "category": "duplicate",
+  "query": "Adjust thresholds in multi-class classification",
+  "gold_answer_ids": [
+   "312124",
+   "312223",
+   "319010",
+   "400597"
+  ],
+  "duplicate_question_id": "388552",
+  "original_question_id": "312119",
+  "original_title": "Reduce Classification Probability Threshold",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_161",
+  "category": "duplicate",
+  "query": "What is the maximum likelihood for this distribution(received signal)?",
+  "gold_answer_ids": [
+   "125116"
+  ],
+  "duplicate_question_id": "390244",
+  "original_question_id": "124576",
+  "original_title": "Deriving the maximum likelihood for the parameters in linear regression",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_162",
+  "category": "duplicate",
+  "query": "Why is L2 regression good for handling multicollinearity?",
+  "gold_answer_ids": [
+   "119708",
+   "119759",
+   "197364"
+  ],
+  "duplicate_question_id": "395145",
+  "original_question_id": "118712",
+  "original_title": "Why does ridge estimate become better than OLS by adding a constant to the diagonal?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_163",
+  "category": "duplicate",
+  "query": "change a categorical variable to a numeric variable in Stata",
+  "gold_answer_ids": [
+   "395160",
+   "395161"
+  ],
+  "duplicate_question_id": "395544",
+  "original_question_id": "395152",
+  "original_title": "Calculate E[X] from incomplete data?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_164",
+  "category": "duplicate",
+  "query": "How to test if regression coefficient = 1",
+  "gold_answer_ids": [
+   "180480",
+   "180497"
+  ],
+  "duplicate_question_id": "396168",
+  "original_question_id": "180478",
+  "original_title": "One-tailed F-test with one restriction",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_165",
+  "category": "duplicate",
+  "query": "At what scale to plot variables in different units?",
+  "gold_answer_ids": [
+   "19434",
+   "19440",
+   "19468",
+   "387597"
+  ],
+  "duplicate_question_id": "396912",
+  "original_question_id": "19426",
+  "original_title": "Scaling data that are on different orders of magnitude for plotting",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_166",
+  "category": "duplicate",
+  "query": "If a study indicates no correlation between two variables, does it also indicate a lack of casual relationship?",
+  "gold_answer_ids": [
+   "26302",
+   "26304",
+   "26306",
+   "26318",
+   "26370",
+   "301823",
+   "388743",
+   "555317",
+   "616395"
+  ],
+  "duplicate_question_id": "397928",
+  "original_question_id": "26300",
+  "original_title": "Does causation imply correlation?",
+  "title_jaccard": 0.071
+ },
+ {
+  "query_id": "dup_167",
+  "category": "duplicate",
+  "query": "Multiclass Segmentation Using U-Net: My training loss is not decreasing after certain epoch (accuracy not increasing)",
+  "gold_answer_ids": [
+   "352037",
+   "352190",
+   "352195",
+   "352298",
+   "353588",
+   "449758",
+   "453789",
+   "478152",
+   "585623"
+  ],
+  "duplicate_question_id": "398404",
+  "original_question_id": "352036",
+  "original_title": "What should I do when my neural network doesn't learn?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_168",
+  "category": "duplicate",
+  "query": "Need help understanding what a natural log transformation is actually doing and why specific transformations are required for linear regression",
+  "gold_answer_ids": [
+   "4833"
+  ],
+  "duplicate_question_id": "398966",
+  "original_question_id": "4831",
+  "original_title": "Regression: Transforming Variables",
+  "title_jaccard": 0.067
+ },
+ {
+  "query_id": "dup_169",
+  "category": "duplicate",
+  "query": "Warnings during propensity-score matching: 1: glm.fit: algorithm did not converge 2: glm.fit: fitted probabilities numerically 0 or 1 occurred",
+  "gold_answer_ids": [
+   "45831"
+  ],
+  "duplicate_question_id": "399792",
+  "original_question_id": "45803",
+  "original_title": "Logistic regression in R resulted in perfect separation (Hauck-Donner phenomenon). Now what?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_170",
+  "category": "duplicate",
+  "query": "Predict a vector of values with constraints?",
+  "gold_answer_ids": [
+   "380293"
+  ],
+  "duplicate_question_id": "402926",
+  "original_question_id": "380279",
+  "original_title": "Modelling Time Series of percentages",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_171",
+  "category": "duplicate",
+  "query": "R, RandomForest, the meaning of nodesize parameter",
+  "gold_answer_ids": [
+   "158590",
+   "302696"
+  ],
+  "duplicate_question_id": "406285",
+  "original_question_id": "158583",
+  "original_title": "What does \"node size\" refer to in the Random Forest?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_172",
+  "category": "duplicate",
+  "query": "How to generate and correlate more than two random variables which are from different non-parametric distributions given then correlation matrix?",
+  "gold_answer_ids": [
+   "7516",
+   "321373"
+  ],
+  "duplicate_question_id": "409902",
+  "original_question_id": "7515",
+  "original_title": "What are some techniques for sampling two correlated random variables?",
+  "title_jaccard": 0.158
+ },
+ {
+  "query_id": "dup_173",
+  "category": "duplicate",
+  "query": "What would Xt and delta Xt equation look like?",
+  "gold_answer_ids": [
+   "132721"
+  ],
+  "duplicate_question_id": "410288",
+  "original_question_id": "132635",
+  "original_title": "ARIMA equation interpretation",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_174",
+  "category": "duplicate",
+  "query": "Beginner : Interpreting Regression Model Summary",
+  "gold_answer_ids": [
+   "5138",
+   "311766"
+  ],
+  "duplicate_question_id": "410591",
+  "original_question_id": "5135",
+  "original_title": "Interpretation of R's lm() output",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_175",
+  "category": "duplicate",
+  "query": "Should we penalize dummy variables?",
+  "gold_answer_ids": [
+   "359370"
+  ],
+  "duplicate_question_id": "411637",
+  "original_question_id": "359015",
+  "original_title": "Ridge\\Lasso -- Standardization of dummy indicators",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_176",
+  "category": "duplicate",
+  "query": "is cost function of logistic regression convex or not?",
+  "gold_answer_ids": [
+   "326381",
+   "326403"
+  ],
+  "duplicate_question_id": "412650",
+  "original_question_id": "326350",
+  "original_title": "What is happening here, when I use squared loss in logistic regression setting?",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_177",
+  "category": "duplicate",
+  "query": "The correlation coefficient captures only strength linear dependence, due to the normalised covariance, what does that mean?",
+  "gold_answer_ids": [
+   "229674",
+   "229703",
+   "599201"
+  ],
+  "duplicate_question_id": "414785",
+  "original_question_id": "229667",
+  "original_title": "Difference between correlation and covariance: is covariance only useful if the relation is linear?",
+  "title_jaccard": 0.267
+ },
+ {
+  "query_id": "dup_178",
+  "category": "duplicate",
+  "query": "Ridge regression is similar to Linear regression",
+  "gold_answer_ids": [
+   "69209",
+   "164540",
+   "164546",
+   "257596",
+   "266986"
+  ],
+  "duplicate_question_id": "415002",
+  "original_question_id": "69205",
+  "original_title": "How to derive the ridge regression solution?",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_179",
+  "category": "duplicate",
+  "query": "ARIMA: no trend, no seasonality, so what is there to forcast?",
+  "gold_answer_ids": [
+   "250756"
+  ],
+  "duplicate_question_id": "415232",
+  "original_question_id": "250750",
+  "original_title": "Why is removing instationarities a good thing when trying to forecast a time series?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_180",
+  "category": "duplicate",
+  "query": "How do we combine probability distributions component-wise to make a more accurate probability distribution?",
+  "gold_answer_ids": [
+   "188550",
+   "188554",
+   "188587",
+   "188634",
+   "189765",
+   "304037",
+   "331875"
+  ],
+  "duplicate_question_id": "416814",
+  "original_question_id": "155817",
+  "original_title": "Combining probabilities/information from different sources",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_181",
+  "category": "duplicate",
+  "query": "How does Polynomial Regression work?",
+  "gold_answer_ids": [
+   "1833",
+   "1834",
+   "1839",
+   "1845",
+   "1882",
+   "17558"
+  ],
+  "duplicate_question_id": "419164",
+  "original_question_id": "1829",
+  "original_title": "What algorithm is used in linear regression?",
+  "title_jaccard": 0.167
+ },
+ {
+  "query_id": "dup_182",
+  "category": "duplicate",
+  "query": "Calculating Confidence Intervals when proportion is skewed",
+  "gold_answer_ids": [
+   "82724",
+   "371008",
+   "634776"
+  ],
+  "duplicate_question_id": "419809",
+  "original_question_id": "82720",
+  "original_title": "Confidence interval around binomial estimate of 0 or 1",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_183",
+  "category": "duplicate",
+  "query": "GLM Logistic regression in R: one category is significant, but others are not. Should I drop the variable?",
+  "gold_answer_ids": [
+   "24305",
+   "24310",
+   "24316",
+   "24321",
+   "186981"
+  ],
+  "duplicate_question_id": "420136",
+  "original_question_id": "24298",
+  "original_title": "Can I ignore coefficients for non-significant levels of factors in a linear model?",
+  "title_jaccard": 0.053
+ },
+ {
+  "query_id": "dup_184",
+  "category": "duplicate",
+  "query": "Non-parameteric test on 2*2 contingency table",
+  "gold_answer_ids": [
+   "107968"
+  ],
+  "duplicate_question_id": "420284",
+  "original_question_id": "107895",
+  "original_title": "Proper analyses for 2x2 contingency tables",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_185",
+  "category": "duplicate",
+  "query": "interpreting a violin plot",
+  "gold_answer_ids": [
+   "67194"
+  ],
+  "duplicate_question_id": "420868",
+  "original_question_id": "67193",
+  "original_title": "Violin plots interpretation",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_186",
+  "category": "duplicate",
+  "query": "Is it possible to refit after cross-validation and continue to train the model for better accuracy?",
+  "gold_answer_ids": [
+   "52277",
+   "52312",
+   "122809",
+   "254449",
+   "322903",
+   "372980",
+   "547826",
+   "586450"
+  ],
+  "duplicate_question_id": "422959",
+  "original_question_id": "52274",
+  "original_title": "How to choose a predictive model after k-fold cross-validation?",
+  "title_jaccard": 0.308
+ },
+ {
+  "query_id": "dup_187",
+  "category": "duplicate",
+  "query": "Accept-reject algorithm , why is c>1?",
+  "gold_answer_ids": [
+   "365904"
+  ],
+  "duplicate_question_id": "423347",
+  "original_question_id": "365902",
+  "original_title": "Acceptance-Rejection Method Acceptance Probability Proof",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_188",
+  "category": "duplicate",
+  "query": "What does it indicate if a multiple regression model is significant but none of the individual predictors are significant?",
+  "gold_answer_ids": [
+   "3553",
+   "3555",
+   "3557",
+   "14502",
+   "14510",
+   "14525",
+   "14528",
+   "33819",
+   "33833",
+   "626860"
+  ],
+  "duplicate_question_id": "423446",
+  "original_question_id": "3549",
+  "original_title": "Why is it possible to get significant F statistic (p<.001) but non-significant regressor t-tests?",
+  "title_jaccard": 0.118
+ },
+ {
+  "query_id": "dup_189",
+  "category": "duplicate",
+  "query": "About binary logistic regression",
+  "gold_answer_ids": [
+   "3560",
+   "3562",
+   "3566",
+   "3570",
+   "3574",
+   "18485",
+   "18506",
+   "529309",
+   "570653"
+  ],
+  "duplicate_question_id": "426854",
+  "original_question_id": "3559",
+  "original_title": "Which pseudo-$R^2$ measure is the one to report for logistic regression (Cox & Snell or Nagelkerke)?",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_190",
+  "category": "duplicate",
+  "query": "How to optimize performance of cluster model without any ground truth?",
+  "gold_answer_ids": [
+   "23473",
+   "23474",
+   "23475",
+   "23476",
+   "23477",
+   "23478",
+   "23525",
+   "59523",
+   "185737",
+   "215148",
+   "447394"
+  ],
+  "duplicate_question_id": "427681",
+  "original_question_id": "23472",
+  "original_title": "How to decide on the correct number of clusters?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_191",
+  "category": "duplicate",
+  "query": "Why rare events carry much information?",
+  "gold_answer_ids": [
+   "80900",
+   "80903",
+   "80905"
+  ],
+  "duplicate_question_id": "430020",
+  "original_question_id": "80899",
+  "original_title": "Intuitive reason why the Fisher Information of Binomial is inversely proportional to $p(1-p)$",
+  "title_jaccard": 0.091
+ },
+ {
+  "query_id": "dup_192",
+  "category": "duplicate",
+  "query": "From log.normal to normal",
+  "gold_answer_ids": [
+   "173750"
+  ],
+  "duplicate_question_id": "436026",
+  "original_question_id": "173715",
+  "original_title": "Calculate variance and standard deviation for Log Normal Distribution",
+  "title_jaccard": 0.286
+ },
+ {
+  "query_id": "dup_193",
+  "category": "duplicate",
+  "query": "Tensorflow - keras: bad performance for simple curve fitting task",
+  "gold_answer_ids": [
+   "352037",
+   "352190",
+   "352195",
+   "352298",
+   "353588",
+   "449758",
+   "453789",
+   "478152",
+   "585623"
+  ],
+  "duplicate_question_id": "440017",
+  "original_question_id": "352036",
+  "original_title": "What should I do when my neural network doesn't learn?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_194",
+  "category": "duplicate",
+  "query": "What will be the value of AR and MA order?",
+  "gold_answer_ids": [
+   "427858"
+  ],
+  "duplicate_question_id": "440732",
+  "original_question_id": "427856",
+  "original_title": "Selecting ARIMA orders based on ACF-PACF vs. auto.arima",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_195",
+  "category": "duplicate",
+  "query": "SVM vs Logistic Regression",
+  "gold_answer_ids": [
+   "224820",
+   "291954",
+   "361714"
+  ],
+  "duplicate_question_id": "443351",
+  "original_question_id": "146277",
+  "original_title": "hinge loss vs logistic loss advantages and disadvantages/limitations",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_196",
+  "category": "duplicate",
+  "query": "Are Conv nets suitable for Regression?",
+  "gold_answer_ids": [
+   "365806",
+   "366015",
+   "369476",
+   "414270",
+   "613041"
+  ],
+  "duplicate_question_id": "450418",
+  "original_question_id": "365778",
+  "original_title": "What should I do when my neural network doesn't generalize well?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_197",
+  "category": "duplicate",
+  "query": "Why using Bayes theorem with gaussian distributions precision of posterior cannot decrease?",
+  "gold_answer_ids": [
+   "260055",
+   "260058"
+  ],
+  "duplicate_question_id": "452604",
+  "original_question_id": "260044",
+  "original_title": "At Normal and Binomial models, Is always the posterior variance less than the prior variance?",
+  "title_jaccard": 0.062
+ },
+ {
+  "query_id": "dup_198",
+  "category": "duplicate",
+  "query": "Equivalence between Mahalanobis distance and PCA (mathematical proof)",
+  "gold_answer_ids": [
+   "62094",
+   "62095",
+   "62105",
+   "62109",
+   "62147",
+   "101157",
+   "117707",
+   "249376",
+   "261248",
+   "600425"
+  ],
+  "duplicate_question_id": "452976",
+  "original_question_id": "62092",
+  "original_title": "Bottom to top explanation of the Mahalanobis distance?",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_199",
+  "category": "duplicate",
+  "query": "Determining the distribution of fitted values and residuals",
+  "gold_answer_ids": [
+   "133315",
+   "133333"
+  ],
+  "duplicate_question_id": "454783",
+  "original_question_id": "133312",
+  "original_title": "Distribution of linear combination of OLS regression coefficients",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_200",
+  "category": "duplicate",
+  "query": "Probability density of conditional multivariate distribution",
+  "gold_answer_ids": [
+   "30600",
+   "392664"
+  ],
+  "duplicate_question_id": "458032",
+  "original_question_id": "30588",
+  "original_title": "Deriving the conditional distributions of a multivariate normal distribution",
+  "title_jaccard": 0.375
+ },
+ {
+  "query_id": "dup_201",
+  "category": "duplicate",
+  "query": "Past error terms in MA process",
+  "gold_answer_ids": [
+   "26037",
+   "26039",
+   "67932",
+   "74826",
+   "582734"
+  ],
+  "duplicate_question_id": "460546",
+  "original_question_id": "26024",
+  "original_title": "Moving-average model error terms",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_202",
+  "category": "duplicate",
+  "query": "Two definitions of logistic loss function?",
+  "gold_answer_ids": [
+   "231994",
+   "232119"
+  ],
+  "duplicate_question_id": "462760",
+  "original_question_id": "229645",
+  "original_title": "Why there are two different logistic loss formulation / notations?",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_203",
+  "category": "duplicate",
+  "query": "Why does Logistic Regression output show Z-test whereas Linear regression show T-test in the ouput?",
+  "gold_answer_ids": [
+   "90894",
+   "90936"
+  ],
+  "duplicate_question_id": "466034",
+  "original_question_id": "90893",
+  "original_title": "Why use a z test rather than a t test with proportional data?",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_204",
+  "category": "duplicate",
+  "query": "Normally its easy to solving mean and covariance of Bernoulli Distribution but how we do when its Bernoulli Distribution vector in below Questions?",
+  "gold_answer_ids": [
+   "16609",
+   "443820",
+   "604872"
+  ],
+  "duplicate_question_id": "469422",
+  "original_question_id": "16608",
+  "original_title": "What is the variance of the weighted mixture of two gaussians?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_205",
+  "category": "duplicate",
+  "query": "What cross-validation to use on this data set, when selecting best model",
+  "gold_answer_ids": [
+   "81994",
+   "81998"
+  ],
+  "duplicate_question_id": "470717",
+  "original_question_id": "81973",
+  "original_title": "How to evaluate/select cross validation method?",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_206",
+  "category": "duplicate",
+  "query": "If V=X+Y how to prove that there is no independent random variables X,Y make V a uniform distribution",
+  "gold_answer_ids": [
+   "125368",
+   "125392",
+   "125450"
+  ],
+  "duplicate_question_id": "472025",
+  "original_question_id": "125360",
+  "original_title": "Uniform random variable as sum of two random variables",
+  "title_jaccard": 0.231
+ },
+ {
+  "query_id": "dup_207",
+  "category": "duplicate",
+  "query": "How to get multiple solutions for a given input using neural network?",
+  "gold_answer_ids": [
+   "131096",
+   "131102",
+   "131111",
+   "298910",
+   "317172"
+  ],
+  "duplicate_question_id": "473180",
+  "original_question_id": "131088",
+  "original_title": "Find Neural Network Inputs Given Outputs",
+  "title_jaccard": 0.3
+ },
+ {
+  "query_id": "dup_208",
+  "category": "duplicate",
+  "query": "which one to choose in supervised learning?",
+  "gold_answer_ids": [
+   "8786",
+   "8928"
+  ],
+  "duplicate_question_id": "474478",
+  "original_question_id": "8749",
+  "original_title": "How to choose between learning algorithms",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_209",
+  "category": "duplicate",
+  "query": "cosine of angle between random variables is equal to the correlation coefficient?",
+  "gold_answer_ids": [
+   "97135",
+   "97336"
+  ],
+  "duplicate_question_id": "476749",
+  "original_question_id": "97051",
+  "original_title": "Building the connection between cosine similarity and correlation in R",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_210",
+  "category": "duplicate",
+  "query": "When to admit that your target cannot be predicted?",
+  "gold_answer_ids": [
+   "222189",
+   "222370",
+   "222407"
+  ],
+  "duplicate_question_id": "481684",
+  "original_question_id": "222179",
+  "original_title": "How to know that your machine learning problem is hopeless?",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_211",
+  "category": "duplicate",
+  "query": "General Questions on Measure Theory",
+  "gold_answer_ids": [
+   "199323",
+   "199328",
+   "397203",
+   "460521",
+   "631029"
+  ],
+  "duplicate_question_id": "488594",
+  "original_question_id": "199280",
+  "original_title": "Why do we need sigma-algebras to define probability spaces?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_212",
+  "category": "duplicate",
+  "query": "How do we determine if the true population distribution has a finite mean and/or variance?",
+  "gold_answer_ids": [
+   "2511",
+   "3901",
+   "9120",
+   "9143",
+   "17851",
+   "272557"
+  ],
+  "duplicate_question_id": "488921",
+  "original_question_id": "2504",
+  "original_title": "Test for finite variance?",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_213",
+  "category": "duplicate",
+  "query": "Autocorrelation in residuals, what to do next?",
+  "gold_answer_ids": [
+   "226294",
+   "226441"
+  ],
+  "duplicate_question_id": "489130",
+  "original_question_id": "226279",
+  "original_title": "How can I handle autocorrelated residuals?",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_214",
+  "category": "duplicate",
+  "query": "Coefficient of $Y$ on $X$ and Coefficient of $X$ on $Y$",
+  "gold_answer_ids": [
+   "22720",
+   "22721",
+   "62323",
+   "62327",
+   "277469",
+   "300670",
+   "382059",
+   "386483",
+   "466038"
+  ],
+  "duplicate_question_id": "491734",
+  "original_question_id": "22718",
+  "original_title": "What is the difference between linear regression on y with x and x with y?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_215",
+  "category": "duplicate",
+  "query": "What does it mean to transform a random variable into a different distribution?",
+  "gold_answer_ids": [
+   "14489",
+   "14490",
+   "427073"
+  ],
+  "duplicate_question_id": "493161",
+  "original_question_id": "14483",
+  "original_title": "Intuitive explanation for density of transformed variable?",
+  "title_jaccard": 0.091
+ },
+ {
+  "query_id": "dup_216",
+  "category": "duplicate",
+  "query": "Is variable contribution to the top principal components a valid method to asses variable importance in a k-means clustering?",
+  "gold_answer_ids": [
+   "183496",
+   "186787",
+   "187089",
+   "314072",
+   "354040",
+   "573757"
+  ],
+  "duplicate_question_id": "495171",
+  "original_question_id": "183236",
+  "original_title": "What is the relation between k-means clustering and PCA?",
+  "title_jaccard": 0.154
+ },
+ {
+  "query_id": "dup_217",
+  "category": "duplicate",
+  "query": "Should PCA be fit on test set or only on training set",
+  "gold_answer_ids": [
+   "55745",
+   "249838",
+   "373660"
+  ],
+  "duplicate_question_id": "497406",
+  "original_question_id": "55718",
+  "original_title": "PCA and the train/test split",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_218",
+  "category": "duplicate",
+  "query": "Correlation between categorical data",
+  "gold_answer_ids": [
+   "133772",
+   "133773",
+   "379000"
+  ],
+  "duplicate_question_id": "499495",
+  "original_question_id": "133769",
+  "original_title": "Correlation between two ordinal categorical variables",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_219",
+  "category": "duplicate",
+  "query": "Best Statistical Test for Median Comparison",
+  "gold_answer_ids": [
+   "81868",
+   "81870",
+   "81874",
+   "255050"
+  ],
+  "duplicate_question_id": "501516",
+  "original_question_id": "81864",
+  "original_title": "Hypothesis test for difference in medians among more than two samples",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_220",
+  "category": "duplicate",
+  "query": "Excel NORM.DIST() calculation for a specific value of x (CUMULATIVE = FALSE)?",
+  "gold_answer_ids": [
+   "4221",
+   "4223",
+   "6179",
+   "160979",
+   "163938",
+   "391503"
+  ],
+  "duplicate_question_id": "501913",
+  "original_question_id": "4220",
+  "original_title": "Can a probability distribution value exceeding 1 be OK?",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_221",
+  "category": "duplicate",
+  "query": "Justification of the log transformation of independent variables",
+  "gold_answer_ids": [
+   "30738",
+   "30739",
+   "30749",
+   "75033",
+   "430004"
+  ],
+  "duplicate_question_id": "503462",
+  "original_question_id": "30728",
+  "original_title": "How small a quantity should be added to x to avoid taking the log of zero?",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_222",
+  "category": "duplicate",
+  "query": "unbiased estimator Bernoulli variance",
+  "gold_answer_ids": [
+   "83067",
+   "214251"
+  ],
+  "duplicate_question_id": "504706",
+  "original_question_id": "83033",
+  "original_title": "Why is binomial variance calculated as $p(1-p) / (n -1)$?",
+  "title_jaccard": 0.167
+ },
+ {
+  "query_id": "dup_223",
+  "category": "duplicate",
+  "query": "testing the accuracy of a probability logistic regression",
+  "gold_answer_ids": [
+   "20557"
+  ],
+  "duplicate_question_id": "506932",
+  "original_question_id": "20534",
+  "original_title": "Determine accuracy of model which estimates probability of event",
+  "title_jaccard": 0.222
+ },
+ {
+  "query_id": "dup_224",
+  "category": "duplicate",
+  "query": "Jointly complete and sufficient statistics for multivariate normal distribution",
+  "gold_answer_ids": [
+   "255536"
+  ],
+  "duplicate_question_id": "508788",
+  "original_question_id": "231714",
+  "original_title": "Sufficient statistic for bivariate or multivariate normal",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_225",
+  "category": "duplicate",
+  "query": "Why should you use propensity score matching?",
+  "gold_answer_ids": [
+   "494333",
+   "494345"
+  ],
+  "duplicate_question_id": "509208",
+  "original_question_id": "494322",
+  "original_title": "Propensity score matching vs non-parametric regression",
+  "title_jaccard": 0.375
+ },
+ {
+  "query_id": "dup_226",
+  "category": "duplicate",
+  "query": "Why we cannot computing the integral of P(x) in Bayesian Inference analytically?",
+  "gold_answer_ids": [
+   "420546",
+   "420571",
+   "420599"
+  ],
+  "duplicate_question_id": "510193",
+  "original_question_id": "420540",
+  "original_title": "Why sometimes evidence is said to be too complex to compute and other times is negelected cause it is fixed?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_227",
+  "category": "duplicate",
+  "query": "Can you use Cox Regression to model non-linear relationships?",
+  "gold_answer_ids": [
+   "92066",
+   "92069",
+   "92087"
+  ],
+  "duplicate_question_id": "510686",
+  "original_question_id": "92065",
+  "original_title": "Why is polynomial regression considered a special case of multiple linear regression?",
+  "title_jaccard": 0.167
+ },
+ {
+  "query_id": "dup_228",
+  "category": "duplicate",
+  "query": "How to explain an important feature of Decision Tree?",
+  "gold_answer_ids": [
+   "21457",
+   "21680",
+   "21686",
+   "159295",
+   "172839",
+   "175713",
+   "205581",
+   "364328",
+   "365831"
+  ],
+  "duplicate_question_id": "511437",
+  "original_question_id": "21152",
+  "original_title": "Obtaining knowledge from a random forest",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_229",
+  "category": "duplicate",
+  "query": "Number of units in fully connected layers",
+  "gold_answer_ids": [
+   "187",
+   "1097",
+   "2334",
+   "136542",
+   "180052",
+   "186624",
+   "196854",
+   "295548",
+   "307711",
+   "319017",
+   "348548"
+  ],
+  "duplicate_question_id": "512169",
+  "original_question_id": "181",
+  "original_title": "How to choose the number of hidden layers and nodes in a feedforward neural network?",
+  "title_jaccard": 0.182
+ },
+ {
+  "query_id": "dup_230",
+  "category": "duplicate",
+  "query": "Can we derive the Variance of the least squares slope WITHOUT assuming that $X_i$s are fixed or deterministic?",
+  "gold_answer_ids": [
+   "184015"
+  ],
+  "duplicate_question_id": "513538",
+  "original_question_id": "183986",
+  "original_title": "Derivation of OLS Variance",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_231",
+  "category": "duplicate",
+  "query": "How is the likelihood different from the posterior?",
+  "gold_answer_ids": [
+   "31241",
+   "31248",
+   "136036",
+   "370273",
+   "558341"
+  ],
+  "duplicate_question_id": "513868",
+  "original_question_id": "31238",
+  "original_title": "What is the reason that a likelihood function is not a pdf?",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_232",
+  "category": "duplicate",
+  "query": "Why is it bad idea to initialize all weight to same value?",
+  "gold_answer_ids": [
+   "45092",
+   "45260"
+  ],
+  "duplicate_question_id": "521388",
+  "original_question_id": "45087",
+  "original_title": "Why doesn't backpropagation work when you initialize the weights the same value?",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_233",
+  "category": "duplicate",
+  "query": "How to do low scale time series prediction?",
+  "gold_answer_ids": [
+   "135080",
+   "135081",
+   "135082",
+   "135146",
+   "138575",
+   "335614"
+  ],
+  "duplicate_question_id": "523294",
+  "original_question_id": "135061",
+  "original_title": "Best method for short time-series",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_234",
+  "category": "duplicate",
+  "query": "What are E(max(X1, X2)) and Var(max(X1, X2)) when the Xs are normal random variables?",
+  "gold_answer_ids": [
+   "139087",
+   "139090"
+  ],
+  "duplicate_question_id": "526065",
+  "original_question_id": "139072",
+  "original_title": "Distribution of the maximum of two correlated normal variables",
+  "title_jaccard": 0.167
+ },
+ {
+  "query_id": "dup_235",
+  "category": "duplicate",
+  "query": "KNN Distance measures",
+  "gold_answer_ids": [
+   "99178",
+   "99191",
+   "99225",
+   "99306",
+   "99361",
+   "99767",
+   "189481",
+   "403490"
+  ],
+  "duplicate_question_id": "527130",
+  "original_question_id": "99171",
+  "original_title": "Why is Euclidean distance not a good metric in high dimensions?",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_236",
+  "category": "duplicate",
+  "query": "Transform regression model with all logged terms to 'unlogged' form",
+  "gold_answer_ids": [
+   "115572"
+  ],
+  "duplicate_question_id": "531970",
+  "original_question_id": "115571",
+  "original_title": "Back transforming regression results when modeling log(y)",
+  "title_jaccard": 0.077
+ },
+ {
+  "query_id": "dup_237",
+  "category": "duplicate",
+  "query": "Kurtosis and Skewness for 2 or more samples' combination",
+  "gold_answer_ids": [
+   "51927"
+  ],
+  "duplicate_question_id": "533397",
+  "original_question_id": "51622",
+  "original_title": "Combining two covariance matrices",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_238",
+  "category": "duplicate",
+  "query": "K means clustering with survey data",
+  "gold_answer_ids": [
+   "89813",
+   "89961",
+   "89995",
+   "283941",
+   "388625",
+   "590469"
+  ],
+  "duplicate_question_id": "533649",
+  "original_question_id": "89809",
+  "original_title": "Is it important to scale data before clustering?",
+  "title_jaccard": 0.286
+ },
+ {
+  "query_id": "dup_239",
+  "category": "duplicate",
+  "query": "Calculate $ E(Y) $ when $ Y = max(X, 2\\theta - X ) $",
+  "gold_answer_ids": [
+   "96000",
+   "96001",
+   "96086",
+   "370378"
+  ],
+  "duplicate_question_id": "535778",
+  "original_question_id": "95993",
+  "original_title": "Can anyone clarify the concept of a \"sum of random variables\"",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_240",
+  "category": "duplicate",
+  "query": "What does this mean - \"Normal error distribution has a support covering the entire line\"?",
+  "gold_answer_ids": [
+   "419695",
+   "419752",
+   "419901"
+  ],
+  "duplicate_question_id": "540209",
+  "original_question_id": "419654",
+  "original_title": "What does beta distribution \"has support\" mean?",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_241",
+  "category": "duplicate",
+  "query": "How does GLM in R behave when given highly correlated predictors",
+  "gold_answer_ids": [
+   "435988",
+   "540690"
+  ],
+  "duplicate_question_id": "540632",
+  "original_question_id": "435986",
+  "original_title": "What exactly is model instability due to multicollinearity?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_242",
+  "category": "duplicate",
+  "query": "variance of a categorical variable",
+  "gold_answer_ids": [
+   "221342",
+   "221351",
+   "221352"
+  ],
+  "duplicate_question_id": "540929",
+  "original_question_id": "221332",
+  "original_title": "Variance of a distribution of multi-level categorical data",
+  "title_jaccard": 0.286
+ },
+ {
+  "query_id": "dup_243",
+  "category": "duplicate",
+  "query": "recommended ways of splitting train/validation/test in time series in neural networks",
+  "gold_answer_ids": [
+   "346918",
+   "346958",
+   "366288"
+  ],
+  "duplicate_question_id": "543809",
+  "original_question_id": "346907",
+  "original_title": "Splitting Time Series Data into Train/Test/Validation Sets",
+  "title_jaccard": 0.462
+ },
+ {
+  "query_id": "dup_244",
+  "category": "duplicate",
+  "query": "Interpreting coefficient of variation results",
+  "gold_answer_ids": [
+   "118501",
+   "118502",
+   "118527",
+   "127184",
+   "132613",
+   "277885",
+   "349443"
+  ],
+  "duplicate_question_id": "544741",
+  "original_question_id": "118497",
+  "original_title": "How to interpret the coefficient of variation?",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_245",
+  "category": "duplicate",
+  "query": "If LN(X1) is N(0,1) but LN(X2) follows N(0,4), their Pearson correlation is -0.09<p<0.66, not -1<p<1. What's the math behind the result? Sources?",
+  "gold_answer_ids": [
+   "64640"
+  ],
+  "duplicate_question_id": "545487",
+  "original_question_id": "41734",
+  "original_title": "Attainable correlations for lognormal random variables",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_246",
+  "category": "duplicate",
+  "query": "How to sample from non-gaussian dataset",
+  "gold_answer_ids": [
+   "321546",
+   "321548",
+   "321726",
+   "321802"
+  ],
+  "duplicate_question_id": "547608",
+  "original_question_id": "321542",
+  "original_title": "How can I draw a value randomly from a kernel density estimate?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_247",
+  "category": "duplicate",
+  "query": "Use Monte Carlo to produce new 'p' correlated data from existing data",
+  "gold_answer_ids": [
+   "15015",
+   "15035",
+   "15040",
+   "66487",
+   "260218",
+   "313138",
+   "313148",
+   "597228",
+   "613026"
+  ],
+  "duplicate_question_id": "549512",
+  "original_question_id": "15011",
+  "original_title": "Generate a random variable with a defined correlation to an existing variable(s)",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_248",
+  "category": "duplicate",
+  "query": "What is the meaning of these subscripts in iid random variables?",
+  "gold_answer_ids": [
+   "57",
+   "85",
+   "86",
+   "284",
+   "54894",
+   "108414",
+   "222371",
+   "264101",
+   "508513",
+   "600656"
+  ],
+  "duplicate_question_id": "550771",
+  "original_question_id": "50",
+  "original_title": "What is meant by a \"random variable\"?",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_249",
+  "category": "duplicate",
+  "query": "How can orthogonal factors explain more than 100% of the variance?",
+  "gold_answer_ids": [
+   "154477",
+   "155390",
+   "376960",
+   "416843"
+  ],
+  "duplicate_question_id": "551032",
+  "original_question_id": "154378",
+  "original_title": "Very different results of principal component analysis in SPSS and Stata after rotation",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_250",
+  "category": "duplicate",
+  "query": "Build an index to determine a ranking",
+  "gold_answer_ids": [
+   "9361",
+   "9362",
+   "9363",
+   "44868",
+   "448934"
+  ],
+  "duplicate_question_id": "552766",
+  "original_question_id": "9358",
+  "original_title": "Creating an index of quality from multiple variables to enable rank ordering",
+  "title_jaccard": 0.091
+ },
+ {
+  "query_id": "dup_251",
+  "category": "duplicate",
+  "query": "Why use n-1 in the sample variance when random tests show little differences between a \"n-1 standard deviation\" and a \"n standard deviation\"?",
+  "gold_answer_ids": [
+   "3932",
+   "3934",
+   "3941",
+   "3942",
+   "3966",
+   "87422",
+   "169205",
+   "169207",
+   "169593",
+   "174074",
+   "190864",
+   "205952",
+   "233109",
+   "233112",
+   "342158",
+   "490071",
+   "490079",
+   "614272",
+   "628629",
+   "639305"
+  ],
+  "duplicate_question_id": "553738",
+  "original_question_id": "3931",
+  "original_title": "Intuitive explanation for dividing by $n-1$ when calculating standard deviation?",
+  "title_jaccard": 0.154
+ },
+ {
+  "query_id": "dup_252",
+  "category": "duplicate",
+  "query": "Well-defined OLS estimator",
+  "gold_answer_ids": [
+   "272695"
+  ],
+  "duplicate_question_id": "554145",
+  "original_question_id": "272376",
+  "original_title": "Uniqueness for OLS linear regression",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_253",
+  "category": "duplicate",
+  "query": "Interpretation of coefficients when multiplied OLS",
+  "gold_answer_ids": [
+   "4965"
+  ],
+  "duplicate_question_id": "554271",
+  "original_question_id": "4964",
+  "original_title": "Is interaction possible between two continuous variables?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_254",
+  "category": "duplicate",
+  "query": "What does e+ mean in linear mixed model output?",
+  "gold_answer_ids": [
+   "138859",
+   "138861"
+  ],
+  "duplicate_question_id": "555069",
+  "original_question_id": "138856",
+  "original_title": "What does the notation like 8.6e-28 mean? What is the 'e' for?",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_255",
+  "category": "duplicate",
+  "query": "What if learning rate is too small or large in machine learning problems?",
+  "gold_answer_ids": [
+   "301292",
+   "301752",
+   "369490"
+  ],
+  "duplicate_question_id": "557374",
+  "original_question_id": "301285",
+  "original_title": "what is vanishing gradient?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_256",
+  "category": "duplicate",
+  "query": "Regularization and Shrinkage : Theoretical Advantages vs. Empirical Advantages",
+  "gold_answer_ids": [
+   "123017"
+  ],
+  "duplicate_question_id": "557820",
+  "original_question_id": "122936",
+  "original_title": "Under exactly what conditions is ridge regression able to provide an improvement over ordinary least squares regression?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_257",
+  "category": "duplicate",
+  "query": "History of Regularization and Shrinkage",
+  "gold_answer_ids": [
+   "250733",
+   "250754",
+   "251918"
+  ],
+  "duplicate_question_id": "560439",
+  "original_question_id": "250722",
+  "original_title": "The origin of the term \"regularization\"",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_258",
+  "category": "duplicate",
+  "query": "Gaussian Process Classification",
+  "gold_answer_ids": [
+   "261788"
+  ],
+  "duplicate_question_id": "560850",
+  "original_question_id": "261784",
+  "original_title": "Why do we use logistic regression instead of linear regression?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_259",
+  "category": "duplicate",
+  "query": "Finding the eigenvalues of covariance matrix",
+  "gold_answer_ids": [
+   "391678"
+  ],
+  "duplicate_question_id": "565553",
+  "original_question_id": "391655",
+  "original_title": "Find the values of $ a$ so that A is positive definite (p.d)",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_260",
+  "category": "duplicate",
+  "query": "Meta Analysis (metafor in R): Difference between Mixed-Effects Models that have an intercept and those who don't?",
+  "gold_answer_ids": [
+   "570368"
+  ],
+  "duplicate_question_id": "570152",
+  "original_question_id": "570293",
+  "original_title": "Meta Analysis in R (metafor): How to interpret a multi-level mixed effects model with intercept and without intercept?",
+  "title_jaccard": 0.353
+ },
+ {
+  "query_id": "dup_261",
+  "category": "duplicate",
+  "query": "Will threshold of logistic regression change accuracy? Any relationship with the incidence of disease?",
+  "gold_answer_ids": [
+   "540024",
+   "540049",
+   "540061"
+  ],
+  "duplicate_question_id": "571571",
+  "original_question_id": "539287",
+  "original_title": "Are thresholds for logistic regression models prevalence-specific?",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_262",
+  "category": "duplicate",
+  "query": "Linear Regression Model output in R saying: \"2 not defined because of singularities\"",
+  "gold_answer_ids": [
+   "22644",
+   "315098",
+   "492116"
+  ],
+  "duplicate_question_id": "572164",
+  "original_question_id": "13465",
+  "original_title": "How to deal with an error such as \"Coefficients: 14 not defined because of singularities\" in R?",
+  "title_jaccard": 0.286
+ },
+ {
+  "query_id": "dup_263",
+  "category": "duplicate",
+  "query": "Get probability distribution function from density function and calculate the cumulative value",
+  "gold_answer_ids": [
+   "147031",
+   "147051",
+   "147366"
+  ],
+  "duplicate_question_id": "573490",
+  "original_question_id": "146996",
+  "original_title": "What exactly is a distribution?",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_264",
+  "category": "duplicate",
+  "query": "Lower confidence interval for quantile function",
+  "gold_answer_ids": [
+   "99833",
+   "284970",
+   "580545"
+  ],
+  "duplicate_question_id": "574046",
+  "original_question_id": "99829",
+  "original_title": "How to obtain a confidence interval for a percentile?",
+  "title_jaccard": 0.286
+ },
+ {
+  "query_id": "dup_265",
+  "category": "duplicate",
+  "query": "Find pdf of X+Y",
+  "gold_answer_ids": [
+   "412855",
+   "627278"
+  ],
+  "duplicate_question_id": "576266",
+  "original_question_id": "412849",
+  "original_title": "Does the sum of two independent exponentially distributed random variables with different rate parameters follow a gamma distribution?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_266",
+  "category": "duplicate",
+  "query": "confusion about logistic regression and its weights",
+  "gold_answer_ids": [
+   "93570",
+   "94595",
+   "213148"
+  ],
+  "duplicate_question_id": "580448",
+  "original_question_id": "93569",
+  "original_title": "Why is logistic regression a linear classifier?",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_267",
+  "category": "duplicate",
+  "query": "MAE or RMSE for my data?",
+  "gold_answer_ids": [
+   "48268",
+   "210857",
+   "342565",
+   "471008",
+   "486577"
+  ],
+  "duplicate_question_id": "580833",
+  "original_question_id": "48267",
+  "original_title": "Mean absolute error OR root mean squared error?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_268",
+  "category": "duplicate",
+  "query": "How to distinguish numerical categorical (Ex: White = 1, Latino = 2 etc) from numerical continuous or discrete variables on a dataset?",
+  "gold_answer_ids": [
+   "336262",
+   "336281",
+   "336301",
+   "368457"
+  ],
+  "duplicate_question_id": "583430",
+  "original_question_id": "336261",
+  "original_title": "How to statistically prove if a column has categorical data or not, using Python",
+  "title_jaccard": 0.053
+ },
+ {
+  "query_id": "dup_269",
+  "category": "duplicate",
+  "query": "When I convert the result of 'predict' function of logistic regression into factor, should the cutoff be same with the that of dependent variable?",
+  "gold_answer_ids": [
+   "312124",
+   "312223",
+   "319010",
+   "400597"
+  ],
+  "duplicate_question_id": "583892",
+  "original_question_id": "312119",
+  "original_title": "Reduce Classification Probability Threshold",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_270",
+  "category": "duplicate",
+  "query": "X, Y are independent normal distributions, find E[X | X+Y = s]",
+  "gold_answer_ids": [
+   "30600",
+   "392664"
+  ],
+  "duplicate_question_id": "587208",
+  "original_question_id": "30588",
+  "original_title": "Deriving the conditional distributions of a multivariate normal distribution",
+  "title_jaccard": 0.25
+ },
+ {
+  "query_id": "dup_271",
+  "category": "duplicate",
+  "query": "R glm() Output function in r",
+  "gold_answer_ids": [
+   "94018",
+   "94021"
+  ],
+  "duplicate_question_id": "587231",
+  "original_question_id": "94010",
+  "original_title": "Understanding dummy (manual or automated) variable creation in GLM",
+  "title_jaccard": 0.111
+ },
+ {
+  "query_id": "dup_272",
+  "category": "duplicate",
+  "query": "Why do we scale features in PCA? Wouldn't that mean the variance in all dimensions is just $1$?",
+  "gold_answer_ids": [
+   "78",
+   "294",
+   "22126",
+   "62645",
+   "174837",
+   "181198",
+   "339042"
+  ],
+  "duplicate_question_id": "589871",
+  "original_question_id": "53",
+  "original_title": "PCA on correlation or covariance?",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_273",
+  "category": "duplicate",
+  "query": "Does Correlation \"Sometimes\" Imply Causality?",
+  "gold_answer_ids": [
+   "535",
+   "537",
+   "538",
+   "540",
+   "547",
+   "561",
+   "571",
+   "1122",
+   "1221",
+   "1652",
+   "1694",
+   "1698",
+   "2329",
+   "2536",
+   "169333",
+   "296417",
+   "496642"
+  ],
+  "duplicate_question_id": "591550",
+  "original_question_id": "534",
+  "original_title": "Under what conditions does correlation imply causation?",
+  "title_jaccard": 0.286
+ },
+ {
+  "query_id": "dup_274",
+  "category": "duplicate",
+  "query": "Is \"No significant evidence for $X$\" the same as \"(Significant?) evidence for (Not $X$)\"?",
+  "gold_answer_ids": [
+   "275682",
+   "275686",
+   "275695",
+   "275704",
+   "275759",
+   "275761",
+   "275787",
+   "275824",
+   "275835",
+   "276031",
+   "276211",
+   "276216",
+   "276565",
+   "498057"
+  ],
+  "duplicate_question_id": "593005",
+  "original_question_id": "275677",
+  "original_title": "If we fail to reject the null hypothesis in a large study, isn't it evidence for the null?",
+  "title_jaccard": 0.071
+ },
+ {
+  "query_id": "dup_275",
+  "category": "duplicate",
+  "query": "Is the mixture of two Gaussians with same mean also Gaussian?",
+  "gold_answer_ids": [
+   "451862"
+  ],
+  "duplicate_question_id": "594180",
+  "original_question_id": "451850",
+  "original_title": "Can Gaussian mixture models with different amount of populations have the same pdf",
+  "title_jaccard": 0.231
+ },
+ {
+  "query_id": "dup_276",
+  "category": "duplicate",
+  "query": "Learning materials about Time Series Forecasting?",
+  "gold_answer_ids": [
+   "559913"
+  ],
+  "duplicate_question_id": "596683",
+  "original_question_id": "559908",
+  "original_title": "Resources/books for project on forecasting models",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_277",
+  "category": "duplicate",
+  "query": "How would you scale binary variables?",
+  "gold_answer_ids": [
+   "359370"
+  ],
+  "duplicate_question_id": "597749",
+  "original_question_id": "359015",
+  "original_title": "Ridge\\Lasso -- Standardization of dummy indicators",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_278",
+  "category": "duplicate",
+  "query": "Is a quadratic model fitted with OLS still a linear regression model?",
+  "gold_answer_ids": [
+   "597444",
+   "597445"
+  ],
+  "duplicate_question_id": "601001",
+  "original_question_id": "597443",
+  "original_title": "Reconciling OLS as a linear regression model and polynomial regressors",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_279",
+  "category": "duplicate",
+  "query": "Why not scale before PCA as a default step?",
+  "gold_answer_ids": [
+   "78",
+   "294",
+   "22126",
+   "62645",
+   "174837",
+   "181198",
+   "339042"
+  ],
+  "duplicate_question_id": "602831",
+  "original_question_id": "53",
+  "original_title": "PCA on correlation or covariance?",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_280",
+  "category": "duplicate",
+  "query": "Binning continuous predictors, What is the best way?",
+  "gold_answer_ids": [
+   "68839",
+   "69102",
+   "82785",
+   "117994",
+   "177586",
+   "263335",
+   "324683",
+   "512469"
+  ],
+  "duplicate_question_id": "605128",
+  "original_question_id": "68834",
+  "original_title": "What is the benefit of breaking up a continuous predictor variable?",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_281",
+  "category": "duplicate",
+  "query": "General methods to deal with time series data",
+  "gold_answer_ids": [
+   "559913"
+  ],
+  "duplicate_question_id": "605306",
+  "original_question_id": "559908",
+  "original_title": "Resources/books for project on forecasting models",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_282",
+  "category": "duplicate",
+  "query": "Adding paramter in linear model improves significance?",
+  "gold_answer_ids": [
+   "28476",
+   "28493",
+   "80579",
+   "133115",
+   "524081"
+  ],
+  "duplicate_question_id": "605808",
+  "original_question_id": "28474",
+  "original_title": "How can adding a 2nd IV make the 1st IV significant?",
+  "title_jaccard": 0.091
+ },
+ {
+  "query_id": "dup_283",
+  "category": "duplicate",
+  "query": "Interpreting the biased coefficients of a ridge or LASSO regression model",
+  "gold_answer_ids": [
+   "225977"
+  ],
+  "duplicate_question_id": "610383",
+  "original_question_id": "225970",
+  "original_title": "Interpretation of LASSO regression coefficients",
+  "title_jaccard": 0.375
+ },
+ {
+  "query_id": "dup_284",
+  "category": "duplicate",
+  "query": "Having difficulty finding regression function and conditional variance",
+  "gold_answer_ids": [
+   "30600",
+   "392664"
+  ],
+  "duplicate_question_id": "614587",
+  "original_question_id": "30588",
+  "original_title": "Deriving the conditional distributions of a multivariate normal distribution",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_285",
+  "category": "duplicate",
+  "query": "Why do we need nested cross-validation?",
+  "gold_answer_ids": [
+   "178347"
+  ],
+  "duplicate_question_id": "615013",
+  "original_question_id": "178174",
+  "original_title": "When is nested cross-validation really needed and can make a practical difference?",
+  "title_jaccard": 0.3
+ },
+ {
+  "query_id": "dup_286",
+  "category": "duplicate",
+  "query": "Lasso vs. Ridge Regression",
+  "gold_answer_ids": [
+   "45644",
+   "45645",
+   "159379",
+   "205434",
+   "322593",
+   "364931",
+   "462500",
+   "488148"
+  ],
+  "duplicate_question_id": "619561",
+  "original_question_id": "45643",
+  "original_title": "Why L1 norm for sparse models",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_287",
+  "category": "duplicate",
+  "query": "Overestimation of low values, and an underestimation of high values: Random forest",
+  "gold_answer_ids": [
+   "603438",
+   "603447",
+   "603589"
+  ],
+  "duplicate_question_id": "621306",
+  "original_question_id": "603435",
+  "original_title": "Overestimating the lower values and underestimating the higher values in Regression",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_288",
+  "category": "duplicate",
+  "query": "Binary data correlation with many variables",
+  "gold_answer_ids": [
+   "103806",
+   "163379",
+   "434901",
+   "439689",
+   "490060",
+   "624145",
+   "642370"
+  ],
+  "duplicate_question_id": "622232",
+  "original_question_id": "103801",
+  "original_title": "Is it meaningful to calculate Pearson or Spearman correlation between two Boolean vectors?",
+  "title_jaccard": 0.083
+ },
+ {
+  "query_id": "dup_289",
+  "category": "duplicate",
+  "query": "Regression on a Stratified Sample",
+  "gold_answer_ids": [
+   "68726"
+  ],
+  "duplicate_question_id": "622785",
+  "original_question_id": "67903",
+  "original_title": "Does down-sampling change logistic regression coefficients?",
+  "title_jaccard": 0.125
+ },
+ {
+  "query_id": "dup_290",
+  "category": "duplicate",
+  "query": "If you condition on O, you stop the flow of information from which arrow into or out of O?",
+  "gold_answer_ids": [
+   "521159"
+  ],
+  "duplicate_question_id": "624058",
+  "original_question_id": "521155",
+  "original_title": "Why doesn't this work as a backdoor?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_291",
+  "category": "duplicate",
+  "query": "Random shuffle vs random access",
+  "gold_answer_ids": [
+   "242010",
+   "242081",
+   "242125"
+  ],
+  "duplicate_question_id": "624669",
+  "original_question_id": "242004",
+  "original_title": "Why do neural network researchers care about epochs?",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_292",
+  "category": "duplicate",
+  "query": "Interpretation of pca plot",
+  "gold_answer_ids": [
+   "2039",
+   "2040"
+  ],
+  "duplicate_question_id": "626966",
+  "original_question_id": "2038",
+  "original_title": "Interpretation of biplots in principal components analysis",
+  "title_jaccard": 0.143
+ },
+ {
+  "query_id": "dup_293",
+  "category": "duplicate",
+  "query": "When A/B testing a two sample hypothesis test of means, should we always use the welch t-test?",
+  "gold_answer_ids": [
+   "313473",
+   "313486",
+   "616826"
+  ],
+  "duplicate_question_id": "628237",
+  "original_question_id": "313471",
+  "original_title": "Always use Welch-t test (unequal variances t-test) instead of Student-t or Mann-Whitney test?",
+  "title_jaccard": 0.188
+ },
+ {
+  "query_id": "dup_294",
+  "category": "duplicate",
+  "query": "Is this the formula for the conditional covariance of normally distributed random variables?",
+  "gold_answer_ids": [
+   "386944"
+  ],
+  "duplicate_question_id": "630510",
+  "original_question_id": "386936",
+  "original_title": "Conditional covariance of a multivariate normal vector",
+  "title_jaccard": 0.2
+ },
+ {
+  "query_id": "dup_295",
+  "category": "duplicate",
+  "query": "Interpretation of 95% confidence interval",
+  "gold_answer_ids": [
+   "6654",
+   "6669",
+   "6672",
+   "6714",
+   "6801",
+   "23031",
+   "24583",
+   "259314",
+   "285704",
+   "463382",
+   "502199",
+   "506408"
+  ],
+  "duplicate_question_id": "631300",
+  "original_question_id": "6652",
+  "original_title": "What, precisely, is a confidence interval?",
+  "title_jaccard": 0.4
+ },
+ {
+  "query_id": "dup_296",
+  "category": "duplicate",
+  "query": "How to visually check for homoscedasticity?",
+  "gold_answer_ids": [
+   "612230",
+   "612232",
+   "612314"
+  ],
+  "duplicate_question_id": "632540",
+  "original_question_id": "612222",
+  "original_title": "Check the homogeneity of variance assumption by residuals against fitted values",
+  "title_jaccard": 0.1
+ },
+ {
+  "query_id": "dup_297",
+  "category": "duplicate",
+  "query": "Highest posterior density",
+  "gold_answer_ids": [
+   "383467",
+   "383626"
+  ],
+  "duplicate_question_id": "633533",
+  "original_question_id": "381520",
+  "original_title": "How can I estimate the highest posterior density interval from a set of x,y values describing the PDF?",
+  "title_jaccard": 0.333
+ },
+ {
+  "query_id": "dup_298",
+  "category": "duplicate",
+  "query": "How my linear mixed effect model should look like?",
+  "gold_answer_ids": [
+   "636941"
+  ],
+  "duplicate_question_id": "636855",
+  "original_question_id": "636841",
+  "original_title": "How to interpret and visualise output from lmer model r?",
+  "title_jaccard": 0.091
+ },
+ {
+  "query_id": "dup_299",
+  "category": "duplicate",
+  "query": "Advice on Gaussian Process Classifier optimisation best practises?",
+  "gold_answer_ids": [
+   "208464"
+  ],
+  "duplicate_question_id": "638063",
+  "original_question_id": "208449",
+  "original_title": "hyper parameter optimization grid search issues",
+  "title_jaccard": 0.0
+ },
+ {
+  "query_id": "dup_300",
+  "category": "duplicate",
+  "query": "calculating unstandardised betas for categorical predictors",
+  "gold_answer_ids": [
+   "30884",
+   "254788"
+  ],
+  "duplicate_question_id": "643129",
+  "original_question_id": "30876",
+  "original_title": "How to convert standardized coefficients to unstandardized coefficients?",
+  "title_jaccard": 0.0
+ }
+]

@@ -1,0 +1,94 @@
+{
+ "decisions": {
+  "none": {
+   "dup_gained": 16,
+   "dup_lost": 21,
+   "dup_p": 0.5113757815852296,
+   "std_gained": 3,
+   "std_lost": 23,
+   "rules": {
+    "1_duplicate_gain_significant": false,
+    "2_standard_drop_le_2": false,
+    "3_cpu_p95_le_plus_1000ms": true
+   },
+   "passes": false
+  },
+  "cross-encoder/ms-marco-MiniLM-L-12-v2": {
+   "dup_gained": 3,
+   "dup_lost": 5,
+   "dup_p": 0.7265625,
+   "std_gained": 1,
+   "std_lost": 0,
+   "rules": {
+    "1_duplicate_gain_significant": false,
+    "2_standard_drop_le_2": true,
+    "3_cpu_p95_le_plus_1000ms": false
+   },
+   "passes": false
+  },
+  "BAAI/bge-reranker-base": {
+   "dup_gained": 5,
+   "dup_lost": 11,
+   "dup_p": 0.210113525390625,
+   "std_gained": 3,
+   "std_lost": 6,
+   "rules": {
+    "1_duplicate_gain_significant": false,
+    "2_standard_drop_le_2": false,
+    "3_cpu_p95_le_plus_1000ms": false
+   },
+   "passes": false
+  },
+  "BAAI/bge-reranker-v2-m3": {
+   "dup_gained": 9,
+   "dup_lost": 12,
+   "dup_p": 0.6636238098144531,
+   "std_gained": 3,
+   "std_lost": 4,
+   "rules": {
+    "1_duplicate_gain_significant": false,
+    "2_standard_drop_le_2": true,
+    "3_cpu_p95_le_plus_1000ms": false
+   },
+   "passes": false
+  },
+  "Alibaba-NLP/gte-reranker-modernbert-base": {
+   "dup_gained": 16,
+   "dup_lost": 12,
+   "dup_p": 0.5715881884098053,
+   "std_gained": 3,
+   "std_lost": 2,
+   "rules": {
+    "1_duplicate_gain_significant": false,
+    "2_standard_drop_le_2": true,
+    "3_cpu_p95_le_plus_1000ms": false
+   },
+   "passes": false
+  }
+ },
+ "latency_ms": {
+  "none": null,
+  "cross-encoder/ms-marco-MiniLM-L-6-v2": {
+   "p50": 1626.8555000424385,
+   "p95": 2765.782600035891
+  },
+  "cross-encoder/ms-marco-MiniLM-L-12-v2": {
+   "p50": 2418.5607000254095,
+   "p95": 4108.7401998229325
+  },
+  "BAAI/bge-reranker-base": {
+   "p50": 6492.851399816573,
+   "p95": 10584.708200069144
+  },
+  "BAAI/bge-reranker-v2-m3": {
+   "p50": 21884.824899956584,
+   "p95": 32269.475100096315
+  },
+  "Alibaba-NLP/gte-reranker-modernbert-base": {
+   "p50": 15578.036800026894,
+   "p95": 23071.847799932584
+  }
+ },
+ "errors": {},
+ "chars": 600
+}

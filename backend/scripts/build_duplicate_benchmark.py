@@ -1,5 +1,5 @@
 """
-Builds evaluation/golden_duplicates.json: a retrieval benchmark from
+Builds evaluation/golden_duplicates_unreviewed.json: a retrieval benchmark from
 StackExchange duplicate links.
 
 Why: the original golden set's easy categories were generated from the gold
@@ -38,8 +38,11 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 RAW_DIR = PROJECT_ROOT / "data" / "raw"
 POSTS_JSONL = PROJECT_ROOT / "data" / "processed" / "posts.jsonl"
-OUT_JSON = PROJECT_ROOT / "evaluation" / "golden_duplicates.json"
-OUT_REVIEW = PROJECT_ROOT / "evaluation" / "golden_duplicates_review.md"
+# Writes the UNREVIEWED sample. The reviewed benchmark the eval uses,
+# evaluation/golden_duplicates.json, is produced from it by the manual review
+# (labels in golden_duplicates_review.json) and is never overwritten here.
+OUT_JSON = PROJECT_ROOT / "evaluation" / "golden_duplicates_unreviewed.json"
+OUT_REVIEW = PROJECT_ROOT / "evaluation" / "golden_duplicates_spotcheck.md"
 
 DUPLICATE_LINK = "3"          # PostLinks.LinkTypeId: 1 = linked, 3 = duplicate
 MAX_TITLE_JACCARD = 0.5
